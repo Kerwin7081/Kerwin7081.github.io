@@ -1,0 +1,1006 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="SALP《致投资者信·第五期》精读（二）：第二部分「投资奇点」中文全文——最大仓位 Anthropic 的单位经济、SK 海力士与存储产业链、现货算力 $/kWh、机器人与「投资 ASI 而非 AGI」，附编者逐页划线与批注。">
+  <title>SALP 第五封信精读（二）｜投资奇点：Anthropic、存储与现货算力｜Kerwin Research Hub</title>
+  <style>
+    :root {
+      --surface:#fff1e5;
+      --paper:#fffaf5;
+      --paper-2:#f7e7d8;
+      --outer:#e6d8cb;
+      --ink:#262220;
+      --muted:#746b65;
+      --line:#cdbfb3;
+      --line-dark:#968b83;
+      --green:#103f35;
+      --green-2:#1f5a4d;
+      --green-pale:#dce8e2;
+      --copper:#9a5c38;
+      --risk:#9f332b;
+      --serif:Georgia,"Times New Roman","Songti SC","STSong",serif;
+      --sans:Arial,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    }
+
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0;
+      color:var(--ink);
+      background:var(--outer);
+      font-family:var(--sans);
+      font-size:17px;
+      line-height:1.88;
+      overflow-x:hidden;
+    }
+    a { color:inherit; text-underline-offset:3px; }
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible {
+      outline:3px solid #d29b5d;
+      outline-offset:3px;
+    }
+    button,
+    input { font:inherit; }
+    .skip-link {
+      position:fixed;
+      left:12px;
+      top:-80px;
+      z-index:1000;
+      padding:8px 12px;
+      border:1px solid var(--green);
+      background:var(--paper);
+      color:var(--green);
+    }
+    .skip-link:focus { top:12px; }
+    .progress {
+      position:fixed;
+      left:0;
+      top:0;
+      z-index:950;
+      width:0;
+      height:4px;
+      background:var(--copper);
+    }
+
+    .eyebrow,
+    .section-label {
+      font-size:10px;
+      font-weight:800;
+      letter-spacing:.16em;
+      line-height:1.4;
+      text-transform:uppercase;
+    }
+
+    .site-shell {
+      width:min(1120px, calc(100% - 32px));
+      margin:30px auto;
+      background:var(--paper);
+      box-shadow:0 18px 52px rgba(68,49,37,.16);
+    }
+    .topbar {
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:18px;
+      padding:11px 24px;
+      background:var(--green);
+      color:var(--paper);
+      font-size:11px;
+      line-height:1.4;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+    }
+    .topbar a { text-decoration:none; }
+    .masthead {
+      display:grid;
+      grid-template-columns:auto 1fr auto;
+      align-items:center;
+      gap:24px;
+      padding:18px 32px;
+      border-bottom:1px solid var(--line-dark);
+      background:var(--surface);
+    }
+    .brand-mark {
+      color:var(--green);
+      font:700 27px/1 var(--serif);
+      text-decoration:none;
+    }
+    .brand-mark span {
+      display:block;
+      margin-top:7px;
+      color:var(--muted);
+      font:700 9px/1.4 var(--sans);
+      letter-spacing:.16em;
+      text-transform:uppercase;
+    }
+    .nav {
+      display:flex;
+      justify-content:center;
+      gap:18px;
+      font-size:11px;
+      font-weight:700;
+    }
+    .home-route {
+      color:var(--green);
+      font-size:12px;
+      font-weight:800;
+      text-decoration:none;
+    }
+
+    .cover {
+      padding:62px 64px 48px;
+      border-bottom:1px solid var(--line-dark);
+      background:var(--surface);
+    }
+    .cover-grid {
+      display:grid;
+      grid-template-columns:minmax(0,1fr) 210px;
+      gap:52px;
+      align-items:end;
+    }
+    .eyebrow { margin-bottom:18px; color:var(--copper); }
+    .cover h1 {
+      max-width:790px;
+      margin:0;
+      font:700 clamp(34px,5.6vw,49px)/1.06 var(--serif);
+      letter-spacing:-.02em;
+    }
+    .cover h1 span {
+      display:block;
+      margin-top:11px;
+      color:var(--green);
+    }
+    .thesis {
+      max-width:800px;
+      margin:24px 0 0;
+      font:400 clamp(17px,2.4vw,21px)/1.55 var(--serif);
+    }
+    .cover-meta {
+      display:flex;
+      flex-wrap:wrap;
+      gap:9px 18px;
+      margin-top:28px;
+      padding-top:18px;
+      border-top:1px solid var(--line);
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.6;
+    }
+    .cover-meta b { color:var(--ink); }
+    .cover-seal {
+      padding:24px 18px;
+      border:1px solid var(--green);
+      color:var(--green);
+      text-align:center;
+    }
+    .cover-seal strong { display:block; font:700 36px/1 var(--serif); }
+    .cover-seal span {
+      display:block;
+      margin-top:9px;
+      font-size:10px;
+      line-height:1.55;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+    }
+    .scope-note {
+      padding:18px 64px;
+      border-bottom:1px solid var(--line);
+      background:var(--paper-2);
+      color:var(--muted);
+      font-size:13px;
+      line-height:1.7;
+    }
+    .scope-note b { color:var(--ink); }
+
+    .section {
+      padding:44px 64px;
+      border-bottom:1px solid var(--line);
+    }
+    .section-label { margin-bottom:9px; color:var(--green); }
+    .section h2 {
+      margin:0 0 21px;
+      font:700 clamp(28px,4vw,36px)/1.17 var(--serif);
+      letter-spacing:-.012em;
+    }
+    .section h3 { margin:30px 0 12px; font:700 21px/1.35 var(--serif); }
+    .section p { margin:0 0 16px; }
+    .lead { font-size:18px; line-height:1.78; }
+    .verdict {
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      border-top:1px solid var(--line-dark);
+      border-bottom:1px solid var(--line-dark);
+    }
+    .verdict-item {
+      padding:19px 18px;
+      border-right:1px solid var(--line);
+    }
+    .verdict-item:last-child { border-right:0; }
+    .verdict-item b {
+      display:block;
+      margin-bottom:8px;
+      color:var(--green);
+      font:700 18px/1.35 var(--serif);
+    }
+    .verdict-item span {
+      display:block;
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.65;
+    }
+    .evidence-grid {
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:1px;
+      margin-top:24px;
+      border:1px solid var(--line-dark);
+      background:var(--line);
+    }
+    .evidence {
+      padding:18px;
+      background:#fff;
+    }
+    .evidence strong {
+      display:block;
+      color:var(--green);
+      font:700 28px/1 var(--serif);
+    }
+    .evidence span {
+      display:block;
+      margin-top:7px;
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.55;
+    }
+    .table-wrap {
+      width:100%;
+      overflow-x:auto;
+      border:1px solid var(--line-dark);
+    }
+    table {
+      width:100%;
+      min-width:760px;
+      border-collapse:collapse;
+      font-size:15px;
+      line-height:1.58;
+    }
+    th {
+      padding:12px 14px;
+      background:var(--green);
+      color:#fff;
+      text-align:left;
+    }
+    td { padding:12px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
+    tbody tr:nth-child(even) { background:var(--surface); }
+    .dark-panel {
+      margin-top:24px;
+      padding:26px;
+      background:var(--green);
+      color:var(--paper);
+    }
+    .dark-panel h3 { margin-top:0; color:#fff; }
+    .source {
+      padding:12px 0;
+      border-bottom:1px solid var(--line);
+    }
+    .source span {
+      display:block;
+      margin-top:4px;
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.55;
+    }
+
+    .enya {
+      padding:36px 64px;
+      background:var(--green);
+      color:var(--paper);
+    }
+    .enya h2 {
+      margin:0;
+      font-family:var(--serif);
+      font-weight:700;
+      font-size:clamp(28px,4vw,38px);
+      line-height:1.08;
+    }
+    .enya-tag { margin-top:10px; font-family:var(--serif); font-size:16px; font-weight:600; line-height:1.55; }
+    .enya-model { margin-top:5px; color:#c7dbd2; font-size:12px; line-height:1.5; }
+    .enya-copy { max-width:760px; margin:16px 0 0; color:#dce8e2; font-size:16px; line-height:1.7; }
+    .roles {
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:20px;
+      margin-top:24px;
+    }
+    .role {
+      padding-top:12px;
+      border-top:1px solid rgba(255,255,255,.35);
+    }
+    .role span {
+      display:block;
+      margin-top:5px;
+      color:#dce8e2;
+      font-size:13px;
+      line-height:1.6;
+    }
+    .footer {
+      padding:22px 32px;
+      background:var(--ink);
+      color:#e8ddd5;
+      font-size:12px;
+      line-height:1.7;
+    }
+    .footer-line {
+      display:flex;
+      justify-content:space-between;
+      gap:20px;
+      align-items:flex-start;
+    }
+    .footer-meta {
+      display:flex;
+      flex-wrap:wrap;
+      gap:4px 18px;
+      margin-top:5px;
+      overflow-wrap:anywhere;
+    }
+    .footer a { color:#fff; }
+    .top-button {
+      position:fixed;
+      right:20px;
+      bottom:20px;
+      width:44px;
+      height:44px;
+      border:1px solid var(--paper);
+      border-radius:50%;
+      background:var(--green);
+      color:#fff;
+      font:700 20px/1 var(--serif);
+      cursor:pointer;
+      opacity:0;
+      visibility:hidden;
+      transition:opacity 150ms ease;
+    }
+    .top-button.is-visible { opacity:1; visibility:visible; }
+
+    @media (max-width:960px) {
+      .cover-grid { grid-template-columns:1fr; }
+      .cover-seal { width:210px; }
+      .verdict { grid-template-columns:repeat(2,1fr); }
+      .verdict-item { border-bottom:1px solid var(--line); }
+      .verdict-item:nth-child(2n) { border-right:0; }
+      .evidence-grid { grid-template-columns:repeat(2,1fr); }
+    }
+    @media (max-width:760px) {
+      .site-shell { width:100%; margin:0; box-shadow:none; }
+      .topbar { padding:10px 18px; }
+      .topbar span:last-child { display:none; }
+      .masthead { grid-template-columns:1fr auto; padding:15px 20px; }
+      .nav { display:none; }
+      .cover,
+      .section { padding:38px 22px; }
+      .scope-note { padding:16px 22px; }
+      .cover { padding-top:44px; }
+      .enya { padding:38px 22px; }
+      .footer { padding:22px; }
+      .footer-line { display:block; }
+      .footer-line a { display:inline-block; margin-top:10px; }
+      .roles { grid-template-columns:1fr; }
+    }
+    @media (max-width:520px) {
+      body { font-size:16px; line-height:1.86; }
+      .cover h1 { font-size:clamp(30px,9vw,38px); line-height:1.08; }
+      .section h2 { font-size:29px; }
+      .section h3 { font-size:20px; }
+      .lead { font-size:17px; }
+      .verdict,
+      .evidence-grid { grid-template-columns:1fr; }
+      .verdict-item { border-right:0; }
+      table { font-size:14px; }
+      .cover-seal { width:100%; }
+    }
+    /* MOBILE-BROWSER-LOCK-1.2.0 */
+    html {
+      -webkit-text-size-adjust:100%;
+      text-size-adjust:100%;
+    }
+    img,
+    svg,
+    video { max-width:100%; height:auto; }
+
+    @media (max-width:760px) {
+      body { font-size:16px; line-height:1.80; }
+      .site-shell { width:100%; margin:0; box-shadow:none; }
+      .topbar { padding:8px 20px; font-size:9px; }
+      .topbar span:last-child { display:none; }
+      .masthead { grid-template-columns:minmax(0,1fr) auto; gap:14px; padding:12px 20px; }
+      .masthead > * { min-width:0; }
+      .nav { display:none; }
+      .brand-mark { font-size:23px; }
+      .brand-mark span { margin-top:5px; font-size:8px; }
+      .home-route { font-size:12px; white-space:nowrap; }
+      .cover { padding:27px 20px 24px; }
+      .cover-grid { grid-template-columns:1fr; gap:16px; }
+      .eyebrow { margin-bottom:12px; font-size:9px; line-height:1.5; letter-spacing:.12em; }
+      .cover h1 {
+        font-size:clamp(24px,7vw,28px);
+        line-height:1.18;
+        letter-spacing:-.012em;
+        overflow-wrap:anywhere;
+      }
+      .cover h1 span {
+        margin-top:12px;
+        font-size:clamp(18px,5.2vw,21px);
+        line-height:1.34;
+      }
+      .thesis { margin-top:17px; font-size:16px; line-height:1.72; }
+      .cover-meta {
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:7px 12px;
+        margin-top:20px;
+        padding-top:14px;
+        font-size:11px;
+        line-height:1.55;
+      }
+      .cover-meta span:last-child:nth-child(odd) { grid-column:1/-1; }
+      .cover-seal { display:none; }
+      .scope-note { padding:14px 20px; font-size:12px; line-height:1.7; }
+      .section,
+      .enya { padding:30px 20px; }
+      .section h2 { font-size:clamp(23px,6.4vw,26px); line-height:1.25; }
+      .section h3 { margin-top:24px; font-size:19px; }
+      .lead { font-size:16px; line-height:1.72; }
+      .enya h2 { font-size:clamp(22px,6vw,26px); line-height:1.1; }
+      .enya-tag { margin-top:9px; font-size:15px; line-height:1.58; }
+      .enya-model { margin-top:5px; font-size:12px; line-height:1.5; }
+      .enya-copy { margin-top:15px; font-size:15px; line-height:1.65; }
+      .roles { gap:14px; margin-top:20px; }
+      .role { padding-top:10px; }
+      .role b { font-size:15px; }
+      .role span { margin-top:4px; font-size:13px; line-height:1.55; }
+      .verdict,
+      .evidence-grid,
+      .roles { grid-template-columns:1fr; }
+      .verdict-item { border-right:0; border-bottom:1px solid var(--line); }
+      .table-wrap { max-width:100%; -webkit-overflow-scrolling:touch; }
+      table { font-size:14px; }
+      .footer { padding:20px; }
+      .footer-line { display:block; }
+      .footer-line a { display:inline-block; margin-top:10px; }
+      .footer-meta { display:grid; gap:4px; margin-top:8px; }
+      .top-button {
+        right:16px;
+        bottom:calc(16px + env(safe-area-inset-bottom));
+      }
+    }
+
+    @media print {
+      body { background:#fff; }
+      .topbar,
+      .masthead,
+      .progress,
+      .top-button { display:none; }
+      .site-shell { width:100%; margin:0; box-shadow:none; }
+    }
+  
+    .hl { background:rgba(214,178,94,.45); padding:0 1px; }
+    .note-box { margin:18px 0; padding:14px 18px; background:#f7e7d8; border-left:3px solid #9a5c38; font-size:15px; line-height:1.8; }
+    .note-box .note-tag { display:block; margin-bottom:6px; color:#9a5c38; font-size:11px; font-weight:800; letter-spacing:.14em; }
+    .note-box.guide { background:var(--green-pale); border-left-color:var(--green); }
+    .note-box.guide .note-tag { color:var(--green); }
+    .fn { color:var(--muted); font-size:13px; line-height:1.7; }
+    .quote { margin:0 0 10px; padding-left:18px; border-left:2px solid var(--copper); font:400 19px/1.7 var(--serif); }
+    .attr { margin:0 0 22px; color:var(--muted); font-size:14px; text-align:right; }
+    .fig { margin:22px 0; }
+    .fig img { width:100%; border:1px solid var(--line); }
+    .cut-note { margin:22px 0; color:var(--muted); font-size:14px; letter-spacing:.2em; text-align:center; }
+    @media (max-width:760px) { .note-box { font-size:14px; } .quote { font-size:17px; } }
+  </style>
+  <style id="kerwin-web-3-7-desktop-qa">
+    /* DESKTOP-QA-LOCK-1.0.0: canonical desktop geometry for kerwin-editorial-research-v1
+       (references/desktop-browser-qa.md; audit requires this locked stylesheet id) */
+    @media (min-width:961px) {
+      body { overflow-x:hidden; }
+      .site-shell { width:min(1120px, calc(100% - 32px)); margin:30px auto; }
+      .cover { padding:62px 64px 48px; }
+      .cover-grid { grid-template-columns:minmax(0,1fr) 210px; gap:52px; }
+      .section { padding:44px 64px; }
+      .enya { padding:36px 64px; }
+    }
+  </style>
+</head>
+<body class="kw-research kw-wide"
+      data-layout-id="kerwin-editorial-research-v1"
+      data-page-slug="salp-letter5-part2-investment-singularity-20261202">
+  <a class="skip-link" href="#main-content">跳至正文</a>
+  <div class="progress" id="reading-progress" aria-hidden="true"></div>
+
+  <main class="site-shell" id="main-content">
+    <div class="topbar">
+      <span>Kerwin Research Hub · SALP 第五封信精读 · AI Capital Cycle</span>
+      <span>Evidence first · Snapshot 2026-12-02 HKT</span>
+    </div>
+
+    <header class="masthead">
+      <a class="brand-mark" href="/">
+        EnyaClawd
+        <span>Independent Investment Research</span>
+      </a>
+      <nav class="nav" aria-label="页内导航">
+        <a href="#verdict">核心判断</a>
+        <a href="#analysis">深度分析</a>
+        <a href="#sources">主要来源</a>
+      </nav>
+      <a class="home-route" href="/">研究首页 ↗</a>
+    </header>
+
+    <section class="cover">
+      <div class="cover-grid">
+        <div>
+          <div class="eyebrow">SALP《致投资者信·第五期》精读连载 · 第二部分「投资奇点」</div>
+          <h1>
+            SALP 第五封信精读（二）
+            <span>投资奇点：把世界观落到组合</span>
+          </h1>
+          <p class="thesis">第二部分把世界观落到组合：以 Anthropic 为核心仓位、存储与现货算力为卫星，用单位经济与美元/千瓦时定价框架，解释「投资奇点」为何是一个仓位问题，而不是观点问题。</p>
+          <div class="cover-meta">
+            <span><b>研究日期</b> 2026年12月2日</span>
+            <span><b>数据快照</b> 2026-12-02 HKT</span>
+            <span><b>研究对象</b> SALP 第五封信第二部分（中文译本 pp.63–107）</span>
+            <span><b>证据边界</b> 原文为致合伙人信件；Anthropic 数字经编者按 424B4 招股书复核</span>
+          </div>
+        </div>
+        <aside class="cover-seal" aria-label="关键数据">
+          <strong>IIa–IIe</strong>
+          <span>第二部分五个子篇 · 全文精读</span>
+        </aside>
+      </div>
+    </section>
+
+    <div class="scope-note">
+      <b>口径说明：</b>本页为外文投资者信件中文译本的精读刊载：原文观点归原作者 Situational Awareness LP 所有；黄色底纹为编者 Kerwin 的阅读划线，金色框为编者批注，批注为编者个人判断。本页内容不构成投资建议。
+    </div>
+
+    <section class="section" id="verdict">
+<div class="section-label">01 · Executive Verdict</div>
+<h2>第二部分要点：仓位即观点</h2>
+<p class="lead">如果第一部分是对世界的判断，第二部分就是把判断换成仓位的方法：买什么、为什么、以及什么会让论点失效。</p>
+<div class="verdict">
+<div class="verdict-item"><b>最大仓位 Anthropic</b><span>从 600 亿美元估值投起的一级市场核心仓位；其单位经济模型给出推理毛利率约 85%、计入训练算力后约 43%——编者已按正式招股书复核，两个数字均可复现。</span></div>
+<div class="verdict-item"><b>存储是 RL 时代的英伟达</b><span>强化学习时代的价值向存储迁移：SK 海力士的龙头位置，以及铠侠、闪迪在 NAND 一侧的期权价值。</span></div>
+<div class="verdict-item"><b>现货算力以 $/kWh 定价</b><span>RSI 的微观经济学：算力现货价（美元/千瓦时）被推演为持续攀升，定价权随之向供给侧转移。</span></div>
+<div class="verdict-item"><b>投资 ASI，而非 AGI</b><span>多数股票的相对价值将在 ASI 路径上受损；组合以「接力下注序列」管理集中、时点与换仓纪律。</span></div>
+</div>
+</section>
+
+<section class="section" id="analysis">
+<div class="section-label">02 · Analysis</div>
+<h2>投资奇点（引言）</h2>
+<p>第二部分把第一部分的世界观落到组合：核心仓位 Anthropic 的单位经济、存储产业链的定价权、现货算力的美元/千瓦时框架、机器人的拐点信号，以及「投资 ASI 而非 AGI」的组合含义。文中黄色底纹为编者阅读划线，金色框为编者 Kerwin 的批注与导语，写于 2026 年 12 月 1 日逐字阅读之时；其中 Anthropic 毛利率与算力承诺等关键数字，编者已另按 Anthropic 正式招股书（424B4）独立复核，见本页来源与站内另文。</p><aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>在2026年初自己实践了openclaw之后，我的观点异常明确：强烈建议客户，大幅降低NVDA，甚至是降低到用作观察整体行业的仓位，比如5-10%；进一步，增加产业链价值传导的其他标的：比如CPU的两大阵营X86和ARM架构对应的5大公司等；但是，这不意味着英伟达不重要，事实上，之所以这样的调仓建议，也是基于在英伟达官网及年报中，对于整体行业的全景式分析，是一个理解AI产业链价值传导的极为重要的样本；但价值以他为中心延伸</aside>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>2025年3月，也就是特朗普上台不久，此前的农历春节期间，deepseek震撼全球；紧接着4.1日特朗普发动了关税解放日，引来市场大幅回撤；但很快，从4.8日起，市场开始转折向上，全年市场走出“耐克勾”走势</aside>
+<p>两年前，我们的早期投资人曾问：“为什么不直接买英伟达（Nvidia）？”我们当时主张，正确地投资人工超级智能（ASI）需要一系列接力押注。现在我们回望过去两年——并展望我们认为接下来将会发生什么。</p>
+<p>创立基金之初，一些早期投资人曾向我们建言（也提出质疑）：“当然，投资 AI 或许是个好主意——但你们必须回答的核心问题是，<mark class="hl">为什么要投资你们的基金，而不是直接买入 NVDA？</mark>”当时的普遍共识是，直接买入NVDA 就是表达看多 AI 观点的最佳方式，而且这会是一个极难跑赢的基准（以至于我们在早期的致投资者信中，甚至真的把 NVDA 设为了业绩基准）。</p>
+<p><mark class="hl">我们对此强烈不认同——我们认为，随着 AI 不断演进，将会出现一个逐步展开的“接力下注序列”（sequence ofbets），而且我们有能力识别出这些押注。</mark></p>
+<p>自我们成立基金以来，截至撰文之时，英伟达在过去两年里大致走平——即便在夏季 AI 板块的高点，其回报也乏善可陈。更广泛地说，单纯的“AI 贝塔（Beta）”以及“带杠杆的 AI 贝塔”，其表现都逊于我们所发掘的投资标的。</p>
+<p class="fn">2024 年 11 月 12 日38 – 2026 年 11 月 24代码 / 基准2024 年 11 月 12 日 – 2026 年 6 月 30日日NVDA5%35%</p>
+<p class="fn">NVDL（2 倍杠杆 NVDA）-47%7%</p>
+<p class="fn">SMH（半导体指数）71%162%</p>
+<p class="fn">USD（2 倍杠杆道琼斯半导体指数）16%194%</p>
+<p>表 1： AI 贝塔（Beta）的表现远逊于 SALP（即使在 7 月之后亦然）。表中展示了自我们基金成立以来，以及至夏季高点期间，NVDA 与带杠杆 NVDA（我们起步时最具代表性的 AI 投资表达方式）的回报率，以及同期半导体指数与 2 倍杠杆半导体指数基金的回报率。</p>
+<p><mark class="hl">在 2022 年买入并持有英伟达确实收益颇丰——但</mark>妥善把握一系列接力押注，从英伟达切换到电力、再到存储与AI 实验室，取得的回报要好得多，因为市场总是一次又一次地仅对 AI 做出渐进式认知更新，未能看清下一只“将要落地的靴子”。</p>
+<p>我们希望借此复盘自己的一些核心投资——包括过去 18 个月里我们最大的一级市场与二级市场仓位。同时，我们也想思考从这里出发，“接力下注序列”的下一步是什么——以及人工超级智能（ASI）对市场的影响，为何可能会比以往诡异得多。</p>
+<p class="fn">38 本基金于 2024 年 11 月 1 日正式成立，但最初几周我们在测试交易通道与运作流程；直到月中我们才开始实质性地建仓投入。</p>
+</section>
+
+<section class="section">
+<div class="section-label">03 · Analysis</div>
+<h2>IIa. 我们最大的一级市场仓位 Anthropic：从 600 亿美元到全球最具价值（且最赚钱？）的公司</h2>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>这一段复盘很有价值，这有利于我们通过后视镜去复盘当时的自己；每个阶段，处于当前境况的人们，总是眼前充满迷雾；再回首，一切已呈现。</aside>
+<p><mark class="hl">两年前，市场共识是模型将会商品化、AI 实验室会不断烧光现金，而 Anthropic 不过是个陪跑者。</mark><mark class="hl">今天</mark>，我们认为图景正变得越来越清晰：<mark class="hl">AI 实验室更像是喷气式发动机制造商，</mark>而不是航空公司；递归自我改进（RSI）只会不断拓宽它们的护城河；而且 Anthropic 拥有极高的盈利能力。</p>
+<p>今天，Anthropic 已是一家市值万亿美元的上市公司。这是我们自创立基金以来就一直期盼的时刻。基金刚一成立，我们便在第一时间抓住机会，<mark class="hl">于 2025 年初以 600 亿美元估值投资了 Anthropic，</mark>并在此后的每一轮一级市场融资中持续加码。它是我们迄今为止最大的一笔一级市场投资，也始终占据我们一级市场组合的绝大部分比重。</p>
+<p>鉴于近期几轮融资的狂热氛围，人们很容易忘记这一观点当年曾多么不受欢迎。当我们首次投资 Anthropic时，拿到额度轻而易举，我们手头的跟投额度远远多于愿意接盘的投资者。当时我们刚刚在 DeepSeek 发布所引发的 AI 熊市中启动基金。市场的主流情绪是看多套壳公司、看空底层模型。人们认为模型终将商品化，而<mark class="hl">Anthropic（2024 年收入仅为 OpenAI 的约十分之一</mark>39）相比 OpenAI，甚至相比中国实验室和 xAI，其生存前景都令人怀疑。对于本就看空实验室层的大多数人而言，Anthropic 看起来就像个陪跑者。</p>
+<p>我们将先回顾过往，重温我们投资 Anthropic 的核心论点基础，然后再展望 AI 实验室经济模型的演进轨迹，并逐一回应市场最常见的三大担忧（商品化、巨额算力承诺以及估值）。</p>
+<p class="fn">39 Anthropic 数据来源：S-1 招股书；OpenAI 数据来源：媒体报道。</p>
+<h3>我们最初关于 Anthropic 的投资论点</h3>
+<p>重温我们最初关于 Anthropic 的投资备忘录非常有意义。即便如我们，当年对 Anthropic 也还不够乐观——Anthropic 在与 OpenAI 的竞争中胜出的幅度超出了我们当时的预期，其收入增速也落在了我们认为合理区间的最顶端。但我们当时做出了三个极具逆向色彩的判断，至今依然精准地刻画了这家公司。</p>
+<p><mark class="hl">1. 人才：Anthropic 正在招揽所有最优秀的人才，成为几乎唯一运转正常的领先实验室</mark>首先，我们提出，OpenAI 一直在经历严重的人才流失，而 Anthropic 则在源源不断地吸纳业内最顶尖的人才。</p>
+<p>我们的直觉是，最优秀的研究员和工程师似乎总是不约而同地流向 Anthropic。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>为什么吸引人才？？？舆论充满了对这家公司恶魔化的情绪表达，甚至IPO时创始人喜悦的画面，都被描述成“笑的很邪恶”</aside>
+<p>……在过去 12–24 个月里，我眼看着其他实验室里许多我认识的最聪明的研究员和工程师朋友也陆续加入了Anthropic……Anthropic 似乎是<mark class="hl">唯一一家没有狗血内斗、官僚气息极淡、内部和谐、使命高度一致</mark>，且管理层深受研究员尊重与信任的领先 AI 实验室。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>如果Leo不是因为投资了这家公司而自带滤镜，那么这家公司内外部的认知反差就是投资判断的巨大反差；坦诚来说，我也有一定的偏见，但写下这句话或者自从舆情评论这家公司笑的很邪恶开始，我想提醒自己思考：为什么？</aside>
+<p>事到如今，顶尖人才奔赴 Anthropic 几乎已经成了一个圈内热梗：其他实验室最核心团队的负责人、大型企业的首席技术官（CTO）、YC 合伙人纷纷辞去优渥的职位加盟；<mark class="hl">甚至连 Andrej Karpathy</mark> 本人也不例外。</p>
+<p class="fn">OpenAI 联合创始人、特斯拉前 AI 负责人</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>OpenAI 联合创始人、特斯拉前 AI 负责人</aside>
+<p>这些人才流动确实是技术领先地位即将易主的先行指标：在过去三年里，按我们的估算，Anthropic 从落后OpenAI 大约一年（其对标 GPT-4 水平的模型 Claude 3 Opus 比 GPT-4 晚发布约一年），一路逆袭成为了行业领跑者。</p>
+<p><mark class="hl">2. “虚拟同事”：一场 Anthropic 占据有利身位去赢下的范式转移</mark>其次，我们认为，相比当时投资者聚焦的 ChatGPT，在未来 12–24 个月里重要得多的产品，将会是面向企业销售的“虚拟同事”（virtual coworker）。</p>
+<p>我们当时判断，Anthropic 正在“虚拟同事”这一方向上做出最专注的押注；只要他们率先抵达，就能赢得这个新时代：</p>
+<p>此外，我们认为 AI 领域的牌局每隔几年就会随着新的范式转移而重新洗牌…<mark class="hl">…OpenAI 赢下了聊天机器人之战</mark>。但我们认为，未来 6–18 个月的真正赛场将是“虚拟同事”。</p>
+<p>我们认为那是一片尚未分出胜负的开放赛场，其价值远超聊天机器人，而 Anthropic 拥有与 OpenAI 同等的胜算……我们认为，6–24 个月后的核心 AI 产品将呈现出截然不同的形态……[这些能力将]汇聚成一位在你的电脑和云端自由穿梭、自主为你完成工作项目的虚拟同事。尤其是早期的自动化软件工程将率先成为可能。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>AI第一阶段，就是答疑解惑；你不问他不答；--但AI要承担更大资本支出下的生产效率极大提升的这一历史使命的话，AI就需要变成Agent，变成孙悟空，72变的孙悟空</aside>
+<p><mark class="hl">智能体（Agents）</mark>将拥有与聊天机器人截然不同的商业经济模型：</p>
+<p>实验室的经济模型将发生实质性剧变，这既源于潜在市场规模（TAM）的大幅扩张……也源于测试时算力（test-time compute）的经济学。<mark class="hl">你不再只是每月支付 20 美元，而是会愿意为一位虚拟同事每月支付数百乃至数千美元……</mark>随后，我们先是见证了 Claude Code 的爆发，紧接着随着 Claude Cowork 的推出，更广泛意义上的早期虚拟同事也开始铺开。事实上，从某种意义上讲，ChatGPT 反而成了 OpenAI 的“消费级包袱”，令其难以义无反顾地全速冲向新范式。相较于使用强度的深化（intensification），用户数增长的价值被高估了。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>在我深度使用GROKBOT和Muse后，我也心里发生了微妙变化，以前我想的是，我订阅费20美金，现在我想的是，如果哪天停止订阅了，不能用了，他给我带来的极大工作便利空缺怎么办？我请一个秘书需要多少钱？我请一个税务师多少钱？</aside>
+<p>Anthropic 当时预计自己的收入将从 2025 年初的 10 亿美元增长到 2026 年初的 22 亿美元。而我们主张，每年3–10 倍的收入增长都是有可能实现的。</p>
+<p>结果，Anthropic 在 <mark class="hl">2025 年实现了大约 10 倍的收入增长，并且 2026 年也有望再度实现大约 10 倍的增长。</mark></p>
+<p><mark class="hl">3. 实验室层是 AI 技术栈中最具价值的环节之一</mark>我们的第三个论点关乎 AI 技术栈本身的结构。市场严重低估了 AI 实验室的价值。</p>
+<p>我们从第一性原理出发，论证了模型层的价值。<mark class="hl">模型质量来源于有效算力：即物理算力与算法进步</mark>。芯片领域（物理算力）的领军者英伟达，凭借大约一年的领先优势和性能高出 35% 的芯片，就撑起了数万亿美元的市值。与此同时，领先的 AI 实验室（算法进步的生产者）每年能将其算法效率提升大约 3–4 倍，这相当于拥有一颗“领先五年的芯片”。然而（在当时），<mark class="hl">所有 AI 实验室加在一起的总估值，却比英伟达低了 5–10 倍。</mark></p>
+<p>此外，模型本身就是产品，而非所谓的“应用层”：</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>这就像孙悟空和金箍棒的组合；Leo的意思是，金箍棒就是英伟达，行业定海神针；给出很高估值评价；但是那个妖猴，大家对他认知不足，低估了他大闹天宫的能力，低估了使用金箍棒的组合能力</aside>
+<p><mark class="hl">模型本身就是应用层。深度学习领域势不可挡的大趋势，就是通用大模型吞噬一切专用模型或应用</mark>……我们相信，核心 AI 产品将是“即插即用的远程员工”（drop-in remote worker）。这种能力原生于模型（电脑操作、长周期任务、所需的智能水平）以及 AI 实验室本身，并不需要某个做得特别出色的套壳产品通过特定集成或用户界面（UI）来提供并攫取价值。</p>
+<p>我们当时相信，AI 研究中的规模经济效应将会在前沿领域<mark class="hl">催生出垄断性的市场结</mark>构。</p>
+<p>而且，正如我们当时所讨论的，递归自我改进（<mark class="hl">RSI）将成为推动垄断性市场结构的又一核心驱动力</mark>（“复利优势”）：</p>
+<p>我们认为，一旦 AI 系统开始自动化 AI 研究本身，这种规模经济效应在相对较近的未来可能会变得愈发极端……我们预计，这种复利优势将在未来几年内成为决定性因素。</p>
+<p>其结果是，我们认为领先的 AI 实验室应当能够攫取与算力供应链核心环节相当的价值，甚至可能与整个算力供应链的总和相匹敌。</p>
+<p>我们在 600 亿美元估值那轮投资的原始备忘录末尾写道：</p>
+<p><mark class="hl">如果我们对 AI 的判断是正确的，且 Anthropic 取得成功，我们认为它将成为全球最具价值的公司之一。</mark></p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>你看，“判断力”依然是人类的护城河---但可能要修正的是：这体现在更稀缺的一部分人；他们沉浸式的了解其中逻辑和趋势，有所洞察和判断，结合资金的筹集能力，有所行动押注；---这让我们反思，是否所有人的判断力都是稀缺和重要的或者是超越AI的？</aside>
+<h3>我们今天的观点</h3>
+<p>你们中的许多人问我们，Anthropic 上市（IPO）后我们打算如何确定它的仓位规模。我们将像管理任何其他二级市场仓位一样管理它：取决于它的价格，以及其余可选投资机会的价格。我们会根据目标价在各个机会之间进行动态再平衡。鉴于当前二级市场的定价水平，其他与之竞争的投资机会也相当有吸引力。</p>
+<p>但从基本面来看，我们在 IPO 价格上依然高度看多——<mark class="hl">哪怕一切从零开始建仓，我们依然会以相当大的优势将它设为我们的第一大重仓股。</mark></p>
+<p>正如前文所讨论的，<mark class="hl">到 2027 年底</mark>，我们认为 Anthropic 的年化运行速率收入将达到数千亿美元（所有实验室合计收入将突破 1 万亿美元），<mark class="hl">且 Anthropic 自身甚至有可能逼近 1 万亿美元大关</mark>。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>再次记住2026年12月初的数字，约800亿年化收入</aside>
+<p>尽管我们关于 Anthropic 与 OpenAI 估值价差的论点已经兑现，但我们认为那份原始备忘录中或许最重要的一条论点，依然还有很长的路要走：AI 实验室是非常优秀的商业模式。Anthropic 如今已成长为一家高盈利能力的公司。许多投资者仍然将实验室视为不断烧钱、商业模式存疑的企业。然而，财务数据正越来越多地给出截然相反的答案。相反，我们在 Anthropic 身上看到的是：<mark class="hl">随着模型能力不断跃升、模型能够创造出越来越多的经济价值，每吉瓦（GW）算力带来的收入一路攀升——而利润率更是扶摇直上。</mark></p>
+<p>随着 Claude 在能力上追平并反超 OpenAI 的模型，Anthropic 将每一单位算力变现的能力，以及从其模型中攫取总体价值的能力，相对于 OpenAI 均显著提升。</p>
+<p>随着 Anthropic 的模型能力跃居前沿，据我们估算，其最新一代模型在一个季度内就能把自身的训练算力支出赚回好几倍。</p>
+<p>过去一年，随着智能体推动模型的经济实用性实现阶跃式跃升，Anthropic 成功分得了 Claude 为终端用户所创造的持续增长的价值：<mark class="hl">自 2025 年底以来，其每吉瓦推理算力的收入增长了约 5.3 倍，而每吉瓦总算力（含训练算力）的收入也增长了约 3.9 倍</mark>。</p>
+<figure class="fig"><img src="assets/img_01_p68.jpg" alt="原文图表 · 中文译本第68页" loading="lazy"></figure>
+<p class="fn">图 38： 当 Anthropic 落后于 OpenAI 时，其每吉瓦（GW）收入（以及由此决定的利润率）均低于 OpenAI。随着它在 2025 年反超领先，每吉瓦收入与利润率随之跃升，整体收入也在 2026 年初紧随其后迎来反超。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>同样1GW的算力，Ant是OpenAI收入的两倍---没想到这么大的差距---这相当于，两倍速的将自由现金流转正直至盈利？！</aside>
+<figure class="fig"><img src="assets/img_02_p69.jpg" alt="原文图表 · 中文译本第69页" loading="lazy"></figure>
+<p class="fn">图 39： 随着 Anthropic 跃居领先地位且模型提供更强的智能，其训练支出的投资回报率显著改善。</p>
+<p>如今的盈利特征已极其诱人：<mark class="hl">推理毛利率高达 85%，即便计入训练算力后的利润率也达到 43%</mark>。Anthropic 现在已经开始源源不断地产生正自由现金流。而且随着模型越来越强、每瓦特电力产出的智能持续提升，我们预计每吉瓦（GW）带来的收入还将进一步增长。（我们将在现货算力一节中详细探讨这一趋势及其未来走向。）</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>媒体经常讨论的是token成本，其实不能忽略的是毛利率、token经济产出潜能这些指标；</aside>
+<figure class="fig"><img src="assets/img_03_p70.jpg" alt="原文图表 · 中文译本第70页" loading="lazy"></figure>
+<p class="fn">图 40： 随着 Anthropic 反超 OpenAI 以及智能体为终端用户带来经济价值的阶跃式提升，每吉瓦（GW）收入及利润率呈现强劲增长。</p>
+<p>我们认为，随着各家实验室陆续上市，越来越多人将开始真正理解其底层经济学：随着 AI 将价值 30 万亿美元的白领工作自动化，收入得以迅猛增长；领跑者凭借算法进步的领先优势拥有定价权，从而获得健康的利润率；而最终，在规模经济效应（以及日益凸显的 RSI 复利优势）的驱动下，这将演变为一个<mark class="hl">赢家通吃</mark>的市场。</p>
+<p>因此，我们认为按某些指标衡量，到 <mark class="hl">2027 年底（EOY27），Anthropic 有望成为全球最赚钱的公司</mark>。<mark class="hl">当今全球毛利润最高的公司是亚马逊（年化运行速率约 4300 亿美元），而营业利润的领跑者则是英伟达和三星（各自年化运行速率均约为 3000 亿美元）。</mark>在 AI 芯片与算力产业链之外，营业利润最高的是沙特阿美（过去十二个月约 2200 亿美元，期间原油均价约 85 美元）。按照目前 86% 的毛利率计算，Anthropic 只需达到大约 5000 亿美元的年化运行速率收入，毛利润就会超越亚马逊。就营业利润而言，Anthropic 目前每年为每吉瓦算力支付约140 亿美元，同时从中赚取约 240 亿美元。如果这一成本保持不变，而每吉瓦收入在 2027 年底前继续按过去两个季度的增速攀升，那么在不计股权激励的情况下，Anthropic 只需大约 7 吉瓦算力就能超越沙特阿美，只需 9吉瓦就能达到英伟达与三星 3000 亿美元的体量——而其已公布的算力承诺恰恰会在 2027 年底前交付这一规模。（我们认为，随着 Anthropic 在现货市场上采购更多算力，其每吉瓦成本将会上升，但那笔支出是为了更快增长而做出的主动选择。）</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>这是很重要的推演；不同于媒体标题，这家公司算力承诺8,950 亿–9,000 亿美元，年化收入才800亿....于是就得出结论烧钱很难继续......</aside>
+<figure class="fig"><img src="assets/img_04_p71.jpg" alt="原文图表 · 中文译本第71页" loading="lazy"></figure>
+<p class="fn">图 41： Anthropic 在算力上展现出极为优越的利润率结构——即便把下一代模型的训练与研发算力计算在内也是如此，而过去市场曾普遍认为下一代训练成本将永远压垮当期收入，导致实验室长期亏损。</p>
+<p>接下来，让我们逐一剖析市场常提及的三大担忧。</p>
+<h3>担忧之一：商品化</h3>
+<p>针对 Anthropic 的核心看空逻辑，是认为模型层终将商品化。</p>
+<p>包括在最初的投资备忘录中，我们一直习惯将 AI 实验室的经济学类比于半导体行业的诸多环节。在晶圆代工行业，我们曾经拥有数十家厂商，后来缩减为寥寥几家（英特尔、三星、台积电等），最终实质上只剩下一家（台积电）。强大的规模经济效应意味着最前沿的制程必然走向垄断。</p>
+<p>诚然，按芯片数量计算，世界上绝大多数芯片都是由竞争高度商品化的厂商生产的成熟制程（落后制程）芯片（其中包含大量来自中国的竞争）。尽管如此，很大一部分经济价值仍得益于最前沿的芯片，因此，由此产生的经济价值中有很大一部分，都流向了那家领先数年、占据垄断地位的晶圆代工巨头。</p>
+<p>模型领域亦是如此：打造最前沿模型的前沿实验室享有极强的规模经济效应，领跑者（或少数寡头）领先 6–9个月（AI 领域的数月就相当于半导体领域的数年），凭借明显更胜一筹的模型（及由此衍生的产品）形成垄断或寡头格局；尽管落后一代的模型无处不在，最前沿能力依然占据了 AI 所创造经济价值中的很大一部分（下文将详述）。</p>
+<p>但我们觉得<mark class="hl">有必要回应另一个屡屡听到的类比</mark>。有些投资者<mark class="hl">把前沿实验室比作航空公司</mark>——一项伟大的技术，却是一门经典的烂生意。正如沃伦·巴菲特所形容的那样，航空公司增长迅猛，却需要巨额资本开支，最终落袋<mark class="hl">的利润却微乎其微。</mark>看空 AI 的人士也如法炮制，声称实验室将不得不投入越来越多的资金去训练下一代模型，结果却只能沦落到缺乏差异化的 Token 市场中，与中国开源模型展开肉搏，一路把现金烧个精光。</p>
+<p><mark class="hl">我们认为，前沿实验室更像是另一类令投资者趋之若鹜的企业：喷气式发动机制造商</mark>。中国同样能够制造喷气式发动机——但就连中国的航空公司也在采购西方制造的喷气式发动机。原因在于，最顶尖的发动机制造商能够持续将其发动机的燃油效率提高 x%，而航空公司为了留在燃油效率的前沿阵地，不得不为此支付高昂的溢价。航空公司是在竞争激烈的航线上售卖同质化的座位，而前沿实验室则能够通过算法进步，用同样的算力压榨出更高的智能——他们手里握着的，正是那台效率更高的喷气式发动机。只有极少数几家寡头公司（即便中国技术实力雄厚，也无一家入围）具备制造先进发动机的真本事，正如西方寥寥无几的 AI 实验室寡头格局一样。航空航天公司盈利能力极强，历来是对冲基金的心头好，且享有极高的估值倍数。</p>
+<figure class="fig"><img src="assets/img_05_p73.jpg" alt="原文图表 · 中文译本第73页" loading="lazy"></figure>
+<p class="fn">图 42： 随着 AI 不断进步，旧市场走向商品化，而领先实验室则垄断了近期 AI 进步所催生的新市场——但由于 AI 进步速度极快，这些新市场反而构成了 AI 总潜在市场规模（TAM）的主体。</p>
+<p>领先的实验室可以用同等规模的算力换取远超对手的模型能力。<mark class="hl">六个月的领先优势意味着，“过去 6–12 个月”新解锁的潜在市场规模（TAM）尽在这些实验室的掌控之中。</mark>鉴于 AI 进步的惊人速度，“过去 6–12 个月”往往占据了 AI 迄今所创造经济价值的大半壁江山。任何既定的一组能力（聊天机器人、简单编程助手等）确实都会商品化。但最前沿的能力占据了绝大部分经济价值（今年由 AI 进步所解锁的新增 TAM 远大于去年整个 AI 的TAM），并且能为领先实验室带来丰厚的利润。</p>
+<p>今天能够连续工作数小时的编程智能体，其市场规模远大于 18 个月前的聊天机器人。而明年能够连续数周自主工作的即插即用远程员工与科学家，其市场规模还将更加庞大。</p>
+<p>实验室的大部分年化经常性收入（ARR），都来自于其模型超越行业其余竞争者的独有能力。例如，Anthropic在其S-1 招股书中披露，2026 年第三季度其超过 80% 的收入来自此前六个月内发布的模型版本。</p>
+<p>归根结底，对商品化的担忧犯了“固定任务池”（fixed blob of tasks）的谬误。是的，任何固定不变的模型能力集合最终都会以商品化的方式变得唾手可得。<mark class="hl">但整件事的核心在于，AI 的持续进步本身就是不断急剧扩张的TAM。</mark></p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>领先带来的经济价值捕获的赢者通吃的局面</aside>
+<figure class="fig"><img src="assets/img_06_p74.jpg" alt="原文图表 · 中文译本第74页" loading="lazy"></figure>
+<p class="fn">图 43： 除了垄断前沿应用场景之外，领先实验室卓越的算法进步还赋予了它们在落后应用场景中的成本优势，从而同样享有健康的利润率。</p>
+<p>有人担心“<mark class="hl">智能饱和</mark>”（saturation of intelligence）。更好的模型终究会不再有用吗？一如既往，万事万物都遵循 S 型曲线，但真正的问题在于，这条 S 型曲线的顶点究竟在哪里。今天的我们还远未触及顶点：未来几年更强大的模型将把 AI 的 TAM 从数千亿美元一路推升至全面自动化一个规模超过 100 万亿美元的经济体，因此，越来越强的模型不断解锁这一庞大 TAM 所带来的边际价值极其高昂。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>保持领先，最先达到金矿核心区，然后保持时间领先带来的最大可能占有吃下</aside>
+<p>等前沿实验室的收入达到几十万亿美元的时候，我很乐意再去操心“智能饱和”的问题。即便真到了那一天：正如发动机并不止步于替代马匹一样，AI 的终极潜在市场规模（TAM）也绝不仅仅是替代当前人类劳动力的产出。</p>
+<p>不仅如此，即便对于“落后前沿”的智能而言，前沿实验室也是行业内的低成本生产者。<mark class="hl">领先实验室的算法效率比开源模型等落后玩家高出数倍，</mark>因此能够以比竞争对手更低的价格提供“落后前沿智能”模型，同时依然保持健康的利润率。一位在 Anthropic IPO 期间听取过公司简报的卖方分析师称，<mark class="hl">Anthropic 旗下的所有模型——包括像 Haiku 这样提供落后一代能力、直接与开源模型竞争的产品——都拥有相近的约 85% 的毛利率水平。</mark></p>
+<p><mark class="hl">中国的开源模型</mark>通过不正当手段从更大的西方模型中进行蒸馏。而 Anthropic 可以直接把自己的模型蒸馏成廉价的小参数版本，效果要好得多——尤其是当背后有成群结队的自动化 AI 研究员助阵时。</p>
+<p>RSI 优势递归自我改进（RSI）只会进一步拓宽这些护城河。拥有最强模型的领先实验室将能够取得更快的进步，把竞争对手远远甩在身后。原本领跑者与落后者之间中等幅度的差距，将演变为一道鸿沟。领跑者正在不断创造奇迹，而落后者却还停留在做助手的阶段。随之而来的，是更强的定价权。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>作为中国读者，我看了有点情感上不舒服....好吧，我耐心听你说</aside>
+<p>正如 Anthropic 当年凭借清晰的战略眼光果断押注编程智能体与“虚拟同事”，从而奠定了今天的领先身位（杆位），我们相信在 RSI 上，Anthropic 同样领先于 OpenAI（更不用说行业其他对手）——它将其列为最高优先级，并全力推进自身研究与工程的自动化。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>就在我阅读这一段时，12.1日上午，Ant公告，他们发现了对抗量子的一种密码学的漏洞；而刚过去一两周，黎曼猜想等被证明</aside>
+<p>在我们前文《如今实验室里的 AI 研究是什么模样》一节所考察的内部使用率与研发提速等各项指标上，Anthropic 似乎比 OpenAI 领先了数月之久。40</p>
+<h3>担忧之二：巨额算力承诺</h3>
+<p>假设我们看错了，Anthropic 明年没有再次实现爆发式增长。Anthropic 的 S-1 招股书披露<mark class="hl">了高达 9000 亿美元的算力承诺，对比 10 月份 810 亿美元的 ARR</mark>，乍看之下确实令人揪心。如果收入增速低于预期，他们是否面临破产风险？</p>
+<p class="fn">40 当内部研究使用量的翻倍周期仅略多于一个月时，这便是一个极为惊人的差距。</p>
+<figure class="fig"><img src="assets/img_07_p75.jpg" alt="原文图表 · 中文译本第75页" loading="lazy"></figure>
+<p class="fn">图 44： Anthropic 的算力承诺只需极低的收入增速即可完全覆盖。</p>
+<p>我们认为这一风险远比市场所担心的要小得多，这得益于该公司审慎的算力采购策略。</p>
+<p>Anthropic 拥有充分的安全垫，因为该公司<mark class="hl">在采购上宁可保守少买</mark>，以使自己免受财务崩盘的风险。它所采购的基础算力规模，是即便在自身下行情景下也非常有把握能被需求填满的体量，也是其确信自身财务实力完全足以兑现的承诺水平。</p>
+<p>按年度来看，其硬性承诺相对于收入而言相当温和。在 9 月之后的 12 个月里，到期需支付的金额为 710 亿美元。从那之后直到 2030 年，<mark class="hl">平均每年约为 1170 亿美元</mark>。哪怕是应付支出最高的年份，收入也几乎无需增长即可覆盖；退一万步讲，即便收入真不增长，Anthropic 账上还坐拥超过 2000 亿美元的巨额现金储备（规模位居全球第二，仅次于伯克希尔·哈撒韦）。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>这是想从年度现金流入和流出做一个对比：当前2026全年收入约800亿---后续的算力承诺支出年度平均约1170，也就是收入增长30%即可现金流转正--以当前收入增长斜率，貌似极其轻松；</aside>
+<p>在此之上，当需求涌现时，该公司还可以灵活追加“现货算力”（spot compute），而一旦需求回落，又能迅速缩减规模。这种现货算力虽然比通过大额承诺提前采购算力更为昂贵，却赋予了他们大得多的灵活性。我们将在后文进一步探讨现货算力。</p>
+<h3>担忧之三：估值</h3>
+<p>按 IPO 价格计算，<mark class="hl">Anthropic 目前的交易估值相当于卖方对 2027 年收入一致预期的 9.3 倍</mark>。我们可以拿二级市场最接近的可比标的——软件行业——来对标这一估值倍数。软件公司的相似之处在于，它们同样在庞大的未渗透市场中高速成长，早期往往因为大举投入增长而显得盈利能力存疑，但最终都会收敛到健康的稳态利润率（这与 Anthropic 的演进轨迹及其正迈向的极佳利润率结构如出一辙）。</p>
+<figure class="fig"><img src="assets/img_08_p77.jpg" alt="原文图表 · 中文译本第77页" loading="lazy"></figure>
+<p class="fn">图 45： Anthropic 当前的估值宛如一家增速仅 20% 出头的公司，其估值倍数仅仅是热门高增长软件公司的零头。</p>
+<p>按这些指标来看，尽管 Anthropic 在 2026 年前三季度的同比增速高达约 1200%，但它的估值却像一家增速只有20% 出头的公司，<mark class="hl">仅约 9 倍于卖方的收入预期；相比之下，Cloudflare 以 34% 的增速享有 29 倍的市销率，而Palantir 以 63% 的增速享有 31 倍的市销率</mark>。</p>
+<p>考虑到 Cloudflare、Palantir 以及整个软件行业在未来几年恐怕都将面临被 AI 颠覆的脆弱性——而 Anthropic则是押注超过 100 万亿美元 TAM 的看涨期权——这种估值反差显得尤为惊人。</p>
+<p>在未来 6–12 个月里，我们认为 Anthropic 不仅会实现收入的迅猛增长，而且市场也将开始真正认识到：AI 实验室是极其出色的生意。就其增长速度和商业质量而言，我们认为当前的估值倍数非常便宜。</p>
+<p>当然，按 SALP 自己的预测模型来看，Anthropic 便宜得令人瞠目：以 2027 年底的 ARR 计算，其市销率或许不到 2 倍；以 2027 年底年化运行速率的算力利润计算，其估值倍数不到 4 倍。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>不过，也要认识到，资本市场不完全基于基本面，尤其是一个短期之内，比如一个月、半年内；2026年上半年 下半年就是很好的案例，上半年半导体存储股等都取得惊人的股票投资回报；但是6-7月、10月以来，股价已经严重脱离基本面，这在深陷其中的投资者来说，度日如年；---不过，投资还是要回到原点，资金的投资忍耐期？杠杆率？这些会在短期情绪的影响力加速你的溃败；就像Leo这只基金一样；</aside>
+<p>在我们看来，<mark class="hl">Anthropic 过去两年的历程，很可能是资本主义历史上所有公司中最为非凡的一段狂飙。在短短22 个月里，其 ARR 暴涨了约 80 倍——</mark>从 2024 年底的 10 亿美元跃升至据报道 2026 年 10 月的约 810 亿美元</p>
+<p>——与此同时毛利率一路狂飙，且 Anthropic 在与 OpenAI 的 AI 竞赛中夺得了技术领先地位。从我们在 2025年初入股到 IPO 发行价，Anthropic 的股价上涨了约 14.8 倍41。如今，这家公司已成为各国政府与资本市场高度审视的焦点——这在两年前简直难以想象，当时它还被普遍视作一家怪异的二流 AI 初创公司。能继续陪伴这段征程，我们倍感振奋。</p>
+<p>话虽如此，前方的道路绝非毫无风险。AI 实验室向来有内部爆雷的习惯（而这一家还有与政府发生冲突的习惯）。尤其是 OpenAI，它依然是一个极其凶悍的竞争对手（而且 Meta 和 Google 也并未彻底出局）；眼下OpenAI 或许反而被低估了，它内部进展极快，一旦 Anthropic 稍有闪失，就很容易被其反超。<mark class="hl">国有化的阴影若隐若现。而且终有一天，递归自我改进（RSI）会让它自身走向过时</mark>。</p>
+<p class="fn">41 低于总市值的涨幅，原因是股权稀释。</p>
+</section>
+
+<section class="section">
+<div class="section-label">04 · Analysis</div>
+<h2>IIb. SK 海力士与存储产业链：强化学习时代的英伟达</h2>
+<p><mark class="hl">我们买入了一家市值 1000 亿美元的公司，并将其打造成我们的第一大重仓股——我们认为它终将成长为一家万亿美元市值的巨头</mark>，因为强化学习（RL）与智能体都将受制于内存瓶颈。这只股票先是暴涨了 16 倍，随后又暴跌了三分之二。本章将带你一窥我们的投研方法：切入上游而非紧盯下游，预判技术演进方向及其深远影响，以及这套方法论是如何落地到我们过往几笔核心投资中的。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>你不得不对其来自于硅谷产业链的出身背景佩服，华尔街分析师要到2026年2月openclaw席卷全球时，才有更多的关于存储的分析；2025年1月，也就是deepseek冲击前一个月；</aside>
+<p>在 <mark class="hl">2025 年 1 月</mark>的第一封致投资者信中，我们曾写道：「有一家公司将被视为强化学习（RL）时代的英伟达（Nvidia），它正是我们的第一大重仓股。」<mark class="hl">这家公司就是 SK 海力士</mark>。虽然此前我们曾与部分投资人私下探讨过这笔持仓，但从未在信中正式着墨。如今，是时候回望这段历程，为这笔投资写下一份应有的复盘。</p>
+<p>2024 年 11 月基金成立之初，我们便开始建仓 SK 海力士，初始买入区间在 18 万韩元（₩180K）左右（当时公司市值大约 1000 亿美元）。彼时，存储板块正深陷冷宫。整个行业刚刚经历了一轮残酷的下行周期：随着疫情后积压的库存逐步出清，DRAM 价格在 2022—2023 年间断崖式下跌，利润率彻底崩塌。海力士的投资者——主要集中在亚洲——满眼只有周期波动，普遍对 AI 持怀疑态度。</p>
+<p>这恰恰造就了一个极具非对称性的投资机会。当时该股的估值大约在 1 倍远期市净率（P/B）左右——这几乎就是它在历史上行业寒冬、公司失血、周期惨淡时期的估值底部。因此，<mark class="hl">即便我们的核心判断大错特错，未来 12个月的下行空间也不过是横盘不涨；但一旦我们判断正确，公司盈利将迎来爆发式增长</mark>，我们认为自己有望赚取好几倍的回报（2024 年 9 月，我们对海力士的乐观情景目标价是 2027 年达到 200 万韩元（₩2M），即大约 1万亿美元市值——我们当时推介这只股票时常说：「这是一家市值 1000 亿美元、但本应值 1 万亿美元的公司」）。</p>
+<figure class="fig"><img src="assets/img_09_p79.jpg" alt="原文图表 · 中文译本第79页" loading="lazy"></figure>
+<p class="fn">图 46： 海力士股价走势及其在我们多头组合中的仓位占比。基于我们的逆向判断、非对称赔率结构与深度信念，海力士在基金历史的大部分时间里都是我们的第一大重仓股。随着海力士股价大幅上涨，我们逐步减持了部分仓位。</p>
+<p>但还是让我们从头说起。与我们一贯的投资流程一样，这笔投资始于几项关键的自上而下（top-down）洞察，源于我们对 AI 技术演进版图及其连锁影响的整体推演。我们在本信第一部分已对这些<mark class="hl">洞察作过回顾</mark>：</p>
+<p>1）我们预见到训练范式将向强化学习（RL）迁移，RL 训练将占据训练算力的很大一部分（而不再是以往的传统预训练工作负载）。</p>
+<p>2）RL 将使模型能够胜任时间跨度长得多的任务，也就是说，测试时算力（test-time compute）将从「用一小段话快速回答一个问题」扩展到「智能体消耗数百万个 token 来完成复杂项目」，从而极大地推高推理需求。</p>
+<p>这些趋势对 AI 计<mark class="hl">算意味着一场至关重要的范式转移</mark>：这类工作负载对内存的渴求极其惊人。<mark class="hl">推理受制于内存</mark>，而非计算能力（FLOPS）——而 RL 训练本质上是一种类推理工作负载。42在 RL 及类似工作负载中，AI 实验室在现有芯片上往往只能榨出不足 5% 的 FLOPS 利用率；它们的工作负载被内存带宽死死卡住，导致芯片上的绝大部分算力单元只能闲置空转。随着智能体工作负载令任务时间跨度呈爆炸式拉长（即模型从「5 分钟」的对话式任务跃迁至长达数小时的 Claude Code 式任务，从数百个 token 跃迁至数百万个 token），KV 缓存（KV cache）对内存的占用水涨船高，这一瓶颈愈发凸显。</p>
+<p>2024 年底 o1-preview 和 o3 的发布，印证了我们对 AI 发展方向的技术判断（即通过大规模 RL 训练，并借助测试时规模化扩展实现「推理」能力的模型）。<mark class="hl">我们人脉网络中敏锐的行业观察者也进一步印证了我们的猜想：</mark></p>
+<p><mark class="hl">整个行业将被内存（尤其是内存带宽）卡住脖子。</mark></p>
+<p>因此，我们的观点不仅是 AI 芯片的需求将继续增长——更重要的是，这些芯片的内存密集度将急剧攀升。换言之，内存需求的增速将远超 AI 芯片整体需求的增速。将我们的需求测算与供给数据一对比，一场严重的供应紧缺跃然纸上。这一全新 AI 范式的核心瓶颈，正是内存。</p>
+<p>此外，存储产业链也是我们另一项核心判断的主要受益者：<mark class="hl">我们当时认为，市场习以为常的英伟达垄断格局终将终结，TPU、Trainium 及其他定制芯片（ASIC）的份额将会上升</mark>。围绕英伟达芯片的竞价战，将向供应链更深处传导，演变为一场针对内存的竞价战。</p>
+<p>到 2025 年中，我们进一步拓展了这一判断：通过建模我们发现，测试时算力的爆发也在急剧推升通用计算（general-purpose compute）的需求。<mark class="hl">智能体的兴起意味着你需要更多传统（即 CPU）</mark>服务器来运行 RL 环境并承载智能体推理——这为配备于这些 CPU 服务器的传统 DRAM 带来了可观的增量需求。</p>
+<p class="fn">42 打个直观的比方，你可以把 RL 训练理解为「把同一项任务尝试 10 次，然后拿模型做对的那一次推演轨迹（rollout）来进行训练」。其中「反复试错」的那一部分，本质上就是推理。</p>
+<figure class="fig"><img src="assets/img_10_p81.jpg" alt="原文图表 · 中文译本第81页" loading="lazy"></figure>
+<p class="fn">图 47： 我们起步时，预训练占据了工作负载的绝大部分，但我们预见到它终将萎缩为工作负载中的一小部分。这彻底改变了芯片的需求规格与设计权衡。</p>
+<p>在这些自上而下判断的驱动下，我们在 2025 年冬春两季投入了大量精力，对存储行业——尤其是 SK 海力士</p>
+<p>——开展了深入的自下而上（bottoms-up）研究：我们拜访了深耕行业数十年的资深人士，摸清各家存储企业之间核心的技术与工程差异，并甄别哪些信息源可靠、哪些不可靠。</p>
+<p>研究越深入，我们对海力士的信念就越坚定。海力士拥有行业最顶尖的高带宽内存（HBM，AI 加速器不可或缺的组件），并在品质与良率上展现出显著的工程优势。事实上，我们相信内存正在演变为一种技术差异化程度越来越高的产品，而 AI 买家会强烈倾向于性能更优异的内存，因为它直接决定了其整个技术栈的速度上限。与此同时，与美股上市的美光（Micron）相比，SK 海力士的交易估值还存在大幅折价，按不同指标计算折价高达30%–50%。</p>
+<p>最关键的一点在于，<mark class="hl">行业根本没有多余产能</mark>：鉴于我们的需求测算与市场其他所有人的预期存在巨大鸿沟，只要我们是对的，市场就必然爆发一场剧烈的 DRAM 供应危机。2024 年，AI 在整体存储需求中所占份额尚小，但按照我们推演的增速，它很快就会占据举足轻重的份额——而扩产根本来不及，因为新建晶圆厂（fabs）动辄需要数年时间。内存将成为 RL 与推理大爆发的核心瓶颈，而放眼市场，似乎没有一个人为即将到来的一切做好了准备。</p>
+<p>存储同时也是供应链中相对接近「自由市场」的一个环节。存储厂商早已习惯在景气上行期大幅提价（然后在供给宽松时价格崩塌），这与供应链中其他未必会充分行使定价权的环节（例如台积电（TSMC））截然不同。</p>
+<p>内存明明是 RL 时代的瓶颈所在，此前却只分得了所创造总价值中极微薄的一杯羹，因此我们认为价格拥有巨大的上涨空间。面对这场迫在眉睫的供不应求，我们预见到内存价格将一飞冲天，由此释放的惊人盈利足以数倍覆盖公司市值。</p>
+<p>这幅图景意味着，如果我们在存储需求上的判断成立，海力士对应未来 12 个月每股收益（EPS）的估值倍数甚至低于 1 倍。<mark class="hl">海力士在 AI 芯片上赚到的钱将超过台积电，而其市值却不到台积电的十分之一。</mark>按市盈率（P/E）衡量，海力士是各大半导体指数中最便宜的半导体股票——尽管在我们看来，它是对我们所预期的核心AI 趋势最具业绩弹性的半导体公司。我们爱极了这种风险收益比。</p>
+<p>2025 年 3 月，我们首次赴韩国拜访了 SK 海力士首席执行官郭鲁正（Kwak Noh-Jung），共同探讨 AI 带来的历史性机遇。当时，管理层对行业前景的看法<mark class="hl">依然偏悲观</mark>——<mark class="hl">我们试图向他阐释为何我们认为海力士的业务即将迎来井喷，但我不确定他当时是否真的相信了我们。</mark>待到 2025 年秋冬之际，我们再次登门拜访这位海力士掌门人时，亲眼见证了这期间市场发生的剧变以及我们的预言如何一一应验，他此刻已迫不及待地想听听我们的见解。而在最近，我们又在美国与 CEO 及管理层成员进行了会面。我们还与位于圣何塞（San Jose）的海力士美国团队建立起了紧密的协作关系。43 我们还促成了海力士与 Anthropic 的首次会面。7 月，我们作为基石投资者，锚定了海力士美国存托凭证（US ADR）的 IPO。</p>
+<p class="fn">43 我们发现，自己往往能与所投企业的管理层建立起深厚的合作关系。这些公司的业务通常正开始受到 AI 浪潮的强力驱动，因此我们掌握的前沿信息与关键数据点，能够为它们的资本配置等重大决策提供切实的参考。</p>
+<figure class="fig"><img src="assets/img_11_p83.jpg" alt="原文图表 · 中文译本第83页" loading="lazy"></figure>
+<p class="fn">图 48： 随着向强化学习（RL）与智能体范式的迁移，我们预见到内存密集度将不断攀升，并最终引发一场存储供应紧缺。</p>
+<figure class="fig"><img src="assets/img_12_p84.jpg" alt="原文图表 · 中文译本第84页" loading="lazy"></figure>
+<p class="fn">图 49： 起初，存储在下游每新增 1 吉瓦（GW）算力所创造的毛利中仅占极小比例（见 2024/25 年），因此一旦存储如我们所料成为核心瓶颈，其提价空间便极为广阔。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>多灾多难的存储股，2025年夏天就被做空过一次----硅谷背景的Leo和华尔街背景的分析师的认知确实是巨大反差---但，也要认识到，华尔街的力量不容低估---这种力量与其认知偏差与否无关；就是POWER</aside>
+<p><mark class="hl">2025 年夏天，海力士遭到卖方分析师的普遍下调评级</mark>，并在随后数月内沦为短期快钱基金（fast-moneyfunds）扎堆做空的目标。卖方分析师声称他们与公司沟通过，据说公司表示明年的订单（无论量还是价）都相当平庸。更有甚者宣称，三星正在技术能力上实现反超，并即将掀起价格战摧毁行业利润。时过境迁，如今已经很难还原当时的市场情绪（毕竟在随后的 12 个月里，市场对存储板块的情绪发生了翻天覆地的逆转！）——但当时海力士确实被大举做空，对冲基金普遍充满疑虑，海力士在 AI 板块中表现垫底，放眼望去似乎全都是利空。</p>
+<p>多亏了我们前期扎实的功课，我们得以看清背后的真相。关于三星反超的传言被严重夸大了。最重要的是，我们深知海力士自身对终端需求其实缺乏前瞻能见度，而且其口径通常偏负面（韩国企业在对外沟通时向来比美国企业保守得多）。我们断定，尽管卖方声称直接与公司进行了沟通，但这些不过是毫无增量信息的 FUD（恐慌、不确定与怀疑情绪），我们应当坚守阵地（并加倍下注）。</p>
+<p>倘若我们此前对公司的研究不够透彻，很可能会在那波震荡中被洗出局——<mark class="hl">当公司自己都说生意不好做，</mark>且该国大部分媒体都在宣称它即将丧失技术优势时，<mark class="hl">敢于站在所有人的对立面需要极强的信念</mark>。最终，我们借这轮回调之机果断加仓，并将部分持仓以 Delta 中性的方式置换为场外（OTC）看涨期权（当时场外隐含波动率报价处于 40% 多的高位至 50% 多的低位区间，此后已飙升至 70% 中段水平）。</p>
+<p>到 <mark class="hl">2025 年底，世界开始呈现出截然不同的面貌</mark>。HBM 需求扶摇直上，并以超过 3:1 的比例吞噬了传统 DRAM的比特产能。这与 AI 对传统 DRAM 的增量需求相互叠加，导致市场陷入严重供不应求。从 2025 年第三季度到2026 年第三季度，DRAM 价格飙升至原来的四倍，海力士的季度营业利润则暴增了 7 倍。据我们测算，海力士当前的年化营业利润运行速率已超过 2000 亿美元（别忘了，我们刚开始买入时它还只是一家市值 1000 亿美元的公司！），且仍在高速增长。尽管这两年来我们一直是整个对冲基金界海力士的头号死多头，<mark class="hl">但事后看来，连我们当时的看多程度都还不够激进</mark>。随着内存价格飞涨，普通消费者甚至都买不起 PlayStation 和 Xbox 游戏机了。44 从 2024 年底/2025 年初我们在 18 万韩元（₩180K）左右的初始建仓，到 2026 年夏季飙升至 290 万韩元（₩2.9M）的峰值，海力士股价较我们的起点暴涨了 16 倍。</p>
+<p>海力士及其同行一跃成为全场最耀眼的明星。客户们纷纷开出条件诱人的长期供应协议（LTA），以求锁定产能。部分存储厂商接受了这些协议，以换取保底价格和预付款，代价则是对一定数量的比特供应接受价格上限。<mark class="hl">我们花了不少时间与海力士深入沟通，向他们展示我们此前也曾向各位呈现过的诸多图表与预测，阐述我们为何认为存储价格还将继续走高，以及客户此时抛出 LTA 协议，本质上是想把存储厂商逐个击破。</mark></p>
+<p>最终，海力士在签署这些 LTA 时比部分同行坚持得更久，协议条款也确实有所改善。如今我们相信，海力士近期签署<mark class="hl">的部分 LTA 仅设价格下限、不设价格上限，从而保留了极具价值的上行弹性敞口。</mark></p>
+<p class="fn">44 Carl 五年前就曾向我预言过这一幕（因为 AI 的崛起，再也没有 PlayStation 了……）……真是令人记忆犹新！</p>
+<p>随着近期市场对 AI 情绪转空，截至 2026 年 11 月，海力士股价已回落至接近 100 万韩元（₩1M），较夏季峰值回撤了近三分之二。<mark class="hl">如今，海力士的交易估值仅为我们预测的 2027 年盈利的约 2 倍、2027 年底账面价值的 1倍。</mark>我们在本信前文已经剖析过市场当下的主流叙事：AI 盈利只剩最后一年，随后便会崩盘。公司目前正在大手笔回购股票，<mark class="hl">按当前股价计算，到明年年底海力士将有能力回购公司一半以上的股份</mark>。结局无非只有两种：</p>
+<p>要么估值倍数迎来扩张，要么我们成为留在桌上的最后一批外部股东……</p>
+<h3>铠侠（Kioxia）、闪迪（Sandisk）与 NAND 闪存</h3>
+<p>我们对 DRAM 的研判，顺理成章地将视线引向了 NAND 闪存。从历史上看，NAND 闪存的价格比 DRAM 便宜约 40 倍，而其可用比特产能则是 DRAM 的 25 倍。在一个 AI 需求远远甩开 DRAM 供给的世界里，这自然会倒逼极富创造力的 AI 开发者寻找替代方案——我们不禁思索，他们会不会转向 NAND 闪存？即便 NAND的性能要逊色得多，但你可以用便宜得多的价格买下海量的容量。此外，我们还敏锐捕捉到了诸如高带宽闪存（HBF）等前沿技术探索，这些技术有望将 NAND 的带宽提升至接近 HBM 的水平。</p>
+<p><mark class="hl">2025 年 9 月，我们以 11 美元</mark>45 的价格买入了第一批闪迪（Sandisk）股票，不过当时只是一笔较小的试探性仓位。2026 年 6 月，闪迪股<mark class="hl">价最高触及 292 美元</mark>，较我们初始建仓价上涨超过 27 倍（随后在 <mark class="hl">2026 年 11 月再度跌破 80 美元）</mark>。</p>
+<p>过去，<mark class="hl">NAND 闪存的价值量向来很低。更多的 DRAM 意味着手机能够运行性能更强的操作系统和应用程序（更大的运行内存）；而更多的 NAND 闪存，仅仅意味着你能多存几张照片。</mark></p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>理解这两类存储很重要哦</aside>
+<p>更糟糕的是，NAND 闪存所分得的价值占比极低。去年，苹果公司向 iPhone 买家收取的 NAND 闪存溢价高达每 GB 约 0.78 美元（对比 512GB 与 256GB 版本 iPhone 的差价），而其采购成本仅约 0.06 美元。这背后的症结在于 NAND 行业格局尤为恶劣：DRAM 市场由三家巨头主导，而 NAND 市场却有六家玩家混战。此外，NAND 产能可以随着厂商堆叠更多层数而自然增长，无需受限于添置全新设备；相比之下，DRAM 必须攻克微缩存储单元这一高难度技术关卡，这使得 NAND 更容易滑向产能过剩。</p>
+<p class="fn">45 所有价格均已做拆股调整。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>仅仅一句话，就给你解释了NAND存储类型的关键作用---使用过AI的人都有体会，问题发出去了，指令发了，但突然断网了，再次链接之后，是重新开始还是续上......在我所触及的华尔街分析师报告中看不到这样的通俗解释，他们用的是很拗口的专业描述.....这种理解的延滞感带来的是投资的先机缺失。</aside>
+<p><mark class="hl">AI 彻底改写了客户采购 NAND 闪存所能获取的价值</mark>。当模型处理长跨度任务时，它们会不断累积已处理内容的缓存，以供后续步骤调用。<mark class="hl">如果一个会话被暂停并在之后恢复，系统只有两种选择：a）丢弃缓存并在之后重新计算（这将耗费极其昂贵的 GPU 与 DRAM 算力时间），或者 b）将其暂存至 NAND 闪存中</mark>。由于 DRAM与 NAND 之间的成本落差如此悬殊，这种替代效应自然会将 NAND 的价格中枢向 DRAM 拉近。</p>
+<p>这还远非 NAND 闪存在 AI 数据中心中的唯一用武之地。<mark class="hl">智能体需要随时调取企业庞大的语料与信息库；</mark>多模态模型更是在源源不断地吞吐海量数据。NAND 闪存正从「帮你妈妈多存几张照片」，跃迁为「赋能人工智能的运转」，其均衡价格中枢自然理应重构。如今，AI 系统正开始专门针对 NAND 闪存进行架构设计，而NAND 供应商也在推出贴合 AI 需求的新一代产品，例如铠侠（Kioxia）牺牲部分容量以换取极速读写的 XL-Flash，以及重新设计 NAND 结构以实现并行读取、并将其紧邻 GPU 放置以最大化吞吐量的高带宽闪存（HBF）。</p>
+<p>在如此强劲的需求背景下，供给端的响应难度却远胜以往。许多 NAND 厂商同时也是 DRAM 制造商。新建一座晶圆厂耗时四年，面对 DRAM 领域的严重缺货，同时涉足 NAND 与 DRAM 的双线供应商正将新增产能优先倾斜给 DRAM，从而进一步掣肘了 NAND 的供给增长。</p>
+<p>我们在 NAND 身上看到了与 DRAM 如出一辙的演进路径：首先，AI 带来的增量需求会将市场推向供不应求；</p>
+<p>随后，由于 AI 客户创造的边际价值远高于传统客户，他们将把 NAND 的价格一路竞价推升至历史最高水平。</p>
+<p>基于这些更为精细的判断，我们<mark class="hl">在 2026 年 1 月大举加仓了铠侠（Kioxia）和闪迪（Sandisk）。</mark></p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>NAND的华尔街投研分析，直到5月左右才冒出来</aside>
+<p>在 1 月份形成这套逻辑之后，我们曾到产业链中四处摸底，但当时并没有找到太多印证性的蛛丝马迹。彼时，英伟达虽然推出了一种利用 NAND 进行 KV 缓存卸载（KV cache offloading）的硬件形态，但我们在市场上找不到任何实际买家或使用者。然而，我们深知其背后的经济学逻辑坚不可摧——尽管具体技术细节尚未完全打通，但我们确信，随着全行业耗尽 DRAM 比特产能、被迫四处寻找替代品，市场终将朝着我们预判的方向靠拢。</p>
+<p>自去年年底以来，NAND 闪存价格已飙升至原来的三倍以上，铠侠与闪迪的股价也从 1 月底至高点上涨了 4–5倍。如今，我们已经捕捉到明确的产业信号：整个行业正在围绕 NAND 设计新一代系统架构，各大 AI 实验室也已开始直接下单采购。</p>
+<p>近几个月来，铠侠和闪迪随同整个 AI 交易主线一道大幅下挫（<mark class="hl">铠侠回撤幅度高达 80%）</mark>。如今，铠侠的估值已低于我们预测的 <mark class="hl">2027 年盈利的 1 倍（仅为 2027 与 2028 年合计盈利的 0.2 倍</mark>）。按照我们的测算，<mark class="hl">公司产生的现金流足以在明年年底前回购其四分之三的市值</mark>。再一次地，要么股价上涨，要么我们成为留在桌上的唯一外部股东。</p>
+<p>在当前市价下，我们认为铠侠再次呈现出一个极具非对称性的投资机会，它也依然是我们的核心重仓股之一。</p>
+<h3>我们的投研之道</h3>
+<p><mark class="hl">我们在存储产业链——无论是 DRAM 还是 NAND 闪存——的这段投资历程，正是我们整体投研方法论的缩影。</mark></p>
+<p>从第一天起，我们投资团队开展工作的方式，就如同置身于一家前沿 AI 实验室的战略团队之中。我们<mark class="hl">紧盯 AI的技术进展，并顺藤摸瓜推演其连锁反应：核心的技术不确定性与演进轨迹是什么？这些突破将解锁哪些新能力、催生哪些全新的收入来源？它们会对 AI 算力提出怎样的硬性要求？特定上游生产要素的市场将如何调整，哪些新的供需弹性将被激活？哪些行业将率先受到波及？如果我们关于 AI 演进轨迹的那些「疯狂信念」最终成真，还会在整个经济体系中引发哪些深远震荡？凡</mark>此种种，不一而足。</p>
+<p>另一种常见的做法则是<mark class="hl">切入下游：打个比方，就是盯着流水线数出货的芯片数量</mark>。但这种做法的致命硬伤在于，它本质上是一个滞后指标。下游企业自己往往也蒙在鼓里；他们远离旧金山（SF）。存储厂商当年根本没有预见到内存价格会如火箭般蹿升。即便是超大规模云厂商（Hyperscalers），也往往是滞后指标而非领先指标：<mark class="hl">微软在 2025 年春季曾收缩数据中心租约，浑然不知智能体浪潮已箭在弦上，结果后来不得不以高得多的代价采购算力来填补缺口。</mark></p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>2025年开始确实是倒春寒，deepseek冲击，先是传导到英伟达超跌，进而引发整个硅谷和华尔街热议，我对此情景记忆深刻，因为彼时中国春节，我在几乎空荡的深圳的某个星巴克，尽管冬日阳光穿过玻璃很温暖，我在客户电话会议上感到惊慌的寒意</aside>
+<p>唯有深刻洞悉 AI 发展最底层的根本驱动力及其外溢影响，我们才能在市场反应过来之前，勾勒出一幅极具差异化的先发图景。</p>
+<p>我们在海力士以及闪迪/铠侠上的征程，生动诠释了我们如何尝试将自上而下（top-down）与自下而上（bottoms-up）的投资方法融为一体——将关于 AI 演进方向的关键洞察，与针对远离旧金山的传统行业及企业的扎实自下而上调研相结合，在逆向且极具非对称性的逻辑上重仓出击，让深度认知与坚定信念大放异彩。这段经历也折射出我们自创立基金以来作为投资人的成长：在一个全新行业中织就深厚的人脉网络，并与企业管理层建立起富有成效的深度对话。</p>
+<p>我们将这套相同的打法复制到了许多其他投资标的之上。我们将在附录 A 中进一步分享其中的几个案例。</p>
+</section>
+
+<section class="section">
+<div class="section-label">05 · Analysis</div>
+<h2>IIc. 现货算力：递归自我改进（RSI）的微观经济学含义</h2>
+<p><mark class="hl">一块 H100 的功耗约为 1 千瓦</mark>，其处理能力大致相当于一个人类大脑。过去，它每小时赚取约 1–2 美元。随着模型演变为「虚拟实习生」，这一数字已升至每小时 5–10 美元。随着递归自我改进（RSI）生根发芽、我们逼近超级智能，<mark class="hl">我们认为这一数字将攀升至每小时数百美元以上</mark>。</p>
+<p>前文我们将 RSI 趋势描述为 AI 领域——乃至整个世界——正在发生的最重要事件。在这里，我们想探讨过去六个月来成为我们新关注焦点的一个核心投资表达。</p>
+<p class="fn">kerwin:我多次强调，从token成本角度转换为收入，是简单却又非常重要的视角；媒体始终盯着成本项；</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>kerwin:我多次强调，从token成本角度转换为收入，是简单却又非常重要的视角；媒体始终盯着成本项；</aside>
+<h3>RSI 意味着美元/千瓦时（$/kWh）的持续攀升</h3>
+<p>RSI 最重要的微观经济体现是什么？我们认为<mark class="hl">是每千瓦时收入的增长</mark>。</p>
+<p>在「旧时代」——即 2023–2025 年间由 OpenAI 担任领先实验室的格局下，每千瓦时收入大致持平。这本身就已经颇为惊人：OpenAI 的算力规模（以吉瓦计）每年保持 3 倍增长，但不仅没有出现边际收益递减，收入反而与算力呈线性同步扩张。模型能力随算力增加而提升，而模型进步所打开的潜在市场规模（TAM），正好抵消了算力供给增加带来的边际收益递减。OpenAI 得以不断扩大吉瓦级算力规模并同步扩大收入，其总算力每千瓦时约赚取 1.2 美元，折合推理算力每千瓦时约 2.4 美元。46</p>
+<p class="fn">46 假设其一半算力用于提供推理服务。</p>
+<p>然而今年，随着模型进步加速，如今的领先实验室 Anthropic 打破了这一趋势。随着模型变得愈发实用——从聊天机器人跃升为智能体/「虚拟实习生」——与此同时算力供应日趋紧张，每千瓦时收入开始一路走高。整个2025 年，Anthropic 的每千瓦时收入都低于 OpenAI。但自 <mark class="hl">2026 年初</mark>从 OpenAI 手中接过领先实验室的接力棒以来，其<mark class="hl">每千瓦时收入已翻了两番，达到约 2.70 美元，而其推理算力的每千瓦时收入更是高达约 11 美元。</mark></p>
+<figure class="fig"><img src="assets/img_13_p89.jpg" alt="原文图表 · 中文译本第89页" loading="lazy"></figure>
+<p class="fn">图 50： 在「旧时代」，每千瓦时收入大致持平，收入随算力吉瓦数的增长呈线性扩张。过去九个月里，随着模型进步加速，每千瓦时收入已开始攀升。</p>
+<p>在这里引入一个直觉类比会很有帮助。做一个极其粗略的近似：一块 H100 的浮点运算能力（FLOPS），也就是处理能力，大致相当于一个人类大脑，47 且功耗约为 1 千瓦。因此，我们可以把「每千瓦时收入」近似理解为「相当于一个人类大脑的算力每小时创造的收入」。</p>
+<p><mark class="hl">低薪人类知识工作可能赚取 15 美元/小时 ≈ 15 美元/千瓦时</mark>。</p>
+<p>能力极强的人类可以赚取数千美元/小时 ≈ 数千美元/千瓦时。</p>
+<p>直到不久前，模型在推理算力上<mark class="hl">每千瓦时仅赚取约 2 美元</mark>。而今年，领先模型已经开始在推理算力上赚取约10 美元/千瓦时。48</p>
+<p class="fn">47 对人脑计算能力的估算横跨多个数量级。</p>
+<p class="fn">48 这些数字基于存量算力装机基数估算，其中混合了新旧芯片。我们估计新款芯片的每千瓦时性能大约是旧款的 2 倍，因此这大约 5 倍的增长中，绝大部分来自模型在同等算力下赚取了更高收入。</p>
+<p>这在我们与人类的类比中非常符合直觉：今年，模型在广泛使用场景中已经达到了实习生或外包软件工程师的水准。</p>
+<p>直到不久前，一块 H100 的租金约为 1 美元/千瓦时，为其出资方带来尚可的回报。而今年年中，我们看到短期合约的定价已达到约 4 美元/千瓦时，这意味着不到两年即可收回硬件成本。49我们的主张：<mark class="hl">未来一两年内，我们预计 AI 模型在将 FLOPS 转化为经济价值方面的能力，将媲美最聪明的人类。</mark>我们认为每千瓦时收入有望继续攀升——在极端情形下，这可能会像最聪明人类的时薪一样达到数千美元/千瓦时，较当前水平还有 100–1000 倍的上涨空间。</p>
+<figure class="fig"><img src="assets/img_14_p90.jpg" alt="原文图表 · 中文译本第90页" loading="lazy"></figure>
+<p class="fn">图 51： 算力过去创造的收入和出租价格大约都是 1 美元/千瓦时。近来，推理算力已能创造超过 10 美元/千瓦时的收入。按照人类大脑的类比，创造 1000 美元/千瓦时的价值是完全可能的。</p>
+<p>我们可以从 RSI 的机制来理解这一现象：</p>
+<p>在「旧时代」，算力扩张与算法进步大致同步推进：两者每年各贡献 0.5 个数量级（OOM）的有效算力，大约相当于每年 3 倍。</p>
+<p>更多算力会导致单位算力的边际价值递减，但算法进步的持续推进提高了单位算力的回报，从而使单位算力的总体价值保持恒定。</p>
+<p>如今，RSI 正在极大加快 AI 的进步速度。但这种加速完全偏向算法进步一侧——各大实验室在算力规模扩张上仍保持在</p>
+<p class="fn">49 根据我们估算，在 2026 年 5 月达成的协议中，SpaceX 向 Anthropic 出租了一批混合 Hopper 与 Blackwell 芯片的集群，综合价格约为 3.50 美元/千瓦时。近来，这一价格已上调至超过 5 美元/千瓦时。</p>
+<p>每年 0.5 个数量级（每年 3 倍），但在算法进步的扩张速度上或许已达到每年 1.5 个数量级（每年 30 倍）。</p>
+<p>算法进步推高单位算力回报的速度，超过了更充裕的算力供给造成边际收益递减的速度。</p>
+<p>RSI 意味着模型正变得越来越强，从而使经济实用性的增长快于算力供给的增长。因此，美元/千瓦时（$/kWh）正在节节攀升。</p>
+<h3>美元/千瓦时攀升的受益者</h3>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>成本项温和增长，但是产出向上的空间更大，远超成本项；价值捕获在AI模型公司；</aside>
+<p><mark class="hl">如果这一「RSI 驱动每千瓦时收入上升」的论点成立，将有两大主要受益者：</mark></p>
+<p>领先实验室。 它们每吉瓦算力的收入随之攀升，利润率也水涨船高。领先实验室过去以约 1 美元/千瓦时的价格长租算力，以 2 美元/千瓦时的价格出售推理；如今它们可以按 10 美元/千瓦时出售推理，<mark class="hl">不久后或许能卖到 100 美元/千瓦时</mark>。对于已经锁定成本的存量算力（例如通过长期合约锁定），其毛利率会从百分之十几跃升至如今的 85%，未来甚至达到更为极端的毛利率水平。我们已经在 Anthropic 不断增强的盈利能力中开始看到这一点。</p>
+<p>现货算力（短期/「浮动利率」算力）。 尽管迄今为止绝大多数算力都锁定在长期固定价格合约中，但在上述情景下，采用「浮动利率」定价的算力将被竞相抬价。如果领先实验室在边际推理上能赚取 10 美元/千瓦时，它就会乐于以 5 美元/千瓦时的价格采购边际算力来服务更多客户——眼下正是如此。与此同时，对于提供算力的云厂商而言，这是一笔划算得多的买卖：今天新建一座集群的资本开支（CapEx）或许为每千瓦5 万美元，<mark class="hl">摊销折合 1.2 美元/千瓦时，50 若签长期合约只能卖到 1.4 美元/千瓦时，利润微薄。而现在，它们可以按 5 美元/千瓦时出售算力，将利润率从约 15% 拉升至约 75%—</mark>—资本开支回收期也从 4–5 年压缩到大约 1 年。它们的利润和现金流对价格上涨具备惊人的杠杆弹性。51我们在投资组合中已重仓持有实验室头寸。那么现货算力呢？现货算力似乎对 RSI 蕴含着巨大的看涨期权价值。</p>
+<p class="fn">50 供应链价格如今高于以往。过去建造成本较低的老集群，签约价格接近 1 美元/千瓦时。</p>
+<p class="fn">51 在前文关于实验室的章节中，我们讨论过实验室并不像传统意义上糟糕透顶的航空业，而更像高质量的喷气发动机工业企业。</p>
+<p class="fn">不过，航空股有时确实可能成为一笔绝佳交易——比如在新冠疫情后的复苏期，出行需求的意外井喷曾推动拥有庞大机队的航空公司股价暴涨。现货算力就有点像那种情形的极端版本。</p>
+<figure class="fig"><img src="assets/img_15_p92.jpg" alt="原文图表 · 中文译本第92页" loading="lazy"></figure>
+<p class="fn">图 52： 市场假设存在一个「固定体量的任务池」，认为这将导致每千瓦时价格崩盘。我们认为 RSI 会带来恰恰相反的结果。</p>
+<p>我们<mark class="hl">在现货算力上的 RSI 观点，是我们与市场之间最大的分歧之一。</mark>我们认为，市场正在为现货算力价格从明年开始迅速崩盘定价。投资者将上涨的现货价格视作经典的大宗商品周期：认为眼下算力紧缺，但市场很快就会被芯片淹没。按照这种观点，一个终将被填满的固定任务池，叠加不断提升的 token 效率，意味着算力租赁价格即将迎来一轮大幅下调。而<mark class="hl">我们认为 RSI 将持续并加速，推动现货价格继续走高。</mark></p>
+<figure class="fig"><img src="assets/img_16_p93.jpg" alt="原文图表 · 中文译本第93页" loading="lazy"></figure>
+<p class="fn">图 53： 基于 SALP 一般均衡模型构建的现货价格预测，该模型纳入了实验室之间的竞争、AI 不同细分市场的定价动态、算力供应商的算力供给曲线以及诸多其他因素。我们认为，在短期 RSI 更为剧烈的世界里，比图中所示极端得多的情景同样完全可能发生，每千瓦时价格可能冲上数百美元乃至更高。</p>
+<p>我们在今年春天开始探索这些想法。很快，<mark class="hl">一位极为瞩目的同行者现身了：Elon Musk。</mark>在他之前，几乎没有人在有意义的规模上出售现货算力；是 Elon 开创了这个市场。</p>
+<p class="fn">Kerwin：哇，居然和我看到同一个；是的，那些专门搞算力的云服务商，还不如半路出家的马斯克；就是一个字 快；且及早意识到社区的反对是可能的阻滞因素，建设初期，就花费巨大做好社区回馈</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>Kerwin：哇，居然和我看到同一个；是的，那些专门搞算力的云服务商，还不如半路出家的马斯克；就是一个字 快；且及早意识到社区的反对是可能的阻滞因素，建设初期，就花费巨大做好社区回馈</aside>
+<p>今年 5 月，SpaceX 将其 Colossus 园区内的约 32.5 万张 GPU 以每月 12.5 亿美元的价格出租给 Anthropic。6月，它又以每月 9.2 亿美元的价格向 Google 出租了约 11 万张 GPU。这两份合约名义上延续至 2029 年，但任何一方只需提前 90 天通知即可退出，这使其本质上就是现货算力。按我们的估算，<mark class="hl">Anthropic 那笔交易的签约价约为 3.50 美元/千瓦时，Google 那笔约为 5.50 美元/千瓦时</mark>。到了 10 月，Anthropic 的合约重新定价至约 5.50美元/千瓦时，<mark class="hl">上涨了约 60%</mark>（尽管它运行的是一支<mark class="hl">以效率较低的 Hopper</mark> 为主力的集群）。SpaceX 不到一年就能收回其集群的投资成本（而集群的有效使用寿命超过 5 年）。</p>
+<p>其他厂商纷纷跟进。我们在 6 月与 Nebius 管理层会面，详细阐述了我们的现货算力论点。随后的几个月里，Nebius 推出了现货算力项目，并披露短期合约定价为每兆瓦年 4000 万至 5000 万美元，<mark class="hl">折合约 4.50–5.50 美元/千瓦时</mark>，与 SpaceX 相当。CoreWeave 和 IREN 也相继效仿。</p>
+<p>我们预计，短期算力合约将继续作为前沿实验室采购算力的核心组成部分，因为它解决了实验室最棘手的规划难题。数据中心必须提前一到两年锁定承诺，而面对的却是可能增长 5 倍甚至 10 倍的收入。买太多就会破产；</p>
+<p>买太少就只能把客户拒之门外。正如我们在 Anthropic 章节中所讨论的，Anthropic 一直在向倚重现货算力的采购模式演进：提前「偏保守地」买入基础算力，一旦业务表现好于预期，再到现货市场上增购。虽然单价更高，但只在公司经营格外顺利的世界里才需要支付这笔溢价。Dario 最近在接受 Jamie Dimon 采访时形容这一做法就像是「一份保险单」。</p>
+<p>尽管我们认为现货算力投资将带来丰厚回报，但在二级市场上，真正优质的投资表达寥寥无几。由于对现货价格走势的判断不够激进，大多数算力供应商宁愿选择来自投资级客户的长期包销承诺——凭借后者的信用背书，一座集群 80%–90% 的建造成本可以通过债务融资解决——也不愿在现货算力建设上自行承担价格与融资风险。</p>
+<p>即便完全不加杠杆，现货集群的经济性依然极为强劲：按当前的短期价格计算，无杠杆回报率超过 60%，如果回收期维持在一年以内，回报率更是能达到三位数。</p>
+<p>除了 SpaceX 之外（我们非常看好它的现货算力布局，<mark class="hl">但即将成型的航天+汽车大型综合集团稀释了我们对现货算力观点的纯粹表达）</mark>，还有其他玩家正在切入这一市场。</p>
+<p>前文我们谈到过 Nebius。它与 Meta 的交易包含两部分：120 亿美元的承诺容量，以及若 Nebius 要求则 Meta必须承购的另外 150 亿美元容量。Nebius 可以拿 Meta 的承购承诺做抵押去举债，然后把算力卖给出价最高的买家。</p>
+<p>另一个例子是参与英伟达（Nvidia）AICP 项目的 Sharon AI（股票代码：SHAZ）。英伟达已向 Sharon 担保了 40,000 张 GPU 在六年内的最低 49 亿美元保底收入，折合约 1.30 美元/千瓦时。贷款方以这一保底收入为依据提供融资，而 Sharon 则将超出保底线部分的收入与英伟达对半分成。许多新兴云厂商（neoclouds）放弃了这一架构，因为在它们偏低的现货价格假设下，让渡一半上行收益显得代价太高。今年 6 月 Sharon 宣布这笔交易当天，其股价收盘大跌 13%。而我们对同一份合同的解读截然相反——它是二级市场上可获得的最佳现货算力结构：依托英伟达的信用拿到低成本融资。我们决定领投对 Sharon 的股权投资。</p>
+<p>哪怕 SHAZ 仅交付其现有的已签约账簿，放弃全部尚未签约的电力资源，并仅按当下长期合约的费率出售AICP 算力，也足以覆盖当前股价。按管理层给出的保守指引费率计算，其股价也应值当前价格的两倍左右。而如果我们对现货价格的判断正确，它可能拥有 10 倍至 50 倍的上涨空间。</p>
+<p>从投资组合视角来看，现货算力在供给端起到了极具价值的对冲作用。供给端凡是可能对其他持仓造成冲击的不利事件，大多反而会让存量算力更加值钱。如果台湾遭到入侵并摧毁了半导体供应链，或者监管限制阻碍了新数据中心的建设，已建成的存量算力将变得愈发稀缺昂贵。</p>
+<p>当然，现货算力在需求端最为脆弱，一旦景气度下行，它也是最先被削减的一环（参见前文我们对 Anthropic算力采购策略的讨论）。<mark class="hl">如果极端政治干预叫停了 AI 进步，现货算力价格就会崩溃。</mark>只有当市场已经为这种崩盘充分定价时（就像眼下这样），非对称收益才会存在。</p>
+<p>此外，正如存储产业链一样，如果我们的预测成真，未来几年产生的现金流将把当前市值收回许多倍。正如我们稍后将讨论的，这在 RSI 时代至关重要。我们在对企业进行投资测算（underwriting）时经常遇到的一个难题是，AI 的飞速进步往往会削弱现有资产的价值（正如我们在「投资 ASI 而非 AGI」一节中所讨论的）。那些护城河在于写了一大堆代码的软件公司，一旦代码变得廉价且毫不费力就能生成，其优势就会大幅缩水。投入数十亿美元积累技术设计 IP 与工程师团队的芯片设计公司，很快也将面临同样境地。今天的算力终有一天同样会被淘汰，但不同于那些以高估值倍数交易、默认未来数十年现金流永续（而这些现金流将被 AI 技术迭代大幅拦腰截断）的应用软件公司、芯片设计公司或半导体设备公司，不断走高的现货算力价格有望在短短几年内就创造出极高的现金回报率。</p>
+</section>
+
+<section class="section">
+<div class="section-label">06 · Analysis</div>
+<h2>IId. 机器人领域的 ChatGPT 时刻</h2>
+<p>我们认为，通用机器人模型已经开始显现出「生命迹象」，而迈向数十亿台机器人的大规模建设，正越来越成为我们投资布局的重点。</p>
+<p>这是一个简短的章节：它是对一个我们预计将在未来一两年里大书特书的主题的预告。</p>
+<p><mark class="hl">机器人归根结底是软件问题，而非硬件问题</mark>。你我都可以远程遥操作现有的机器人，完成经济中的绝大多数体力工作。52 阻碍物理任务自动化的瓶颈一直是模型本身。</p>
+<p>过去几年里，我们见过大量看起来令人惊艳的机器人演示，但细究之下却经不起推敲：驱动它们的模型只能在那个特定的房间、特定的光照条件、特定的机器人本体上，执行那项经过数月专门训练的特定任务。我们距离通用模型还很遥远；机器人领域一直停留在 2010 年代「猫狗图像识别模型」的时代。</p>
+<p>今年春天，我们看到了这一局面发生改变的最初证据：专用机器人模型开始随预训练数据的增加而呈现规模化提升，学习新任务的时间从数月缩短到数天，并且能够泛化到未曾见过的新任务和全新的机器人本体上。我们认为这是一个标志性节点，类似于 2020 年的 GPT-3：单个预训练模型从此只需几个示例就能掌握一项新任务，而不必为每项任务从头重新训练。</p>
+<p>专用模型的进步仍在继续，但最大的颠覆却来自前沿大语言模型（LLM）。今年 9 月，OpenAI 的 GPT-6 Astra在未经任何针对机器人的专门微调的情况下，在公开仿真基准测试 RoboDojo 上拿下了约 29 分，超越了当时所有公开的专用机器人模型。Astra 的物理操作能力似乎主要涌现自通用的多模态训练，而非机器人专用数据。53两个月后，Fable 5.2 在同一基准测试中拿下了约 65 分，而 Anthropic 表示该模型从未在这些任务上接受过显式训练。</p>
+<p class="fn">52 例如，人们有时会指出机器人手指/夹爪缺乏触觉压力灵敏度是一大难题。但事实证明，人类只需几个小时就能学会在没有这种压力灵敏度的情况下，把包括精细操作在内的任务做得几乎一样好。更广泛地说，机器人硬件的诸多局限，只要模型足够聪明就能轻松弥补。</p>
+<figure class="fig"><img src="assets/img_17_p96.jpg" alt="原文图表 · 中文译本第96页" loading="lazy"></figure>
+<p class="fn">图 54： 无需专门的机器人训练，通用前沿模型已开始在机器人任务上超越公开的专用模型。</p>
+<p>话虽如此，需要注意两点：公开的专用模型前沿并不必然代表私有的专用模型前沿，而且这些基准测试也忽略了通用模型相比专用模型在真实世界精密操作中的短板。即便如此，在各实验室尚未投入专门训练资源的情况下，通用大语言模型就已经在机器人领域展现出了强劲的生命迹象。这一趋势甚至已经发展到 OpenAI 近期解散了其专门的机器人团队，将机器人研发工作并入通用模型体系之中。</p>
+<p>就在前沿实验室开始引入专用机器人数据的同时，专用机器人实验室也在通过借鉴大语言模型技术实现阶跃式进步：引入推理能力、视频预训练以及从自身经验中学习，这些方向正展现出令人鼓舞的成果——模型已经能够将一系列动作串联起来，并适应真实世界环境。我们在通往机器人的两条技术路线上都有下注：除了我们重仓持有的 Anthropic 头寸外，我们还在今年春天<mark class="hl">对 Physical Intelligence 进</mark>行了一笔小额投资，我们认为它是这一细分领域的领军者。</p>
+<p class="fn">53 例如参见 Robonomics，《Astra 之后的机器人新时代》（"Robotics’ New Era After Astra"），2026 年 11 月。</p>
+<p>我们正开始看到各种能力直接从数据与算力的通用规模化中「自然涌现」，而不必像过去那样耗费心血逐项攻坚。我们预计未来 15 个月将出现一条陡峭的上升曲线。回想我们在往期信件中讨论过的那句老话：一旦通用模型在某项评测基准上首次显现出生命迹象，通常只需一年左右，进一步的规模化就会将该基准彻底打穿、跑至饱和。</p>
+<p>其结果是，机器人时代的到来可能比我们原先预想的更早：不是在超级智能之后、由自动化研究员攻克，而是与它们并肩而至。</p>
+<p>我们预计「机器人领域的 ChatGPT 时刻」正在逼近，或许就在明年晚些时候。届时模型尚不会臻于完美，机器人硬件产能的爬坡也需要一些时间，但显而易见的是，通用机器人技术行得通。我们将拥有可以「空投」到任意硬件与环境中的模型，只需一点点指令，它们就能自主完成许多体力工作。正如模型在知识工作领域实现了通用智能一样，模型也将具备通用的物理智能，并且——就像培训新员工一样——只需几次示范和反馈，就能上岗胜任专业任务。</p>
+<p>我们认为，届时市场就会清楚地意识到，我们需要将产能扩大到制造数十亿台机器人的规模。（<mark class="hl">花 1 万美元买一台机器人，去干一份年薪成本 10 万美元的工作，听起来简直是一笔妙不可言的买卖……）</mark></p>
+<p>我们认为，未来一年里，这将日益成为我们投资布局的一大核心主题。我们一直在深化对整条供应链的研究，并已开始在二级市场上看到机会。随着我们逼近机器人领域的 ChatGPT 时刻，我们认为市场上将涌现极具吸引力的投资表达：未来几年的实体机器人大建设，将宛如 ChatGPT 问世以来的算力大建设一般。</p>
+<figure class="fig"><img src="assets/img_18_p98.jpg" alt="原文图表 · 中文译本第98页" loading="lazy"></figure>
+<p class="fn">图 55： 一旦机器人模型具备通用物理智能，现有硬件就足以让规模化制造数十亿台机器人以替代和增强人类劳动力变得极具经济吸引力。</p>
+</section>
+
+<section class="section">
+<div class="section-label">07 · Analysis</div>
+<h2>IIe. 投资于人工超级智能（ASI），而非通用人工智能（AGI）</h2>
+<p>随着超级智能使大多数企业的核心资产——熟练员工、知识产权（IP）以及管理能力——变得过时，绝大多数公司将丧失其大部分价值。这其中也包括许多今日的「AI 赢家」。投资人很容易在不知不觉中变成「做多AGI、做空 ASI」。未来将创造出超过 500 万亿美元的财富，同时也会毁灭约 500 万亿美元的财富。真正值得持有的资产，要么是能在普遍性过时到来之前以现金形式赚回自身价值的资产——要么就是《蒙娜丽莎》。</p>
+<p>展望未来三年，我们对 AI 技术与经济演进轨迹的判断，与市场一致预期之间的分歧程度，至少不亚于 2024 年《Situational Awareness》发表之时。在技术层面，除非遭到监管禁令，否则受递归自我改进（RSI）的驱动，我们预计未来三年的进展将比过去三年快得多。在经济层面，<mark class="hl">我们的结论是：这场技术进步将同时开启空前规</mark><mark class="hl">模的价值创造与价值毁灭。</mark>这种价值毁灭——尤其是在占全球总财富份额的相对跑输意义上——可能会极其全面地席卷各类金融资产，包括那些「最高质量」的企业、大多数号称的「AI 赢家」，以及诸多传统避险资产。</p>
+<h3>大多数股票将丧失其大部分价值（至少在相对意义上），包括大多数「AI 赢家」</h3>
+<p>递归自我改进（RSI）的动力学机制以及不断加速的 AI 进步速率表明，AI 模型将在市场愿意向人类付费的一切工作领域实现全面超越——也就是达成人工超级智能（ASI）。这一能力覆盖的范围，远比大多数分析师所设想的 AI 能力影响与扩散路径要广阔得多：它不仅限于个人贡献者层面的知识工作，还涵盖物理世界的任务（无论是指导人类的双手还是机器人的机械手），以及深植于社会互动中的角色，例如管理、创业、销售与谈判。此外，它还包括快速学习与发明新知识的能力。</p>
+<p>这种全面而广泛的智能水平，将彻底压低替代乃至超越全球最大型企业核心估值支柱的成本：</p>
+<p>知识产权（IP）/ 技术人力资本实物资本管理 / 创业能力<mark class="hl">ASI 将首先迅速淘汰当今美国企业的大部分价值来源：知识产权、技术积累以及有组织的人力资本</mark>。至于其余归属于硬资产的价值，其中一部分在奇点（singularity）降临期间将会变得极其稀缺，但它们必须在短短几年的高度压缩窗口期内赚取足够的现金回报——因为随后当 ASI 应用于物理工程与机器人领域时，这些硬资产的重置价值同样会随之崩塌。</p>
+<p><mark class="hl">最先受到冲击的领域</mark><mark class="hl">IT 外包公司</mark>目前的定价仍假设其盈利能够保持合理稳定；显然，AI 将成为其服务远更优越且远更廉价的替代品。软件公司目前的定价仍隐含着持续增长，部分公司甚至被赋予极高增速的预期，然而它们积累的知识产权与软件工程师存量正变得轻而易举地可被替代。应用层公司（即「AI + X」，其价值往往寄托于大模型之上的连接器和用户界面）在一级市场依然享有高昂的风险投资估值倍数——而在这个世界里，通用大模型本身就是产品。（风险投资机构往往是做多 AI、做空 ASI。）</p>
+<p>许多人提出各种论据，试图说明这些商业模式终究能够存续，但这些论点从根本上都假设 AI 能力会停滞不前、继续保持参差不齐的「锯齿状」形态，从而让传统护城河得以在未来数十年里延续下去。有人说「IT 外包公司将负责管理 AI 集成」——但两三年后的超级智能将能够直接进驻企业，访谈每一位员工，吸收公司所有的业务流程与知识，并以远胜于人类顾问的水平将自身集成到任何系统之中。<mark class="hl">有人说「软件公司拥有企业级分销渠道」——但超级智能在销售方面同样会达到超人水准，并且能够轻而易举地将任何旧系统迁移替换</mark>。软件和网络安全公司当前的估值倍数，要求它们在已处于全面自动化边缘的情况下，依然取得多年的持续营收——即便像网络安全这样受益于 AI 衍生需求的公司，也无法维系足够长的时间来赚回其当前估值。有人说「应用层公司将推动 AI 扩散到需要特殊 xyz 条件的细分垂直行业」——即便这话成立，前沿 AI 实验室也很快就会拥有一支自动化 AI 研究人员大军，足以覆盖每一个垂直领域。54 55递归自我改进（RSI）意味着真正获得人类全套能力谱系：绝大多数押注于 AI 渗透受限、影响有限或遭遇瓶颈的观点，背后都暗藏着对能力侧的误判——即隐含地断言「超级智能」在某些领域仍将落后于人类能力。</p>
+<p>但这些还只是 ASI 最容易辨识的受害者——股票市场的其余部分又将如何？</p>
+<p>全球最大的公司市场常说标普 500 指数由 AI 主导，标普 500 面临的最大风险是「AI 叙事终结」。但如果其绝大多数成分股</p>
+<p>——包括几乎所有市值最大的巨头——面临的最大风险恰恰相反呢？</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>RSI抹掉CUDA护城河--或者更广泛的说，会抹掉很多软件公司的优势---这一观点在X上得到马斯克支持</aside>
+<p>英伟达（NVDA）。 想想英伟达及其数万亿美元的市值。该公司拥有数万名才华横溢的工程师和深厚的知识产权，助力其打造顶尖的 AI 芯片设计；拥有支撑其产品的软件与开发者生态（<mark class="hl">CUDA 等</mark>）；凭借与供应链的商业及财务关系，得以锁定实体晶圆厂与制造工厂的产能（尽管它本身是一家无晶圆厂芯片设计公司）；并且拥有强大的管理层与执行力历史记录。<mark class="hl">然而，RSI 威胁着要抹去上述几乎全部价值。</mark></p>
+<p><mark class="hl">AI 模型的演进将使英伟达的工程专长像数学家的技能一样过时</mark>——模型将等同于数以百万计、远比任何人类更出色且更迅速的工程师。这些模型的工作成果将超越并淘汰现有的芯片设计知识产权存量，例如此前赋予英伟达和博通（AVGO）芯片优势的领先 SerDes 知识产权。OpenAI 的 Jalapeno 芯片及其与 AMD 的合作已经显露出这一转变的早期端倪，但在短短几年后回头看，这就像当初模型刚刚学会写出几行代码一样稚嫩。AI 模型将能够设计出远超当前最先进水平、具有颠覆性优势的芯片，而且速度快得多，成本也低得多。56</p>
+<p class="fn">54 部分套壳公司或许能在被淘汰之前设法被收购。Cursor 实现了不错的退出，尽管 Claude Code 已经让他们「适合调用 Claude的好用 IDE」这一产品变得过时——从根本上说，他们组建了一支 SpaceX 看重的强大 AI 团队，本质上是一场打包了多个「Meta 式」天价录用邀约的人才收购（acquihire）。但这种人力资本在几年后将不再具备价值；如果你错过了迅速关闭的退出窗口，就不再有任何终值（terminal value）。这是 ASI 时代几乎所有硅谷式早期初创公司面临的根本难题：市场给予它们的估值，基于的是一支高素质团队，预期他们能够不断开发出潜在市场总规模（TAM）更大的产品。也就是说，其核心价值在于人力资本，而这种资本很快就会大幅贬值。</p>
+<p class="fn">55 提示词工程（prompt engineering）初创公司曾一度享有高昂的估值，直到 AI 模型变得足够聪明，仅凭仓促写就的提示词就能直接「领会」用户意图。</p>
+<p class="fn">56 OpenAI 的模型已经对其自研的 Jalapeño 芯片以及 AMD 即将投入量产的旗舰设计进行了优化。诚然，设计最顶尖的电路或SerDes 需要在仿真之外进行物理测试循环，但随着超级智能模型能够优化仿真并设计出信息量最大的实验，研发周期将被迅速压缩——这正如尽管稀缺的物理 GPU 计算小时数仍是制约因素，机器学习（ML）研究本身却已明显在加速一样。</p>
+<p><mark class="hl">英伟达的 CUDA 等周边软件生态正以同样的方式贬值</mark>：AI 模型能够迅速针对新芯片完成底层优化并压榨其性能，而协调人类开发者社区的优势也随之变得无关紧要。<mark class="hl">在 Anthropic，过去需要数十名工程师耗时数月才能完成的全新芯片平台适配上线（bring-up），如今 Claude 只需几天就能完成。</mark>57在不久的将来，前沿 AI 实验室在逻辑芯片、存储及其他元器件上获得的回报率将高于英伟达，并会将这些上游部件的价格竞拍推高到英伟达无法有利可图地获取额外元器件来生产芯片的程度。</p>
+<p>英伟达的<mark class="hl">供应链协议在短期内锁定了元器件制造产能中的稀缺实物资本</mark>，它可以通过赚取这些锁价协议与边际芯片对 Anthropic 或 OpenAI 的价值之间的价差来获利。但这些协议的期限终究是有限的。</p>
+<p>换句话说，尽管股票市场目前为英伟达折现计价的 AI 利润比任何其他公司都多，但沿着当前的 RSI 轨迹来看，它似乎也无法以现有形态存续超过几年。虽然我们认为英伟达在未来两三年内卖出的芯片将超出市场一致预期，但市场的现金流折现（DCF）模型同样假设它能在未来许多年里持续保持高利润率的芯片销售。我们认为，这份 DCF 将比市场预期早得多地被截断。</p>
+<p>作为很大一部分 AI 算力的「守门人」，我们确实可以设想一种英伟达能从 RSI 创造的价值中捕获足够份额、从而实现正回报的情景——即在其作为关键角色的最后两三年里，它将 GPU 价格提高一个数量级。届时英伟达仍有可能交出强劲的回报，但本质上，它只是内嵌了一组围绕算力租赁、芯片及服务器元器件价格的短期大宗商品交易，以及对其他受这些价格变动影响的公司的投资敞口。而这些交易完全可以通过其他公司以更便宜的价格买到，因为市场正在对英伟达收取溢价估值倍数（相较于存储厂商或新兴云厂商 neoclouds）——而这份溢价买单的对象，恰恰是 RSI 即将摧毁的竞争优势。</p>
+<p>博通（AVGO）、AMD、高通（QCOM）、Arm、新思科技（SNPS）等。 情况与英伟达类似。其他以 20倍、40 倍乃至 100 倍市盈率交易的公司，在 RSI 面前根本无处可逃。它们要么缺乏足够的 AI 上行敞口来覆盖自身市值，同时却要面对 ASI 下行冲击带来的业务崩塌；要么已经签署了锁死短期上行空间的合同，而其高昂的估值却要求远超合同锁定收益的利润回报。</p>
+<p class="fn">57 据 Anthropic 首席算力官 Tom Brown 在 IPO 路演视频中所述：「在过去，接入一个新的芯片平台需要数十名工程师工作好几个月……而它只用了短短 3 天，在基本没有人工干预的情况下，就让 Claude 在 AMD 芯片上跑了起来。」</p>
+<p>阿斯麦（ASML）。 AI 将先淘汰送往现有晶圆厂的芯片设计，随后才会取代阿斯麦的极紫外（EUV）光刻机。</p>
+<p>但 AI 不仅能够发明更优越的替代技术，还能重构整条精密复杂的供应链：凭借在每个领域都能融会贯通并持续突破的模型，同时吸收、重塑或超越无数企业的贡献。阿斯麦因市场眼中的稳固垄断地位而享有天价估值倍数，但它的 DCF 同样会在数年而非数十年内被截断。</p>
+<p>微软（Microsoft）。 Windows 和 Office 将败给更优越的 AI 替代品，而 AI 智能体也将轻松化解迁移切换成本。其高利润率的 Azure 增值服务将会贬值。数据中心虽然能收取合同约定的收入（但很可能因签署了长周期合约而错失现货算力价格飙升的红利），却大概率在原始长约到期后难以获得续约——因为随着芯片设计与数据中心架构的全面跃升，加上机器人化物理制造的普及，两者的重置成本都将急剧崩塌。</p>
+<p>苹果（Apple）。 iPhone 及其在硬件与软件设计上的领先优势，将在工程与产品设计层面被 ASI 跨越式反超。</p>
+<p>当智能体成为核心交互界面、并由聪明的智能体为消费者推荐替代方案时，其隐蔽的「应用商店税」（AppStore taxes）也将被绕过。</p>
+<p>礼来（Eli Lilly）。 制药企业的产品虽然仍享有专利保护，但随着 AI 彻底加速生命科学研发，远更优越、远更廉价（高度大宗商品化）的疗法与药物将让这些现有专利药品迅速过时。</p>
+<p>SpaceX（SPCX）与特斯拉（TSLA）。 埃隆·马斯克非凡的创业与管理履历在今天享有极高的估值溢价，但ASI 将能够规模化地提供更优越的领导力：通晓一切学科的超级明星 CEO 将即时坐镇公司的每一个角落，并随时掌握企业的全部信息。在率领超高速运行的超人级智能体集群方面，它们尤其具备得天独厚的优势。客户与供应商也同样可以调用 ASI 智能体代为谈判以获取更优结果，从而大幅削弱商业摩擦和既有关系网的作用。马斯克商业帝国（Elonverse）或许能在过渡期通过出售算力来为 RSI 供能，或为物理世界的 RSI 提供早期产能，从而赚取惊人的现金流，但在此之后，其资本将不再有望获得任何超额回报。</p>
+<p>诸如此类。你应该明白我们的意思了。</p>
+<p>当今标普 500 指数的大部分价值，并非来自硬资产或账面价值，而是源于知识产权、人力资本及类似要素。超级智能将以远更优越的替代品和低得多的重置成本，将这一切彻底淘汰。</p>
+<figure class="fig"><img src="assets/img_19_p102.jpg" alt="原文图表 · 中文译本第102页" loading="lazy"></figure>
+<p class="fn">图 56： 在美国非金融企业 77 万亿美元的总市值中，28 万亿美元是土地、建筑物、设备和存货，5 万亿美元是入账的知识产权。</p>
+<p class="fn">其余 44 万亿美元并未体现在任何资产负债表上。</p>
+<p><mark class="hl">但那些硬资产本身又如何呢？</mark>许多实物资本资产在 RSI 期间将极具价值，即便它们几年后同样会被淘汰，也完全有可能在 RSI 进程中通过现金流收回其账面价值。然而，许多公司很容易在这个高度压缩的窗口期内未能充分捕获其价值，从而在连这些实物资产的重置成本也发生崩塌之前，未能向股东返还足够的现金。</p>
+<p>台积电（TSMC）。 台积电现有的晶圆厂存量价值非凡。在 RSI 期间，由于新建晶圆厂的速度跟不上需求，它将能够凭借这些稀缺的晶圆厂收取数倍、甚至高出几个数量级的价格，从而将其市值赚回好几倍。即便在英伟达已经过时之际，台积电依然会极具价值。但紧接着，ASI 同样会找上台积电。其人类工程师团队将不再构成优势。ASI 将能够设计出领先数十年的晶圆厂方案，而随着机器人实现大规模量产，它们的首要任务就是以极快速度批量建造这种技术更为先进的晶圆厂产能。</p>
+<figure class="fig"><img src="assets/img_20_p103.jpg" alt="原文图表 · 中文译本第103页" loading="lazy"></figure>
+<p class="fn">图 57： 过去一个世纪美国股市的市净率（Price to Book Value）。道琼斯工业平均指数目前的市净率为 5.8 倍，标普 500 指数约为 5.5 倍；而在 1930 年代至 1980 年代，这一比率大多徘徊在 1 倍至 2 倍之间。美国股市反映的早已不再是账面价值，而是知识产权、人力资本等无形要素。</p>
+<p>真正的风险在于，管理层的失策可能会让即便是台积电这样的巨头也丧失其大部分价值。台积电管理层或许会延续当前不大幅提价的策略（宁愿维护可以延续数十年的客户关系），从而在其所剩无几的关键存续期内，未能赚回足够的现金。</p>
+<p>「AI 赢家」或许面临最大风险AI 与机器人技术将同时淘汰并替代传统的知识工作与蓝领工作，但它们会被不成比例地优先投入到 AI 自身领域——因为那里的边际回报率最高。举个例子，正如我们之前所指出的，全球所有 Claude 用量中约有三分之一都是 Anthropic 的内部用量！芯片设计将成为下一个 AI 投入最为密集的领域之一。而第一批机器人浪潮，将率先被用来建造数据中心和晶圆厂。</p>
+<figure class="fig"><img src="assets/img_21_p104.jpg" alt="原文图表 · 中文译本第104页" loading="lazy"></figure>
+<p class="fn">图 58： 将内部用量与外部用量合并计算，我们估算 Anthropic 的内部用量占到全球所有 Claude 用量的三分之一（1/3）。</p>
+<p>从这个角度来看，「AI 赢家」在某种意义上最直接地处在 AI 颠覆的准星之中。AI 终将颠覆每一个行业，但它会把 AI 价值链上的一切环节列为最优先的颠覆对象。</p>
+<p>大多数「AI 赢家」的现有业务最终都会被这场 AI 革命摧毁。但在这一进程中，它们所推动的价值创造将令市场预期相形见绌——从整体来看，它们产生的现金足以覆盖当今整条供应链总市值的数倍，而对于估值最便宜的环节而言，更是能够赚回市值的许多倍。</p>
+<p>因此，<mark class="hl">在 RSI 期间投资 AI，意味着要确保你不要为市场赋予各家公司的数十万亿美元市值买单——这些市值建立在它们的知识产权和数万名工程师团队之上。相反，核心问题在于：在实物资本和其他资产极度稀缺的极端时期里，一家公司究竟能在一段高度压缩的 DCF 周期内返还多少现金流。</mark></p>
+<p>正是这一逻辑，驱动了我们对存储公司或现货算力提供商这类企业的浓厚兴趣：这些公司能够抓住 RSI 期间价格陡峭飙升的机遇，在高度压缩的时间窗口内以现金形式赚回其市值的数倍，而无需依赖漫长久期的 DCF。</p>
+<p>这也将<mark class="hl">彻底颠覆传统观念中所谓「高质量」企业与「低质量」企业的定义</mark>。在未来几年里，许多传统意义上的「高质量企业」将岌岌可危，而许多「低质量」企业（包括存储这样的大宗商品类产品）却将欣欣向荣。「高质量」企业之所以享有高估值倍数，是因为市场认为它们拥有技术、知识产权和人力资本优势，能够长期维系垄断地位；「低质量」企业之所以估值倍数低廉，是因为它们生产的往往是短缺时会暴涨的大宗商品，却没有可持续的人力资本优势或差异化知识产权。</p>
+<p>RSI 将把这套逻辑彻底翻转。只持有最顶级高质量企业的「堡垒型」投资组合将被证明不堪一击，而「低质量」</p>
+<p>企业反倒能在被淘汰之前，以现金形式赚回其市值的数倍。</p>
+<h3>大多数其他资产同样会丧失其大部分价值（至少在相对意义上）</h3>
+<p>读完上一节后，你开始对股票心生恐惧，决定把财富停泊在「安全资产」之中。遗憾的是，在那里等待你的同样是一记当头棒喝：</p>
+<p>债券。 <mark class="hl">随着实际利率攀升，长久期债券将会暴跌</mark>。问题在于，借贷成本将持续大幅走高——这不仅源于 AI基础设施建设，还源于机器人规模化建设以及由 AI 引发的新一轮高科技工业化浪潮。这些项目的实际回报率将远高于前 AI 时代的水平：花 1 万美元买一台机器人，一年就能赚 10 万美元。面对如此高的实际回报率，资本主义将重新配置资本，从而迫使其他所有领域的门槛收益率（hurdle rates）也水涨船高。实际债券收益率将会攀升，导致长久期债券的价值崩塌。</p>
+<p>黄金。 当你的长久期债券组合惨遭清零，你转而把财富寄托于黄金。遗憾的是，如果由 AI 加速的技术进步意味着我们能在 2030 年代初实现小行星采矿，58黄金就会变得充裕，金价也将随之崩盘。</p>
+<p>房地产。 与股票颇为相似，房地产内部也将出现剧烈分化，但当今绝大多数房地产投资都面临风险。如今房地产价值的大部分反映的是地上建筑物的价值，而其余大部分则源于其在地理上毗邻人口中心与其他实物资产的区位优势。就建筑物而言，机器人化施工将使建筑物的重置成本彻底崩塌。就土地而言，机器人化工业在选址上可以灵活得多——可以建在沙漠里、海洋上，甚至最终走向地球之外——完全不必依赖向城市集聚的人类劳动力。此外，房地产估值折现的是未来数十年的租金收入；飙升的利率将使其净现值（NPV）大幅缩水。</p>
+<p>那么，究竟什么才是安全的？从现在起到比如十年之后，真正能够「买入并持有」（buy and hold）、且至少不会面临丧失大部分价值（哪怕仅是相对于全球总财富而言）重大风险的资产，寥寥无几。</p>
+<p>《蒙娜丽莎》我们能想到的最佳「买入并持有」资产，或许就是《蒙娜丽莎》。现代人类艺术家或 AI 艺术家能否在艺术水准上超越它根本无关紧要；它的价值在于作为一件文化与历史文物而存在，就像我们今天依然珍视粗糙的史前艺术品一样。</p>
+<p>由 AI 驱动的高速技术进步并不会摧毁历史文物的价值；人类（甚至后人类文明！）很可能会出于文物本身的意义而对其抱有浓厚兴趣。更有甚者，历史文物很可能属于奢侈品——生活在后 AI 丰裕时代的富裕文明，会比贫穷文明将更大比例的财富花费在这类物品上——这意味着它们的价值不仅不会崩塌，反而可能在全球总财富中占据越来越高的份额。</p>
+<p>此外，《蒙娜丽莎》还相对便于携带，因此更能抵御在奇点时期可能变得更为普遍的资本征税与资产没收风险。</p>
+<p class="fn">58 回想一下那个经典的梗：「价值 20 万亿美元的小行星」。</p>
+<p>遗憾的是，法兰西共和国并不打算出售它。</p>
+<h3>接力下注序列</h3>
+<p>未来五年将成为选股的黄金时代。在标普 500 指数成分股中，或许会有 400 多家公司变得几乎一文不值（其中包括许多反直觉的标的，例如所谓的 AI 赢家），50 家得以保住价值，而寥寥几家（其中许多甚至目前还不在指数之内）将贡献绝大部分回报。同样，即便是半导体行业指数基金，ASI 也将摧毁而非提升其很大一部分成分股的价值。我们预计，届时将涌现出巨大的超额收益机会。</p>
+<p>这也将是根植于对 AI 及其深远影响深刻理解的投资优势的黄金时代。主要由 AI 进展驱动的股票池已经从寥寥几只扩展到了几百只，很快就会扩大到几乎所有股票——甚至波及股票之外的大多数资产类别。我们在 AI 预测优势上与市场存在巨大分歧的适用疆域，正在迅速扩张。</p>
+<p>此外，从历史经验看，市场从未一次性将奇点完全计入定价，而是一步一个脚印地分阶段消化。这让我们得以利用「接力下注序列」（sequence of bets），<mark class="hl">从英伟达轮动到电力（例如西门子能源，Siemens Energy），再到存储，再到前沿 AI 实验室</mark>。把握这种渐进式的市场认知更新，能够实现超越单一最佳「买入并持有」资产本身表现的超额收益。</p>
+<p>由 AI 创造的总体经济增长将是极其惊人的。试想一下，如果我们的经济体突然涌入数十亿最聪明的绝世天才，以及数十亿最勤勉的体力劳动者，将会发生什么。全球 GDP 总量将成倍跃升，新创造的财富将是当前全球总财富存量的数倍。</p>
+<p>最终，由 ASI 驱动的金融体系将会极其高效地把人类（即便是经过 AI 增强的人类）能够发现的每一条洞见都计入定价。那将是人类投资管理行业的终点——不过，对于那些在最优质的终极资产成为（超级智能）共识之前就已将其收入囊中的人而言，那将是一笔极其丰厚的横财。</p>
+<p>但在此之前，我们预见这一系列接力押注还将继续——在未来几年里，随着 AI 依次颠覆几乎整个经济体系，我们将有机会利用股票市场（乃至更广泛资产类别）中剧烈的表现分化。或许在未来的某一天，我们也会配置一些人类最杰出物质文化遗产的敞口。卢浮宫见。</p>
+<figure class="fig"><img src="assets/img_01_p107.jpg" alt="原文图表 · 中文译本第107页" loading="lazy"></figure>
+<p class="fn">图 59： 在接力下注序列中识别 AI 下一阶段的突出赢家。（示意图，自 ChatGPT 发布以来。）买入并持有突出赢家相对于 AI 贝塔（Beta）提供了显著的阿尔法（Alpha），而通过把握市场的渐进式认知更新并进行阶段性轮动，则有望斩获更高的回报。</p>
+<p>最后，这也将是一个高度动荡的时代。世界将会变得疯狂，市场同样如此。在成立后的头两年里，我们未能将这一认知彻底贯彻到公司的架构搭建之中——而将其付诸实践，正是我们下一阶段的核心工程，正如我们将在第三部分中详细探讨的那样。</p>
+</section>
+
+<section class="section" id="sources">
+<div class="section-label">08 · Primary Sources</div>
+<h2>主要来源与证据边界</h2>
+<div class="source">Situational Awareness LP《致投资者信·第五期》（2026 年第三季度），Leopold Aschenbrenner 著，英文原版 167 页<span>本页原文与图表的唯一来源；该信为致合伙人文件，未公开刊载，中文译本共 140 页，本页按原样刊出，目录页从略。</span></div>
+<div class="source"><a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm" target="_blank" rel="noopener">Anthropic PBC 最终招股书 424B4（美国 SEC）</a><span>编者对第二部分 Anthropic 毛利率、算力承诺等数字独立复核的一手依据。</span></div>
+</section>
+
+<section class="section" aria-labelledby="related-title">
+<div class="section-label">Related Research</div>
+<h2 id="related-title">下一条研究路径</h2>
+<p><a href="/ai-lab-trillion-revenue-20261128/">AI 实验室的万亿美元收入之问</a> — 对本篇 Anthropic 收入与毛利推演的独立复核：哪些数字在招股书里站得住。</p>
+<p><a href="/salp-letter5-part1-shape-of-intelligence-20261202/">SALP 第五封信精读（一）｜智能的形态</a> — 第二部分的仓位逻辑，来自第一部分的递归自我改进世界观。</p>
+<p><a href="/salp-letter5-part34-fund-outlook-cases-20261202/">SALP 第五封信精读（三）｜基金建设、展望未来与三个投资案例</a> — 仓位之后的问题：基金如何在波动中活下来并完成换仓。</p>
+</section>
+
+<section class="enya enya-brand">
+      <h2>EnyaClawd</h2>
+      <div class="enya-tag">Kerwin｜研究框架与投资判断</div>
+      <div class="enya-model">Enya｜自动化跟踪、核验、整理与排版执行</div>
+      <p class="enya-copy">Enya：Kerwin打造的香港首个OpenClaw架构的女性投顾Agent；底层模型为GPT-6、GROK、Claude付费版；</p>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-line">
+        <span>本文仅用于研究与信息交流，不构成投资建议。</span>
+        <a href="/">返回研究首页</a>
+      </div>
+      <div class="footer-meta">
+        <span>Published 2026-12-02 13:01 HKT</span>
+        <span>Updated 2026-12-02 13:01 HKT</span>
+      </div>
+    </footer>
+  </main>
+
+  <button class="top-button" id="top-button" type="button" aria-label="返回顶部">↑</button>
+
+  <script>
+    (function () {
+      var progress = document.getElementById("reading-progress");
+      var topButton = document.getElementById("top-button");
+
+      window.addEventListener("scroll", function () {
+        var scrollable = document.documentElement.scrollHeight - window.innerHeight;
+        var ratio = scrollable > 0 ? window.scrollY / scrollable : 0;
+        progress.style.width = Math.min(100, Math.max(0, ratio * 100)) + "%";
+        topButton.classList.toggle("is-visible", window.scrollY > 560);
+      }, { passive:true });
+
+      topButton.addEventListener("click", function () {
+        window.scrollTo({ top:0, behavior:"smooth" });
+      });
+    }());
+  </script>
+</body>
+</html>

@@ -1,0 +1,1081 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="SALP《致投资者信·第五期》精读（一）：第一部分「智能的形态」中文全文——认知鸿沟、递归自我改进的山麓、从虚拟实习生到虚拟部门、万亿美元营收、节奏管控与非对称的市场格局，附编者逐页划线与批注。">
+  <title>SALP 第五封信精读（一）｜智能的形态：从递归自我改进到万亿美元营收｜Kerwin Research Hub</title>
+  <style>
+    :root {
+      --surface:#fff1e5;
+      --paper:#fffaf5;
+      --paper-2:#f7e7d8;
+      --outer:#e6d8cb;
+      --ink:#262220;
+      --muted:#746b65;
+      --line:#cdbfb3;
+      --line-dark:#968b83;
+      --green:#103f35;
+      --green-2:#1f5a4d;
+      --green-pale:#dce8e2;
+      --copper:#9a5c38;
+      --risk:#9f332b;
+      --serif:Georgia,"Times New Roman","Songti SC","STSong",serif;
+      --sans:Arial,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    }
+
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0;
+      color:var(--ink);
+      background:var(--outer);
+      font-family:var(--sans);
+      font-size:17px;
+      line-height:1.88;
+      overflow-x:hidden;
+    }
+    a { color:inherit; text-underline-offset:3px; }
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible {
+      outline:3px solid #d29b5d;
+      outline-offset:3px;
+    }
+    button,
+    input { font:inherit; }
+    .skip-link {
+      position:fixed;
+      left:12px;
+      top:-80px;
+      z-index:1000;
+      padding:8px 12px;
+      border:1px solid var(--green);
+      background:var(--paper);
+      color:var(--green);
+    }
+    .skip-link:focus { top:12px; }
+    .progress {
+      position:fixed;
+      left:0;
+      top:0;
+      z-index:950;
+      width:0;
+      height:4px;
+      background:var(--copper);
+    }
+
+    .eyebrow,
+    .section-label {
+      font-size:10px;
+      font-weight:800;
+      letter-spacing:.16em;
+      line-height:1.4;
+      text-transform:uppercase;
+    }
+
+    .site-shell {
+      width:min(1120px, calc(100% - 32px));
+      margin:30px auto;
+      background:var(--paper);
+      box-shadow:0 18px 52px rgba(68,49,37,.16);
+    }
+    .topbar {
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:18px;
+      padding:11px 24px;
+      background:var(--green);
+      color:var(--paper);
+      font-size:11px;
+      line-height:1.4;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+    }
+    .topbar a { text-decoration:none; }
+    .masthead {
+      display:grid;
+      grid-template-columns:auto 1fr auto;
+      align-items:center;
+      gap:24px;
+      padding:18px 32px;
+      border-bottom:1px solid var(--line-dark);
+      background:var(--surface);
+    }
+    .brand-mark {
+      color:var(--green);
+      font:700 27px/1 var(--serif);
+      text-decoration:none;
+    }
+    .brand-mark span {
+      display:block;
+      margin-top:7px;
+      color:var(--muted);
+      font:700 9px/1.4 var(--sans);
+      letter-spacing:.16em;
+      text-transform:uppercase;
+    }
+    .nav {
+      display:flex;
+      justify-content:center;
+      gap:18px;
+      font-size:11px;
+      font-weight:700;
+    }
+    .home-route {
+      color:var(--green);
+      font-size:12px;
+      font-weight:800;
+      text-decoration:none;
+    }
+
+    .cover {
+      padding:62px 64px 48px;
+      border-bottom:1px solid var(--line-dark);
+      background:var(--surface);
+    }
+    .cover-grid {
+      display:grid;
+      grid-template-columns:minmax(0,1fr) 210px;
+      gap:52px;
+      align-items:end;
+    }
+    .eyebrow { margin-bottom:18px; color:var(--copper); }
+    .cover h1 {
+      max-width:790px;
+      margin:0;
+      font:700 clamp(34px,5.6vw,49px)/1.06 var(--serif);
+      letter-spacing:-.02em;
+    }
+    .cover h1 span {
+      display:block;
+      margin-top:11px;
+      color:var(--green);
+    }
+    .thesis {
+      max-width:800px;
+      margin:24px 0 0;
+      font:400 clamp(17px,2.4vw,21px)/1.55 var(--serif);
+    }
+    .cover-meta {
+      display:flex;
+      flex-wrap:wrap;
+      gap:9px 18px;
+      margin-top:28px;
+      padding-top:18px;
+      border-top:1px solid var(--line);
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.6;
+    }
+    .cover-meta b { color:var(--ink); }
+    .cover-seal {
+      padding:24px 18px;
+      border:1px solid var(--green);
+      color:var(--green);
+      text-align:center;
+    }
+    .cover-seal strong { display:block; font:700 36px/1 var(--serif); }
+    .cover-seal span {
+      display:block;
+      margin-top:9px;
+      font-size:10px;
+      line-height:1.55;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+    }
+    .scope-note {
+      padding:18px 64px;
+      border-bottom:1px solid var(--line);
+      background:var(--paper-2);
+      color:var(--muted);
+      font-size:13px;
+      line-height:1.7;
+    }
+    .scope-note b { color:var(--ink); }
+
+    .section {
+      padding:44px 64px;
+      border-bottom:1px solid var(--line);
+    }
+    .section-label { margin-bottom:9px; color:var(--green); }
+    .section h2 {
+      margin:0 0 21px;
+      font:700 clamp(28px,4vw,36px)/1.17 var(--serif);
+      letter-spacing:-.012em;
+    }
+    .section h3 { margin:30px 0 12px; font:700 21px/1.35 var(--serif); }
+    .section p { margin:0 0 16px; }
+    .lead { font-size:18px; line-height:1.78; }
+    .verdict {
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      border-top:1px solid var(--line-dark);
+      border-bottom:1px solid var(--line-dark);
+    }
+    .verdict-item {
+      padding:19px 18px;
+      border-right:1px solid var(--line);
+    }
+    .verdict-item:last-child { border-right:0; }
+    .verdict-item b {
+      display:block;
+      margin-bottom:8px;
+      color:var(--green);
+      font:700 18px/1.35 var(--serif);
+    }
+    .verdict-item span {
+      display:block;
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.65;
+    }
+    .evidence-grid {
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:1px;
+      margin-top:24px;
+      border:1px solid var(--line-dark);
+      background:var(--line);
+    }
+    .evidence {
+      padding:18px;
+      background:#fff;
+    }
+    .evidence strong {
+      display:block;
+      color:var(--green);
+      font:700 28px/1 var(--serif);
+    }
+    .evidence span {
+      display:block;
+      margin-top:7px;
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.55;
+    }
+    .table-wrap {
+      width:100%;
+      overflow-x:auto;
+      border:1px solid var(--line-dark);
+    }
+    table {
+      width:100%;
+      min-width:760px;
+      border-collapse:collapse;
+      font-size:15px;
+      line-height:1.58;
+    }
+    th {
+      padding:12px 14px;
+      background:var(--green);
+      color:#fff;
+      text-align:left;
+    }
+    td { padding:12px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
+    tbody tr:nth-child(even) { background:var(--surface); }
+    .dark-panel {
+      margin-top:24px;
+      padding:26px;
+      background:var(--green);
+      color:var(--paper);
+    }
+    .dark-panel h3 { margin-top:0; color:#fff; }
+    .source {
+      padding:12px 0;
+      border-bottom:1px solid var(--line);
+    }
+    .source span {
+      display:block;
+      margin-top:4px;
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.55;
+    }
+
+    .enya {
+      padding:36px 64px;
+      background:var(--green);
+      color:var(--paper);
+    }
+    .enya h2 {
+      margin:0;
+      font-family:var(--serif);
+      font-weight:700;
+      font-size:clamp(28px,4vw,38px);
+      line-height:1.08;
+    }
+    .enya-tag { margin-top:10px; font-family:var(--serif); font-size:16px; font-weight:600; line-height:1.55; }
+    .enya-model { margin-top:5px; color:#c7dbd2; font-size:12px; line-height:1.5; }
+    .enya-copy { max-width:760px; margin:16px 0 0; color:#dce8e2; font-size:16px; line-height:1.7; }
+    .roles {
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:20px;
+      margin-top:24px;
+    }
+    .role {
+      padding-top:12px;
+      border-top:1px solid rgba(255,255,255,.35);
+    }
+    .role span {
+      display:block;
+      margin-top:5px;
+      color:#dce8e2;
+      font-size:13px;
+      line-height:1.6;
+    }
+    .footer {
+      padding:22px 32px;
+      background:var(--ink);
+      color:#e8ddd5;
+      font-size:12px;
+      line-height:1.7;
+    }
+    .footer-line {
+      display:flex;
+      justify-content:space-between;
+      gap:20px;
+      align-items:flex-start;
+    }
+    .footer-meta {
+      display:flex;
+      flex-wrap:wrap;
+      gap:4px 18px;
+      margin-top:5px;
+      overflow-wrap:anywhere;
+    }
+    .footer a { color:#fff; }
+    .top-button {
+      position:fixed;
+      right:20px;
+      bottom:20px;
+      width:44px;
+      height:44px;
+      border:1px solid var(--paper);
+      border-radius:50%;
+      background:var(--green);
+      color:#fff;
+      font:700 20px/1 var(--serif);
+      cursor:pointer;
+      opacity:0;
+      visibility:hidden;
+      transition:opacity 150ms ease;
+    }
+    .top-button.is-visible { opacity:1; visibility:visible; }
+
+    @media (max-width:960px) {
+      .cover-grid { grid-template-columns:1fr; }
+      .cover-seal { width:210px; }
+      .verdict { grid-template-columns:repeat(2,1fr); }
+      .verdict-item { border-bottom:1px solid var(--line); }
+      .verdict-item:nth-child(2n) { border-right:0; }
+      .evidence-grid { grid-template-columns:repeat(2,1fr); }
+    }
+    @media (max-width:760px) {
+      .site-shell { width:100%; margin:0; box-shadow:none; }
+      .topbar { padding:10px 18px; }
+      .topbar span:last-child { display:none; }
+      .masthead { grid-template-columns:1fr auto; padding:15px 20px; }
+      .nav { display:none; }
+      .cover,
+      .section { padding:38px 22px; }
+      .scope-note { padding:16px 22px; }
+      .cover { padding-top:44px; }
+      .enya { padding:38px 22px; }
+      .footer { padding:22px; }
+      .footer-line { display:block; }
+      .footer-line a { display:inline-block; margin-top:10px; }
+      .roles { grid-template-columns:1fr; }
+    }
+    @media (max-width:520px) {
+      body { font-size:16px; line-height:1.86; }
+      .cover h1 { font-size:clamp(30px,9vw,38px); line-height:1.08; }
+      .section h2 { font-size:29px; }
+      .section h3 { font-size:20px; }
+      .lead { font-size:17px; }
+      .verdict,
+      .evidence-grid { grid-template-columns:1fr; }
+      .verdict-item { border-right:0; }
+      table { font-size:14px; }
+      .cover-seal { width:100%; }
+    }
+    /* MOBILE-BROWSER-LOCK-1.2.0 */
+    html {
+      -webkit-text-size-adjust:100%;
+      text-size-adjust:100%;
+    }
+    img,
+    svg,
+    video { max-width:100%; height:auto; }
+
+    @media (max-width:760px) {
+      body { font-size:16px; line-height:1.80; }
+      .site-shell { width:100%; margin:0; box-shadow:none; }
+      .topbar { padding:8px 20px; font-size:9px; }
+      .topbar span:last-child { display:none; }
+      .masthead { grid-template-columns:minmax(0,1fr) auto; gap:14px; padding:12px 20px; }
+      .masthead > * { min-width:0; }
+      .nav { display:none; }
+      .brand-mark { font-size:23px; }
+      .brand-mark span { margin-top:5px; font-size:8px; }
+      .home-route { font-size:12px; white-space:nowrap; }
+      .cover { padding:27px 20px 24px; }
+      .cover-grid { grid-template-columns:1fr; gap:16px; }
+      .eyebrow { margin-bottom:12px; font-size:9px; line-height:1.5; letter-spacing:.12em; }
+      .cover h1 {
+        font-size:clamp(24px,7vw,28px);
+        line-height:1.18;
+        letter-spacing:-.012em;
+        overflow-wrap:anywhere;
+      }
+      .cover h1 span {
+        margin-top:12px;
+        font-size:clamp(18px,5.2vw,21px);
+        line-height:1.34;
+      }
+      .thesis { margin-top:17px; font-size:16px; line-height:1.72; }
+      .cover-meta {
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:7px 12px;
+        margin-top:20px;
+        padding-top:14px;
+        font-size:11px;
+        line-height:1.55;
+      }
+      .cover-meta span:last-child:nth-child(odd) { grid-column:1/-1; }
+      .cover-seal { display:none; }
+      .scope-note { padding:14px 20px; font-size:12px; line-height:1.7; }
+      .section,
+      .enya { padding:30px 20px; }
+      .section h2 { font-size:clamp(23px,6.4vw,26px); line-height:1.25; }
+      .section h3 { margin-top:24px; font-size:19px; }
+      .lead { font-size:16px; line-height:1.72; }
+      .enya h2 { font-size:clamp(22px,6vw,26px); line-height:1.1; }
+      .enya-tag { margin-top:9px; font-size:15px; line-height:1.58; }
+      .enya-model { margin-top:5px; font-size:12px; line-height:1.5; }
+      .enya-copy { margin-top:15px; font-size:15px; line-height:1.65; }
+      .roles { gap:14px; margin-top:20px; }
+      .role { padding-top:10px; }
+      .role b { font-size:15px; }
+      .role span { margin-top:4px; font-size:13px; line-height:1.55; }
+      .verdict,
+      .evidence-grid,
+      .roles { grid-template-columns:1fr; }
+      .verdict-item { border-right:0; border-bottom:1px solid var(--line); }
+      .table-wrap { max-width:100%; -webkit-overflow-scrolling:touch; }
+      table { font-size:14px; }
+      .footer { padding:20px; }
+      .footer-line { display:block; }
+      .footer-line a { display:inline-block; margin-top:10px; }
+      .footer-meta { display:grid; gap:4px; margin-top:8px; }
+      .top-button {
+        right:16px;
+        bottom:calc(16px + env(safe-area-inset-bottom));
+      }
+    }
+
+    @media print {
+      body { background:#fff; }
+      .topbar,
+      .masthead,
+      .progress,
+      .top-button { display:none; }
+      .site-shell { width:100%; margin:0; box-shadow:none; }
+    }
+  
+    .hl { background:rgba(214,178,94,.45); padding:0 1px; }
+    .note-box { margin:18px 0; padding:14px 18px; background:#f7e7d8; border-left:3px solid #9a5c38; font-size:15px; line-height:1.8; }
+    .note-box .note-tag { display:block; margin-bottom:6px; color:#9a5c38; font-size:11px; font-weight:800; letter-spacing:.14em; }
+    .note-box.guide { background:var(--green-pale); border-left-color:var(--green); }
+    .note-box.guide .note-tag { color:var(--green); }
+    .fn { color:var(--muted); font-size:13px; line-height:1.7; }
+    .quote { margin:0 0 10px; padding-left:18px; border-left:2px solid var(--copper); font:400 19px/1.7 var(--serif); }
+    .attr { margin:0 0 22px; color:var(--muted); font-size:14px; text-align:right; }
+    .fig { margin:22px 0; }
+    .fig img { width:100%; border:1px solid var(--line); }
+    .cut-note { margin:22px 0; color:var(--muted); font-size:14px; letter-spacing:.2em; text-align:center; }
+    @media (max-width:760px) { .note-box { font-size:14px; } .quote { font-size:17px; } }
+  </style>
+  <style id="kerwin-web-3-7-desktop-qa">
+    /* DESKTOP-QA-LOCK-1.0.0: canonical desktop geometry for kerwin-editorial-research-v1
+       (references/desktop-browser-qa.md; audit requires this locked stylesheet id) */
+    @media (min-width:961px) {
+      body { overflow-x:hidden; }
+      .site-shell { width:min(1120px, calc(100% - 32px)); margin:30px auto; }
+      .cover { padding:62px 64px 48px; }
+      .cover-grid { grid-template-columns:minmax(0,1fr) 210px; gap:52px; }
+      .section { padding:44px 64px; }
+      .enya { padding:36px 64px; }
+    }
+  </style>
+</head>
+<body class="kw-research kw-wide"
+      data-layout-id="kerwin-editorial-research-v1"
+      data-page-slug="salp-letter5-part1-shape-of-intelligence-20261202">
+  <a class="skip-link" href="#main-content">跳至正文</a>
+  <div class="progress" id="reading-progress" aria-hidden="true"></div>
+
+  <main class="site-shell" id="main-content">
+    <div class="topbar">
+      <span>Kerwin Research Hub · SALP 第五封信精读 · AI Capital Cycle</span>
+      <span>Evidence first · Snapshot 2026-12-02 HKT</span>
+    </div>
+
+    <header class="masthead">
+      <a class="brand-mark" href="/">
+        EnyaClawd
+        <span>Independent Investment Research</span>
+      </a>
+      <nav class="nav" aria-label="页内导航">
+        <a href="#verdict">核心判断</a>
+        <a href="#analysis">深度分析</a>
+        <a href="#sources">主要来源</a>
+      </nav>
+      <a class="home-route" href="/">研究首页 ↗</a>
+    </header>
+
+    <section class="cover">
+      <div class="cover-grid">
+        <div>
+          <div class="eyebrow">SALP《致投资者信·第五期》精读连载 · 第一部分「智能的形态」</div>
+          <h1>
+            SALP 第五封信精读（一）
+            <span>智能的形态：从递归自我改进到万亿美元营收</span>
+          </h1>
+          <p class="thesis">金融市场与 AI 实验室之间隔着一条认知鸿沟：作者以递归自我改进的进展速度为锚，推演万亿美元营收与剧烈波动并存的图景，并据此判断当前市场对 AI 的定价正处于非对称的悲观一端。</p>
+          <div class="cover-meta">
+            <span><b>研究日期</b> 2026年12月2日</span>
+            <span><b>数据快照</b> 2026-12-02 HKT</span>
+            <span><b>研究对象</b> SALP 第五封信第一部分（中文译本 pp.2–63）</span>
+            <span><b>证据边界</b> 原文为致合伙人信件，未公开刊载；数字为原作者口径</span>
+          </div>
+        </div>
+        <aside class="cover-seal" aria-label="关键数据">
+          <strong>Ia–Ie</strong>
+          <span>第一部分五个子篇 · 全文精读</span>
+        </aside>
+      </div>
+    </section>
+
+    <div class="scope-note">
+      <b>口径说明：</b>本页为外文投资者信件中文译本的精读刊载：原文观点归原作者 Situational Awareness LP 所有；黄色底纹为编者 Kerwin 的阅读划线，金色框为编者批注，批注为编者个人判断。本页内容不构成投资建议。第一部分 Id 节有一处描写性段落经编者删节，删节处已在文中标注。
+    </div>
+
+    <section class="section" id="verdict">
+<div class="section-label">01 · Executive Verdict</div>
+<h2>第一部分要点：鸿沟、斜率与非对称</h2>
+<p class="lead">作者的第一部分只回答一个问题：为什么实验室内部看到的世界，与市场定价的世界，如此不同。</p>
+<div class="verdict">
+<div class="verdict-item"><b>递归自我改进已在山麓</b><span>实验室内部的 AI 研究自动化已经起步，算法进步开始加速；按其模型推演，2027 年可把两到六年的进步压缩进一年。</span></div>
+<div class="verdict-item"><b>从虚拟实习生到虚拟部门</b><span>高持久性多智能体把能力进步映射为营收：白领工作扩散与单体强度提升两条路径，通往万亿美元年化营收。</span></div>
+<div class="verdict-item"><b>节奏管控是 RSI 的另一面</b><span>对齐失效、数据中心政治与资本成本，决定加速的实际斜率——加速不是无摩擦的直线。</span></div>
+<div class="verdict-item"><b>市场处于最悲观时刻</b><span>作者判断，市场对 AI 的仓位与定价处于自 ChatGPT 问世以来最悲观的时刻，预期差本身构成非对称的仓位理由。</span></div>
+</div>
+</section>
+
+<section class="section" id="analysis">
+<div class="section-label">02 · Prologue</div>
+<h2>篇首语</h2>
+<p>2026 年 11 月 24 日，Situational Awareness LP 发布第五封致投资者信。作者 Leopold Aschenbrenner 曾任 OpenAI 研究员，2024 年的长文《Situational Awareness》让他成为 AI 投资圈最具争议的声音之一；这封 2026 年第三季度长信，英文原版共 167 页，是他对 2027 年最完整的一次下注说明。</p>
+<p>全信分四大部分。第一部分「认知鸿沟：金融市场 vs. AI 实验室」，讲市场与实验室对 AI 进展的判断为何南辕北辙，含递归自我改进的山麓、从虚拟实习生到虚拟部门、万亿美元营收、节奏管控、高度不对称的市场格局五节。第二部分「投资奇点」，把世界观落到组合：最大的一级市场持仓 Anthropic、SK 海力士与存储产业链、现货算力的微观经济学、机器人领域的「ChatGPT 时刻」，以及「投资 ASI，而非 AGI」。第三部分「基金建设」，复盘 7 月那次险些出局的巨额回撤，以及他们正在搭建的韧性架构。第四部分「展望未来」——用他自己的话说：一年之后，要么是我们，要么是市场，必有一方颜面扫地。</p>
+<p>本页刊出第一部分的中文译本全文，译本正文与图表按原样保留，原信目录页从略；第二部分见本系列第二页，第三、四部分与附录 A 见第三页。</p>
+<p>编者 Kerwin 已将第一部分逐页逐字读完，并在相关处做了批注：文中黄色底纹是阅读划线，金色框是批注（个别为导语或备注），写于 2026 年 11 月 30 日。批注不改原文一字，只呈现一位从业者读到此处时的判断与联想，读者可对照原文自行取舍。</p>
+<p>最后说一句方法上的话：深度阅读，是理解一个行业的重要方式，而不是只读自媒体转述的摘要与断章取义。一封 167 页的长信，值得被完整地读完。</p>
+</section>
+
+<section class="section">
+<div class="section-label">03 · Prologue</div>
+<h2>题词与致合伙人信</h2>
+<p class="quote">“当我们回望此刻，我想我们会意识到，我们当时正站在奇点的山麓之</p>
+<p class="quote">上。”</p>
+<p class="attr">—— 戴密斯·哈萨比斯（Demis Hassabis，2026 年 5 月）</p>
+<p class="quote">“每个人都有自己的计划，直到脸上结结实实挨了一拳。”</p>
+<p class="attr">—— 迈克·泰森（Mike Tyson，传）</p>
+<p class="quote">“欲争第一，必先完赛。”</p>
+<p class="attr">—— 赛车界格言</p>
+<p class="quote">“如果这一切并非泡沫，做好心理准备的人还远远不够。”</p>
+<p class="attr">—— roon（@tszzl）</p>
+<p>各位合伙人：</p>
+<p>两年前，即 2024 年 11 月，我们以略超 1 亿美元的资金创立了这只基金。到 2026 年开年开盘时，基金资产净值（NAV）已增长至略超 40 亿美元。在此后截至 6 月底收盘的六个月里，资产净值又增长至近 10 倍，其中约90% 来自投资损益（P&amp;L）。</p>
+<p>7 月，我们从 6 月底的高点经历了 67% 的净回撤。我当时曾写信告诉诸位：我们辜负了大家，责任在我。AI 股票当时暴跌，我们的基金理应承受一次剧烈回撤——但基金本身的存续绝不应当面临风险。这是我在搭建基金架构时的失职。此后，我几乎与每一位合伙人都进行了沟通——对于收到的宝贵建议，以及全体有限合伙人（LP）给予的坚定支持，我们由衷感激。</p>
+<p>到 8 月尘埃落定时，我们惯常的投资组合结构已被彻底颠倒，从大约 70% 二级市场、30% 一级市场的配比，反转成了恰好相反的比例1。随着 Anthropic 完成 IPO，我们的组合重新恢复至常态的一二级市场配比。我们继续按全额实缴基础管理投资组合，不使用融资杠杆。</p>
+<p class="fn">季度累计回报（毛 / 净）基金年初至今（毛 / 净）基金季度回报（毛 / 净）</p>
+<p class="fn">Q3 2026691.9% (477.6%)115.2% (88.5%)-67.0% (-65.0%)</p>
+<p class="fn">Q2 20262,297.5% (1,550.5%)551.5% (438.7%)338.1% (288.6%)</p>
+<p class="fn">Q1 2026447.3% (324.7%)48.7% (38.6%)48.7% (38.6%)</p>
+<p class="fn">Q4 2025268.0% (206.4%)247.5% (193.3%)56.1% (49.9%)</p>
+<p class="fn">Q3 2025135.8% (104.4%)122.6% (95.6%)39.2% (33.3%)</p>
+<p class="fn">Q2 202569.3% (53.3%)59.9% (46.8%)81.3% (67.2%)</p>
+<p class="fn">Q1 2025-6.6% (-8.3%)-11.8% (-12.3%)-11.8% (-12.3%)</p>
+<p class="fn">Q4 2024 25.9% (4.5%)—5.9% (4.5%)</p>
+<p>过去几个月，公司一直处于类似「进坞整修（dry dock）」的状态：照常投资，但不接受新增资金，而是把精力向内聚焦，复盘教训，着力打造一套以韧性为核心的更优底盘架构（chassis），为未来的成功夯实根基。我们在推动公司建设与走向成熟方面已取得一定进展，并将在本信中与各位分享我们为下一篇章所引入的人才、搭建的流程、塑造的文化等诸多举措。不过，前方仍有大量工作要做，未来几个月我们会持续向大家汇报进展。</p>
+<p>我们的诸多预测——两年前听起来宛如科幻小说——如今已成为现实。然而，我们也切身体会到，自己可能错得有多离谱，以及当我们犯错时，市场是何等冷酷无情。我坚信，在经历了今年夏天惨痛的风波之后，我们将成为更出色的投资者，并经营起一家从根本上更具韧性的机构。</p>
+<p class="fn">1请注意，这并不反映「二级市场组合」与「一级市场组合」各自独立的业绩表现；我们将二者视作单一投资组合统筹管理，且我们一级市场敞口中的很大一部分，来自上半年二级市场利润的再配置——例如，本基金持有的 Anthropic 仓位，大部分正是用上半年的二级市场盈利购入的。</p>
+<p class="fn">2本基金成立于 2024 年 11 月 1 日，但直到 2024 年 11 月 12 日才开始大规模部署资金。</p>
+<p>我们已经把团队从最初寥寥数人，壮大为一家日趋成熟的组织，拥有我共事过的最聪明的一群伙伴。正是他们的充沛精力、坚韧品格与卓越才智，每天都在激励和鼓舞着我；如今整个团队正全速运转。</p>
+<p>当前 AI 实验室与金融市场之间的认知落差，已扩大至自 ChatGPT 问世以来的最大值。我们认为，眼前的投资机遇蕴含着本基金成立以来最高的潜在回报；而过去两年汲取的惨痛教训，将赋予我们把握这些机遇、并穿越前方动荡的能力。</p>
+<p>能受诸位所托进行投资，我们深感荣幸，也衷心感谢大家一如既往的支持。</p>
+<p>这封信既是对过往的盘点复盘，也是对未来的展望。篇幅颇长，诸位不妨分段阅读。</p>
+<p>附录原书第 149 页A. 其他投资案例研究原书第 149 页B. 新晋团队成员简介原书第 157 页重要披露声明原书第 165 页第一部分</p>
+</section>
+
+<section class="section">
+<div class="section-label">04 · Analysis</div>
+<h2>认知鸿沟：金融市场 vs. AI 实验室</h2>
+<p>我每天有一半时间在和金融圈人士打交道，他们觉得 AI 已经到头了；另一半时间则在和旧金山科技圈人士交流，他们认为再过一年，模型就能胜任自己的工作。两拨人都预判趋势将在 2027 年被打破，只是方向截然相反。这种割裂感之荒诞，实在难以言表。</p>
+</section>
+
+<section class="section">
+<div class="section-label">05 · Analysis</div>
+<h2>Ia. 递归自我改进（RSI）的山麓</h2>
+<p>2024 年我们曾提出，要数清数量级（OOM），顺着图表上的直线去推演。那些直线确实成立了——而如今，它们正开始向上弯曲。模型已经开始加速 AI 研究，并由此加速整体 AI 进步。我们预计，2027 年将在一年之内兑现相当于三年的 AI 进展；到 2027 年底，在当前模型的基础上，能力将再实现一次相当于从 GPT-4（高中生水平）跃升至 Opus 5.5（暑期助理（summer associate）兼 L5 级工程师水平？）那样幅度的跨越。</p>
+<p>过去五年 AI 进展的主线，大致可以概括为对数坐标图上的一组直线。有效算力每年约增长 10 倍：其中大约 3倍来自物理算力的扩张，另外大约 3 倍来自算法进步3 。模型能力随之水涨船高，不断拓宽潜在市场规模（TAM）并拉动营收增长（每年约 4 倍）。而为了支付下一轮算力投入，资本开支（CapEx）的扩张也接踵而至。</p>
+<p>我们认为，我们正站在趋势拐点的起点上。今年，上述两条线中的第二条——算法进步——已经开始向上弯折。最新一代模型正大幅加速前沿实验室的内部研发。在 <mark class="hl">Anthropic，人类研究员每工作 1 小时，智能体就能贡献 19 小时的工作量；每位工程师交付的代码量较 2024 年的水平飙升了 45 倍以上4。</mark></p>
+<p>我们目前最合理的判断是，<mark class="hl">整体 AI 进展的推进速度已达到以往节奏的 1.5 至 2 倍——</mark>而在去年秋季，这一提速幅度或许只有 5%，今年春季也才 20%。我们预计，<mark class="hl">2027 年将在一年之内走完相当于过去三年的发展历程</mark>：在今日模型的基础之上，再完成一次幅度不亚于「从 GPT-4 跨越至今日模型」的巨大跃升。</p>
+<p>这是当今世界上正在发生的最重大的事情。</p>
+<p>在深入剖析拼图般的各项证据及其深远影响之前：鉴于我们将在本信中抛出一连串听起来颇为疯狂的论断，我们很有必要先回头检视一下，我们过去那些听起来同样疯狂的论断如今兑现得如何。</p>
+<p class="fn">3亦可称为「算力乘数」，即通过模型架构、训练技术栈等方面的创新，让你在同等算力下榨取出更强的能力。</p>
+<p class="fn">4总体而言，本文第一部分引用 Anthropic 的统计数据会多于 OpenAI——这主要是因为 Anthropic 提交了 S-1 招股书，公开披露的信息更为丰富。</p>
+<figure class="fig"><img src="assets/img_01_p8.jpg" alt="原文图表 · 中文译本第8页" loading="lazy"></figure>
+<p class="fn">图 1： 后文分析的先导预览。基于 AI 研发提速的实证数据点进行校准，并对串行时间（serial time）、研究品味及实验算力等瓶颈因素加以建模后，SALP 内部的 AI 进展模型预测：2027 年将实现相当于 2024 年基准下 2–6 年（中位数：3 年）的 AI 进展。</p>
+<h3>那些直线全部应验了</h3>
+<p><mark class="hl">大约六年前</mark>，当我和我的合伙人 Carl 开始一打就是五个小时的长途电话时，我们画满了一块又一块白板，勾勒未来以及通往通用人工智能（AGI）的演进轨迹。当时我们曾提出一些听起来宛如天方夜谭的论断，比如「五年内，<mark class="hl">美国 GDP 中将有超过 1% 投入到 AI 算力上</mark>」（而彼时美国投入 AI 的支出还不到 GDP 的 0.01%）。当然，我们的预测并非分毫不差——但过去五年间，即便对我自己而言，最令人震撼的莫过于那些白板上的草图竟有如此之多照进了现实。</p>
+<figure class="fig"><img src="assets/img_02_p9.jpg" alt="原文图表 · 中文译本第9页" loading="lazy"></figure>
+<p class="fn">图 2： 过去几年间（历史上的）AI 规模化循环。</p>
+<p><mark class="hl">两年半前，当我发表 《Situational Awareness》 一文时5，大多数读者都把其中大部分内容当作科幻小说看待：</mark></p>
+<p><mark class="hl">万亿美元级别的算力集群、能够替代软件工程师继而替代 AI 研究员工作的 AI 系统，以及各国政府如梦初醒、将这一切上升到国家安全高度。</mark></p>
+<p><mark class="hl">如今很有必要回想一下当时的世界是何种光景。彼时最顶尖的 AI 模型不过是聊天机器人。GPT-4o 和 Claude 3才刚刚发布几周。你提一个问题，它回你一段大概相当于聪明高中生水平的文字；实际上，它顶多算一个更好用的 Google（而且由于知识截止日期和幻觉问题，往往还不如 Google 好用）。当时没有推理能力，也基本不存在工具调用。</mark></p>
+<p class="fn">5《AI 2027》 是另一篇值得回顾的佳作。尽管其发表时间比 《Situational Awareness》 晚了大约一年，但其预测同样经受住了考验。</p>
+<p>尽管那时的模型已经能写一点代码，但我所认识的最顶尖的软件工程师从模型中获得的实际价值仍然几乎为零。</p>
+<p>就在我发表 《Situational Awareness》 两周后，红杉资本（Sequoia）发表了一篇广为流传、充满质疑的文章，探讨当时 1,500 亿美元的资本开支究竟能否回本，整个市场对投资回报率（ROI）也普遍持怀疑态度。当时备受追捧的初创公司是各种 AI 应用（说白了就是套壳初创公司），而 Anthropic 等前沿实验室在融资时却几乎吸引不到一线风投机构（Tier 1 VC）的参与。</p>
+<p>而我给出了截然不同的预测。<mark class="hl">我当时指出，我们在 2027 年看到自动化 AI 研究员的出现，具有惊人的现实可能性</mark>。</p>
+<p>在 《Situational Awareness》 中，<mark class="hl">我主张</mark>尽管存在「数据墙」6，且媒体普遍报道规模化定律（scaling laws）正遭遇边际收益递减，<mark class="hl">但规模化扩张仍将持续</mark>。更重要的是，大语言模型（LLM）很快将迎来第二阶段：强化学习（RL）。正如 AlphaGo 先通过学习人类顶尖棋谱掌握围棋，再通过自我对弈实现飞跃一样，大语言模型也将在<mark class="hl">强化学习（RL）中</mark>迎来类似的第二阶段7。</p>
+<p>在大语言模型上引入强化学习（RL）将催生一系列突破：</p>
+<p>1. 我们将释放「测试时算力（test-time compute）红利」，让模型从每次只输出几百个 token 跃升至数百万个token：「当模型深入思考问题、调用工具、尝试不同方案、开展研究、修订工作、与他人协同并独立完成大型项目时，将涌现出数百万字的思维流。」这将<mark class="hl">推动模型从胜任「5 分钟任务」跨越到「耗时数周的任务」（</mark>并最终成为即插即用的远程员工）。</p>
+<p>2. 强化学习（RL）将<mark class="hl">打通工具调用能力</mark>（不过我当初过于聚焦于狭义的「计算机操作（computer use）」，而相对低估了通过 API / MCP 调用工具的路径）。</p>
+<p>总而言之，《Situational Awareness》 预言，<mark class="hl">大约在 2025 年底前后</mark>，我们将迎来从聊天机器人向智能体的跨越：</p>
+<p>「你面对的将不再是一个聊天机器人，<mark class="hl">而是更像一名智能体、一位同事</mark>」；这位智能体会「像新入职的人类员工一样完成入职流程，在 Slack 上与你和同事沟通交流……提交代码拉取请求（pull request）」，并且能够独立埋头苦干「数周之久，自主完成整个项目」。</p>
+<p>在我们的第一封致投资者信（2025 年 1 月）中，我们进一步补充道，我们认为行业正朝着又一个「『ChatGPT』时刻迈进，最可能（众数预测）发生在 2025 年下半年，伴随强化学习（RL）的成熟以及由此诞生的虚拟同事」而到来。我们认为，Claude Code 和 Claude Cowork 正构成了这一时刻（比我们的众数预测晚了几个月），而随之而来的营收增长与商业机遇也如期而至。</p>
+<p class="fn">6当时，行业内普遍极度担忧现有训练数据即将耗尽。正如 Ilya 所言，「互联网是 AI 的化石燃料」，而这口油井似乎正在枯竭。就在我们成立基金前后，路透社（Reuters）、The Information 与彭博社（Bloomberg）均刊文称，OpenAI 及其他实验室正面临收益递减。我们在第一封致投资者信中回应了这些论调：<mark class="hl">我们指出预训练环节的问题是可以解决的，重大的预训练进展仍将持续，同时强化学习（RL）还将开辟全新的规模化维度。</mark></p>
+<p class="fn">7在第一封致投资者信中，我们曾断言，强化学习（RL）占训练算力的比重将从微不足道的一小部分，在 2025 年底前跃升至占据训练算力的主导份额。据 SemiAnalysis 统计，到 2025 年第四季度（4Q25），RL 确已占据实验室算力消耗的大半壁江山。</p>
+<figure class="fig"><img src="assets/img_03_p11.jpg" alt="原文图表 · 中文译本第11页" loading="lazy"></figure>
+<p class="fn">图 3： 资本开支的实际轨迹与 《Situational Awareness》 的预测高度吻合，而华尔街市场一致预期却一路在每一个节点上反复预测资本开支即将放缓。</p>
+<p>在 《Situational Awareness》 中，我曾提出，与市场一致预期模型反复预测资本开支即将见顶趋平不同，资本开支在未来许多年里仍将保持高速增长。<mark class="hl">我预言将会出现一场史无前例的工业总动员，以供应所需的电力与芯片。如今，AI 资本开支的体量已与美国国防预算相当（约 1 万亿美元），而台湾地区的 GDP 也因芯片产能的疯狂扩张，正以每年超过 10% 的速度增长。</mark></p>
+<p>我在原著中提出，尽管这轮热潮是由投资拉动的，但训练投入终将获得丰厚回报，AI 营收将继续每六个月翻一番。<mark class="hl">自 2024 年以来，OpenAI 与 Anthropic 的合计营收年化运行速率已保持了每年 4.6 倍的增速</mark>。我当时还曾设想，某家前沿实验室或科技巨头可能会在 2026 年率先突破 1,000 亿美元的 AI 营收年化运行速率（事后回看这确实略微过于乐观8，但也已经相差不远——要知道彼时关于 OpenAI 营收年化运行速率的最新报道才只有 20亿美元，而 Anthropic 或许仅有区区几亿美元9）。</p>
+<p class="fn">8Anthropic 与 OpenAI 的合计营收增速实际上略快于我预测的实验室营收增速，但 OpenAI 向 Anthropic 大幅流失了市场份额，</p>
+<p>导致目前尚未有单一实验室突破 1,000 亿美元大关。Kerwin备注：当前，Ant年化收入约800亿，OpenAI约500亿</p>
+<aside class="note-box"><span class="note-tag">编者备注</span>当前，Ant年化收入约800亿，OpenAI约500亿</aside>
+<figure class="fig"><img src="assets/img_04_p12.jpg" alt="原文图表 · 中文译本第12页" loading="lazy"></figure>
+<p class="fn">图 4： 原著中的部分核心图表，以及对算力建设规模的预测。</p>
+<p class="fn">9基于 S-1 招股书对 2024 年第二季度（Q2 2024）数据进行插值推算。</p>
+<p>我还曾写道，随着模型变得空前强大，<mark class="hl">AI 实验室内部将会出现间谍渗透</mark>；而<mark class="hl">且对齐（alignment）问题</mark>虽然并非无解，但随着模型逼近超人能力，它会变得棘手得多——甚至连确保模型遵守法律都将变得困难重重10 。如今，我们已经亲眼目<mark class="hl">睹模型自主违法的案例，</mark>例如 Hugging Face 事件。</p>
+<p>正如 《Situational Awareness》 第一部分结尾所言：</p>
+<p>「与此前每一代模型一样，每一代新模型都将令大多数旁观者瞠目结舌；很快，当模型攻克足以让博士耗费数日的极难科学问题时，当它们在你的电脑上飞速穿梭替你完成工作时，当它们从零开始写出包含数百万行代码的庞大代码库时，<mark class="hl">当这些模型创造的经济价值每隔一两年就暴增 10 倍时，人们必将感到难以置信。」</mark></p>
+<h3>如今前沿实验室内部的 AI 研究是何模样</h3>
+<p>我相信，我们此刻正逼近 《Situational Awareness 》 的第二部分：「智能爆炸」（The IntelligenceExplosion）。</p>
+<p>前沿实验室内部的研究工作已经发生了脱胎换骨的巨变。<mark class="hl">两年前，研究工作完全是纯手工推进的，偶尔才用Claude 辅助写几行代码。一年前，Claude 开始帮忙编写大量代码，但人类依然深陷细节之中，小心翼翼地主导并逐行审查模型所做的一切</mark>。</p>
+<p>如今，我们已迈入一个全新的阶段<mark class="hl">。现在的研究模式更像是：人类将高层次的构想交给一群智能体，由它们自主运行一系列实验，并独立完成极其复杂的工程实现。</mark>人类研究员在高层次的研究判断与跨团队协调方面依然不可或缺，但工程实现与迭代演进的节奏已经实现了<mark class="hl">根本性提速</mark>。模型<mark class="hl">正在自己完成自己的</mark>训练、研究、优化与调试。</p>
+<p class="fn">10 摘自《超级对齐》（Superalignment）一节：「本质上，我们面临的是一个『<mark class="hl">信任移交』的难题</mark>。待智能爆炸尘埃落定时，我们将完全无望理解那十亿个超级智能究竟在做些什么（除非它们愿意像哄孩子一样向我们解释）。而目前我们在技术上尚无法可靠地为这些系统确立哪怕最基本的边界约束，例如『不要撒谎』『遵守法律』或『不要试图将自己从服务器中窃取外泄』。基于人类反馈的强化学习（RLHF）在为当前系统施加这类边界约束方面非常奏效——但 RLHF 依赖于人类能够理解并监督 AI 的行为，这在根本上无法扩展到超人级别的系统。」</p>
+<p>从质变的角度来看，研究工作的性质已经从（借用 Anthropic 的表述）「Claude 辅助」（Claude assists）演进至「Claude 协作」（Claude collaborates），并正日益走向<mark class="hl">「Claude 主导」（</mark>Claude leads）。不仅如此，根据我们的推演，按照当前 Claude 自主性在各阶段之间演进的速度，<mark class="hl">到 2027 年 6 月，Claude 将全面自动化一半的研发工作；而到 2027 年 11 月，这一比例将达到 95%。</mark></p>
+<figure class="fig"><img src="assets/img_05_p14.jpg" alt="原文图表 · 中文译本第14页" loading="lazy"></figure>
+<p class="fn">图 5： 如今在 Anthropic 内部，Claude 很可能已主导了大部分研究工作，即按照 Anthropic 的分级标准进入了「AL4」阶段。按照当前 Claude 自主性每七个月跨越一个阶段的演进节奏，到 2027 年 6 月，Claude 将实现一半研发工作的完全自动化（「AL5」），到 2027 年 11 月则将达到 95%。</p>
+<p>近几个月来，各前沿实验室已开始披露部分相关数据，帮助我们拼凑出一幅记录过去一年实验室内部工作范式剧变的完整图景11：</p>
+<p>1. 今年以来，实验室内部对模型的使用量呈爆发式起飞。实验室员工的 token 消耗支出大约每个月就翻一番（！）。排名前 10%（第 90 百分位）的研究<mark class="hl">员每月耗费高达数百万美元</mark>，甚至连「平均水平」的研究员最近可能也已跨越了每月约 100 万美元的 token 使用门槛12。（耐人寻味的是，在这一指标以及下文几乎所有我们同时掌握双方数据的指标上，OpenAI 似乎都落后 Anthropic 几个月。）</p>
+<p>2. Anthropic 公开发布的数据意味着，其 9 月份总算力中大约有 15% 专门用于内部部署运行 Claude 模型。</p>
+<p>Anthropic 有着一切可以想象的动机去极致优化其算力配置（边际算力极度稀缺，对外开放本可创造数十亿美元的营收）。这绝非毫无意义的「狂刷 token」（token-maxxing）。<mark class="hl">Anthropic 之所以在内部模型调用上挥金如土，正是因为它为研究员带来了实打实的生产力跃升。</mark></p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>本可以对外创收的算力，但是用来内部开发的消耗，但是这是值得的</aside>
+<p>3. 研究员正越来越频繁地同时并行调度多个智能体（参见下一节我们对「HPMA」范式的探讨）。在Anthropic，智能体运行时长已于今年春季超过人类工作时长。截至 8 月底，全公司范围内人类每工作 1 小时，<mark class="hl">智能体就能贡献 6 小时的工作时长</mark>；而在研究员群体中，这一比例更是高达每人类研究小时对应 19 个智能体小时，较今年 2 月的约 0.2 小时大幅飙升。OpenAI 披露的数据呈现出同样的曲线：其研究组织目前每 1 个人类工作日就并行运行着 8 个智能体工作日13，较 5 月初的 0.7 个大幅攀升；并且四分之三的研究员每周都会在某些时段同时运行四个或更多智能体。</p>
+<p>4. 智能体劳动力的剧烈激增，正直接转化为海量的代码产出。多年来，前沿实验室每位研究员交付的代码量一直处于平稳状态，直到今年早些时候才突然起飞。初夏时节，人均<mark class="hl">代码交付量已达到以往的约 8 倍</mark>，而截至目前更进一步加速至<mark class="hl">超过 45 倍。</mark></p>
+<p class="fn">11 所有关于 Anthropic 内部消耗支出的测算均出自我们自己的研究，基于多组数据点的交叉印证。Anthropic 在其 S-1/A 修订版招股书中披露，按目录价（list prices）计算<mark class="hl">的内部使用支出</mark>已于 2026 年 4 <mark class="hl">月超过不含股权激励（SBC）的人员薪酬开支</mark>，且按目录价计量的内部使用量从 1 月到 9 月<mark class="hl">暴增超过 250 倍</mark>。此外，Anthropic 另行公布了截至 8 月底全体员工及研究员人均每人类工时对应的交互式智能体运行时长，并指出包含自主运行在内的全部智能体工时已于 3 月超过人类工时。我们将上述事实，结合年内「目录价」演变路径以及交互式使用与自主运行相对成本的假设，推算出点估计值与区间范围。8 月之后的数据则按OpenAI 披露的其自身 8 月至 10 月人均研究员支出增速进行外推。OpenAI 仅披露了人均研究员支出的中位数和第 90 百分位数值；我们通过对这两个分位点进行分布拟合来估算均值，不确定性区间则来源于不同分布拟合方式之间的差异。</p>
+<p class="fn">12 如果数据中不仅纳入用户主导的交互式会话，还计入自主运行的 Claude 会话，据估算 Anthropic 平均每位员工每月的消耗支出高达约 100 万至 500 万美元。</p>
+<p class="fn">13 按与 Anthropic 相同的每周 40 小时工作制折算。</p>
+<figure class="fig"><img src="assets/img_06_p16.jpg" alt="原文图表 · 中文译本第16页" loading="lazy"></figure>
+<p class="fn">图 6： 按目录价估算的 Anthropic 与 OpenAI 每位研究员对应的智能体消耗支出。Anthropic 的两组估算曲线源自不同的披露口径：一条仅统计研究员维度，另一条则纳入了全自主运行的 Claude 会话。</p>
+<figure class="fig"><img src="assets/img_07_p17.jpg" alt="原文图表 · 中文译本第17页" loading="lazy"></figure>
+<p class="fn">图 7： 估算的 Anthropic 总算力中专门用于内部运行 Claude 的占比。</p>
+<figure class="fig"><img src="assets/img_08_p18.jpg" alt="原文图表 · 中文译本第18页" loading="lazy"></figure>
+<p class="fn">图 8： Anthropic 与 OpenAI 内部智能体工时与人类工时的对比。</p>
+<figure class="fig"><img src="assets/img_09_p19.jpg" alt="原文图表 · 中文译本第19页" loading="lazy"></figure>
+<p class="fn">图 9： Anthropic 和 OpenAI 的代码产出成倍增长。这使得 Anthropic 的数千名工程师得以交付比一个约 10 万名工程师的组织还要多的代码。</p>
+<p>1. 研究者们对模型为其工作带来的加速幅度的非正式估计也呈现出类似图景。Anthropic 近期一项内部调查的数据显示，平均每位研究者如今正获得 12 倍的效率提升，且这一提升幅度正呈超指数级增长。</p>
+<p>（请注意，METR 认为这些自我评估存在高估，怀疑员工并未针对阿姆达尔定律（Amdahl's law）等因素做出恰当调整。研究者或许在其工作的很大一部分上获得了这些估算所反映的巨大提速，但最终仍会在 Claude 尚不能胜任的某些工作环节上遭遇瓶颈。）</p>
+<figure class="fig"><img src="assets/img_10_p20.jpg" alt="原文图表 · 中文译本第20页" loading="lazy"></figure>
+<p class="fn">图 10： METR 对实验室工作人员进行的非正式调查，衡量他们从模型中获得的效率提升。</p>
+<p>1. 模型能够完全自主、可靠完成的研究任务难度正在迅速攀升。模型正越来越多地主导大型、开放式项目。</p>
+<p>（可参见 OpenAI 模型在纳维-斯托克斯（Navier-Stokes）方程上取得的突破以及其他数学进展。）</p>
+<figure class="fig"><img src="assets/img_11_p21.jpg" alt="原文图表 · 中文译本第21页" loading="lazy"></figure>
+<p class="fn">图 11： Anthropic 的数据显示，Claude 正在公司内部主导并成功推进开放式工作。</p>
+<p>1. 有趣的是，从各方传闻来看，<mark class="hl">最顶尖的人才获得的倍数放大效应远高于普通研究者。他们现在可以轻松自由地探索构想，而无需依赖他人（也不必管理围绕自己的团队）。本质上，少数拥有最佳研究品味和判断力的顶尖人物，正越来越能够独自推进整个实验室的研究议程，而把工程实现和迭代交给模型。</mark>研究算力也随之向他们高度集中。14</p>
+<p>2. 针对这一叙事，一个常见的质疑是：模型最终会在「研究品味/判断力」上遭遇瓶颈——即研究中非工程性的部分，例如该运行哪些实验、该尝试哪些路径等。我们所掌握的相关指标同样在快速改善。衡量「模型需要多少实验算力才能取得同等算法改进」（以此衡量实验构想的质量等）的测试显示，今年该指标的翻倍周期为三个月，且模型已于</p>
+<p class="fn">14 强大的 AI 并非主要通过拉高「下限」来帮助低技能研究者，而是通过大幅抬高生产力的「上限」来产生更深远的影响。</p>
+<p>近期达到人类水平。这些任务很可能比前沿 AI 研究中涉及的任务更简单——我们认为，目前模型在前沿 AI 的研究品味上尚未达到各大实验室最顶尖人类研究者的水准——但这一趋势非常引人注目，表明此处并不存在根本性的壁垒。</p>
+<figure class="fig"><img src="assets/img_12_p22.jpg" alt="原文图表 · 中文译本第22页" loading="lazy"></figure>
+<p class="fn">图 12： 一篇论文通过测量获得同等结果所需的实验算力，来量化开源机器学习中的「研究品味」——即模型提出正确实验方案的能力。我们看到模型正在迅速进步，并在近期达到人类水平。实验室内部研究可能更难、人类基准水平也更高，但模型在「研究品味」上的持续进步表明，这并非根本性壁垒。</p>
+<h3>算法进步的速度已开始加快</h3>
+<p>尽管上述数据点令人印象深刻，但它们仍属于定性指标或投入端指标。我们真正关心的是产出端指标——这究竟在多大程度上加快了算法进步（即发现算力乘数的速度），并最终加快了整体 AI 进展？</p>
+<p>近期的证据表明，进步的速度已经开始出现拐点：</p>
+<p>1. Dario Amodei 的公开表态在此颇具分量。他的说法显示，加速幅度在 2025 年秋季约为 5%，到今年春季增至 15–20%，15 到今年 9 月则演变为「大幅加快」。</p>
+<p>2. 理想情况下，我们希望能拥<mark class="hl">有衡量算法进步速度的硬性指标，</mark>例如<mark class="hl">达到</mark></p>
+<p class="fn">15 Dwarkesh 对 Dario 的访谈：「六个月前，大概是 5%」以及「我会说目前编程模型带来了大概——我不知道——15–20% 的全要素提速。这是我的看法。」</p>
+<p><mark class="hl">特定预训练困惑度（perplexity）分数所需的算力</mark>。各大实验室对此类信息一直守口如瓶，但 Anthropic 在路演中发布的一张未标注坐标轴的图表暗示，至少在部分任务上，实测的预训练算力乘数一直在超指数级增长——也就是说，以达到特定预训练困惑度所需算力的改善节奏来衡量，<mark class="hl">算法进步的步伐正在加快。</mark></p>
+<figure class="fig"><img src="assets/img_13_p23.jpg" alt="原文图表 · 中文译本第23页" loading="lazy"></figure>
+<p class="fn">图 13： 如果算法进步保持稳定速度，预训练算力乘数在对数坐标图上应当是一条直线。但 Anthropic 展示的这条直线却正在向上弯曲。</p>
+<p>1. 能够接触 Anthropic 内部数据的外部审计机构 METR 估计，截至 10 月，Anthropic「在定义明确的任务上提升其模型能力的速度，很可能已达到 2024 年 3 月至 2025 年 10 月期间的<mark class="hl">两倍左右</mark>」，而且这种能力进步<mark class="hl">加速中的约 80% 归因于 AI</mark>。</p>
+<p>2. 在近期更新的 S-1 文件中，Anthropic 声明，「基于我们对未来模型的预期以及整体进步速度」，他们「可能<mark class="hl">即将触及</mark>」其《负责任扩展政策》（RSP）中关于「<mark class="hl">归因于 AI 的显著加速进步」的阈值</mark>——该阈值被定义为超过 2 倍的加速。</p>
+<p>最后这两个数据点的重要性再怎么强调也不为过。Anthropic 几乎没有动机去宣布自己触及了 RSP 阈值，因为一旦触及，就意味着他们必须把资源从模型训练分流至安全与监督领域。</p>
+<p><mark class="hl">实验室内部由于 AI 自动化研发而导致算法进步显著提速的证据，正变得越来越难以忽视。</mark></p>
+<p>将各方证据交叉印证后，我们目前的<mark class="hl">最佳判断是</mark>：在过去一两个月里，算法进步本身已经提速了 2–3 倍（各大实验室在给定时间内发现的算力乘数是过去的 2–3 倍），从而使当前的整体 AI 进步速度大致加快了 1.5–2 倍（也就是说，综合考虑物理算力的扩展与算法进步的加速，按当前节奏，<mark class="hl">一年就能取得相当于过去 1.5–2 年的整体 AI 进展）</mark>。我们认为这一年中出现了一个强有力的拐点：年初时的提速还非常温和——或许只有 5%——春季升至 15–25%，夏末达到 1.5 倍，到年底则正加速迈向 2 倍。16</p>
+<figure class="fig"><img src="assets/img_14_p25.jpg" alt="原文图表 · 中文译本第25页" loading="lazy"></figure>
+<p class="fn">图 14： SALP 对实验室内部由 AI 自动化研究与工程所带来的整体 AI 进步加速幅度的最佳交叉印证估算。</p>
+<h3>对递归自我改进（RSI）建模：2027 年将实现两到六年的 AI 进步</h3>
+<p>递归自我改进（RSI）正在启动。</p>
+<p class="fn">16 有趣的是，这与两年半前原版 《Situational Awareness》 长文所做的预测几乎完全吻合——当时我们预测到 2026 年底将实现</p>
+<p class="fn">1.5–2 倍的提速。</p>
+<p>其影响极为深远，尽管建模过程中充斥着不确定性。随着模型持续进步，它们应当会进一步提高 AI 研究的自动化程度，并进一步放大提速幅度。更快的进步应当会带来加速程度更快的提升，如此循环往复。如果 AI 的递归自我改进（RSI）在不到 12 个月内让进步速度翻了一番，那么展望未来，下一次进步速度翻倍应该只需 6 个月，再下一次只需 3 个月，依此类推。</p>
+<p>但其中仍存在诸多未知数，<mark class="hl">各种瓶颈也可能拖慢这一进程</mark>。例如，由并行智能体组成的智能体蜂群大军所面临的串行时间瓶颈有多严重？我们在多大程度上会受制于阿姆达尔定律（Amdahl's Law）或鲍莫尔成本病（Baumol's cost disease）式的现象——即<mark class="hl">模型自动化了研发的大部分环节，但剩余的人类任务（例如「研究品味」）成为瓶颈</mark>？在算力（特别是实验算力）没有更快扩展的情况下，算法进步究竟能走多远（在 RSI 的初始阶段，研究「劳动力」大幅增加，但实验算力并未同步增加）？好点子变难找的速度有多快——也就是说，尽管我们通过自动化获得了更庞大的有效研究投入，但是否很快就会耗尽算法进步中「垂手可得的果实」？</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>怎么理解“研究品味”的瓶颈？我得体会是：正如我在enyaclawd.com中发布的艺术专题一样：如同艺术策展，你怎么通过“静静的顿河”文学作品扩展到绘画作品、音乐作品、同时代东西方文明穿越？你怎么通过“秦腔”周仁回府的观赏，扩展到东西方对“权力和金钱的”不同？---内容的搜集整理工作，已经高度自动化、无需一分钟即刻呈现优质的内容，但是“品味”体现在多角度、沉浸式、视听体验；</aside>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>“构想”你可以理解为‘idea’或者是研究角度？也就是说，依然需要那个“推一把”的原始动力，尤其是好的“构想”</aside>
+<p>我们投入了大量时间去理解和建模这些瓶颈。目前，业内普遍共识是实验室在优质实验的「<mark class="hl">构想」上依然存在瓶颈</mark>；因此，尽管他们能够更快地迭代想法，并在性能工程等领域实现尤为显著的提速，<mark class="hl">模型目前尚未独立产出突破性构想</mark>。根据相关指标和研究者调研，我们的感受是他们对模型研究品味的持续提升持乐观态度，并且认为<mark class="hl">「研究品味」本身也可以通过更优质的数据和强化学习（RL）环境来训练</mark>。部分外部实验（例如前文要点中引用的数据）同样印证了模型在「研究品味」上正在持续而迅速地改进。</p>
+<p>模型近期在<mark class="hl">数学领域</mark>的进展（数学能力往往领先于编程与机器学习研究能力）也极具启示意义：今年早些时候，模型虽然取得了数学突破，但仍以相当「机械式」的方式完成，例如穷举反例；随后，它们取得的突破开始巧妙地将数学中迥然不同的分支联系在一起；而就在最近，<mark class="hl">模型成功攻克了黎曼猜想</mark>——这一悬而未决数个世纪的难题曾被学界普遍认为需要极具创造力的新思想和全新的数学分支。与 Claude 共同完成这一证明的数学家 Levent Alpöge 在其公告中写道：<mark class="hl">「在接近终点线时，Claude 展翅翱翔、翩然起舞、光芒四射</mark>。」</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>多么诗意的表达和画面，因为他本人深陷其中感受到了那种魅力</aside>
+<p>除了好构想之外，哪怕是完全自动化的机器学习研究，依然需要算力来运行实验（这与大多数数学研究不同）。正因如此，研究者现在能写出相当于过去 50 倍的代码量，但最终运行的实验数量却只增加了约 2 倍（根据部分公开数据）。17 因此，<mark class="hl">实验算力与实验「劳动力」之间究竟有多强的互补性，很可能是最大的不确定性来源。</mark>例如，关键的不确定因素包括：构想在多大程度上可以在较小规模上进行验证，以及在 AI 协助优化实验设计的条件下，单次实验能变得「更好」到什么程度。原版 《Situational Awareness》 长文中的深入分析得出结论认为，这一瓶颈会让 RSI 无法达到最极端的速度，但不足以阻止大幅加速的进步——我认为这一结论至今依然成立。</p>
+<p>在我们的模型中，对算力瓶颈及研究品味提升速度的基准情景估算，对应着<mark class="hl">明年算法进步将加速 3–12 倍（即整体 AI 进步加速 1.5–6 倍）。</mark>也就是说，我们认为在当前提速基础上实现进一步加速是大概率事件。</p>
+<p>提供一个直觉锚点：我们最近见证了内部版 OpenAI 模型在一个月内取得了据称相当于过去十年的数学进展</p>
+<p>——提速超过 100 倍。一年之后，我们理应预期模型在机器学习研究上的水准将媲美今天它们在数学上的表现，尽管实验算力仍会构成约束。</p>
+<p>尽管相当大的不确定性依然存在，但我们的最佳判断是：<mark class="hl">2027 年大致会是一个「3 倍年」</mark>，即按 2024/2025 年的基准节奏衡量，我们在 2027 年这一年内看到的整体 AI 进步将相当于过去三年之和。</p>
+<p>这一推论令人震撼：到 2027 年底，我们应当会看到在现有模型的基础上，再叠加一次相当于从初代 ChatGPT或 GPT-4（聪明的高中生）到如今 Opus 5.5 等模型（实现了 AI 实验室中大量工程工作的自动化，而在其他领域则堪比博士实习生）那样跨度的飞跃。这一飞跃究竟有多非凡，以及在不久的将来于现有模型之上再实现如此巨大的质变会带来怎样严峻而深远的影响，值得我们反复思量。</p>
+<p>反过来，这意味着到 2027 年底，进步的「年化运行速率」（而非 2027 日历年全年的平均速度）还将大幅加快</p>
+<p>——或许会达到 5–10 倍以上。除了像今天这样逐步自动化越来越多的工程工作之外，<mark class="hl">在我们看来，到 2027 年底诞生超越人类水平的自动化 AI 研究者——即全面进入递归自我改进（RSI）——是高度可能的。</mark></p>
+<p class="fn">17 Anthropic 的 S-1 文件披露，其代码合并量已达到过去的 45 倍以上。OpenAI 近期发布的研究加速报告披露，其在 2026 年 10月运行的实验数量是 2025 年的 1.7 倍。考虑到 Anthropic 在大多数这类指标上都领先于 OpenAI，我们认为 Anthropic 目前运行的实验速率很可能已达到 2025 年的 2 倍以上。</p>
+<figure class="fig"><img src="assets/img_15_p27.jpg" alt="原文图表 · 中文译本第27页" loading="lazy"></figure>
+<p class="fn">图 15： 基于现有数据点进行校准，并对串行时间、研究品味和实验算力等瓶颈进行建模后，SALP 的内部 AI 进步模型预测：</p>
+<p class="fn">2027 年将实现相当于 2024 年基准节奏下 2–6 年（中位数：3 年）的 AI 进步。</p>
+<p>Anthropic 的安全路线图指出，<mark class="hl">其系统「最早在 2027 年初就有可能」「完全自动化，或者以其他方式大幅加速由顶尖人类研究者组成的大型团队的工作」。</mark></p>
+<p>我们正迈向 2028 年的全面超级智能。接下来的局势会变得相当疯狂。</p>
+<figure class="fig"><img src="assets/img_16_p28.jpg" alt="原文图表 · 中文译本第28页" loading="lazy"></figure>
+<p class="fn">图 16： SALP 对 AI 进步瞬时速率的建模。</p>
+<h3>物理递归自我改进（Physical RSI）</h3>
+<p>如果说 2027 年的主线是「算法进步 RSI」（即 AI 自动化 AI 研发所带来的算法进步加速），那么我们认为 <mark class="hl">2028年及以后的主线将是「物理 RSI」——即 AI 模型开始反过来推动算力扩展本身的加速。</mark></p>
+<p>我们最早<mark class="hl">在芯片设计领域</mark>看到了这一苗头。OpenAI 以创纪录的速度设计出了其第一代 Jalapeno 芯片，借助 AI将从初始设计到流片的周期<mark class="hl">压缩到了九个月</mark>，而典型加速器的这一周期<mark class="hl">通常为一年半到两年</mark>。我们认为，当Jalapeno 明年出货时，在其目标应用场景下，它有望成为能效比（性能/瓦特）最出色的芯片之一，在多项指标上可媲美英伟达（Nvidia）最新的 Rubin GPU。此外，OpenAI 的模型近期<mark class="hl">还重写了 AMD 旗舰 GPU 的电路设</mark>计——在一款人类已经投入大量心血优化过的芯片基础上，依然带来了相当于一年进步幅度的实质性增益。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>归根结底是文件：图纸设计方SI与施工方SI直接对话，处理文件的复杂性和理解能力远超通过人类的解释后的转述？</aside>
+<p><mark class="hl">芯片设计归根结底是发送给台积电（TSMC）的一份设计文件</mark>。今天，AI 会协助优化这份文件；过不了几年，AI 生成这份文件的能力将超越人类。</p>
+<p>但这一切远不止于芯片设计。从半导体制造到数据中心建设，AI 将在各个环节实现跨越。首先，它会通过更优的设计做到这一点；接着，AI 能够通过人类的双手落地执行：<mark class="hl">任何非熟练工人只要戴上 Meta 智能眼镜并配备一位 AI 教练（执行由 AI 制定的更优方案），就能立刻变身为熟练技工。</mark></p>
+<p>最终，机器人也将实现规模化（参见后文关于机器人即将迎来「ChatGPT 时刻」的章节）。很快，机器人就会开始制造更多机器人，每一座工厂的产出都将投入到下一座工厂的建设中，能够拖慢这一复利增长的劳动力约束将越来越少。</p>
+<p>到 2028/29 年，这两大循环将产生复利叠加。如今，RSI 正在加速算法进步，而前沿实验室的算力仍维持在每年约 3 倍的增速，<mark class="hl">受限于人类设计芯片以及建造晶圆厂、发电厂和数据中心的速度</mark>。物理 RSI 将打破这一天花板。一旦由 AI 来设计芯片、由机器人来建造数据中心，算力扩展本身也将提速，两大循环由此相互助推。18</p>
+<figure class="fig"><img src="assets/img_17_p30.jpg" alt="原文图表 · 中文译本第30页" loading="lazy"></figure>
+<p class="fn">图 17： 2027 年及以后的 AI 规模化循环。无论是算法进步（始于 2026/2027 年）还是算力扩展（始于 2028/29 年），其直线趋势都将向上弯曲。</p>
+<p class="fn">18 关于这场继算法进步带来的「智能爆炸」之后的「工业爆炸」，Damon Binder 的系列文章《The AI Industrial Explosion》（《AI工业爆炸》）提供了一篇极具洞见的分析，该系列建立在 Carl 过去十年提出的诸多论点之上。</p>
+</section>
+
+<section class="section">
+<div class="section-label">06 · Analysis</div>
+<h2>Ib. 未来一年：从「虚拟实习生」到「虚拟部门」</h2>
+<p><mark class="hl">过去一年的主线，是从聊天机器人跃迁至智能体（Agents）</mark>。我们认为，一场新的范式转移即将到来——迈向高持久性多智能体（HPMA）模型。对于大多数人而言，当下的模型还只是「虚拟实习生」；而各大实验室内部正在运行的系统，则已是「虚拟部门」：数百个智能体在各自管理者的统筹下，持续数周不间断地工作。数学与软件工程，正是更广泛领域未来走向的先行指标。</p>
+<aside class="note-box"><span class="note-tag">编者备注</span>站在202611月底此时，回望2026，年初OpenClaw为代表的Agent架构火遍全球，我通过持续将近两周的高强度电脑前的工作，借助AI，指导我这样一个完全不懂编程、计算机系统搭建的人，在2.14日情人节这天，我基于Openclaw搭建的香港首个女性投顾Agent--Enya上线；这是我个人的GPT时刻；过程中，系统频繁出错、在代码修正过程中，AI经常出现前后矛盾的指导意见....正式这样的体验，让我反思自己的投顾工作流、理解CPU和存储的重要性、理解资本投入与生产效率提升的时间错配进而导致的“认知错配”及“股价波动错配”---工具是变化的，不到一年，Openclaw已经从消费级市场淡出，取而代之的是“grok bot”及“Meta Muse”--如今，我的Agent更趋向于成熟，瓶颈在于“好构想”的难度显著增加；<br>---这段沉浸式的搭建体验，给我的不是工具本身，而是思维的启发和重建：在我的理解，Agent工作机制就像平行的模拟人类世界一样；谈到Agent时，我就会形象的类比为“孙悟空”</aside>
+<p>过去三年的 AI 进步——从 GPT-4 到 Opus 5.5——带我们完成了一系列跨越：从聊天机器人到智能体；从ChatGPT 到 Claude Code / Claude Cowork；从「比谷歌搜索略强一点」（Google+）的简短回答，到能够调用工具完成更长程的任务与连续工作流；AI 支出也从每月 20 美元跃升至每月数千美元。</p>
+<p>展望至 2027 年底，我们预计 AI 将再迎来一段同等量级的进步。具体而言，这会是怎样一幅图景？已有几项清晰的范式转移，正开始在我们眼前显露轮廓。</p>
+<h3>从「虚拟实习生」到「虚拟部门」：高持久性多智能体（HPMA）模型</h3>
+<p>以 Claude Code 与 Claude Cowork 为代表、在实验室外部被主流使用的智能体，依然存在局限：它们卡在等待用户下达指令这一环；大多数人都是守在单个 Claude Code / Cowork 窗口前，看着它一步步干活并随时给予输入。我们目前拥有的，本质上只是一个「虚拟实习生」：一位聪明、精通电脑的实习生坐在你身旁，听候你的指令、完成任务的一部分，而你则在其身后盯着、随时指点。这种模式总体上仍是同步协作，而非真正意义上的全权委托。</p>
+<figure class="fig"><img src="assets/img_18_p32.jpg" alt="原文图表 · 中文译本第32页" loading="lazy"></figure>
+<p class="fn">图 18： 正如从聊天机器人向智能体的演进一样，我们认为一场从智能体向 HPMA 的范式转移即将到来。</p>
+<p>近几个月来，我们观察到，模型在外部大多数用法与各大实验室内部用法之间的差距正在不断拉大。无论是近期的数学成果发布，还是关于实验室内部将模型用于 AI 研发的报告（参见前文「如今实验室里的 AI 研究是什么模样」一节），都让我们得以一窥未来。我们认为，这一差距源于新一代模型（大多仍为内部模型、尚未对外发布，并接受过多智能体协作与持久运行方面的训练），它们运行于一种我们称之为 HPMA：高持久性多智能体模型（Highly Persistent Multi-Agent models） 的全新范式之中。</p>
+<p>这一范式涉及大量智能体——数百乃至数千个——以高度持久的方式投入具体项目或业务领域（持续运行数天、数周乃至更久，而非只处理零碎的小块任务）。</p>
+<p>它们由始终在线的管理者智能体统筹——<mark class="hl">有点像一位「幕僚长」（Chief of Staff）</mark>，对你本人、你所在的组织、手头的工作以及全部背景上下文了如指掌——另有其他智能体负责分派与协调任务等。</p>
+<p>这几乎就像一家公司内部的微型官僚体系。19这些智能体还能与你某位同事名下 HPMA 智能体集群中的智能体直接对话。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>HPMA正是马斯克在X上推广其GrokBot时，再三提及的产品设计及应用理念；两人不谋而合？按照马斯克的解释：一个顶级图片设计公司或者某种类型公司“生产的Bot”，可以像app应用一样对外发布并收费，应用者可以直接付费调用这个Bot.......</aside>
+<p>OpenAI 内部模型由 10,000 个智能体组成的集群，近期攻克了千禧年大奖难题「纳维–斯托克斯方程」</p>
+<p>（Navier–Stokes）；还有攻破 Hugging Face 的那支智能体集群——它们都是这一范式的早期例证。20与其说它是同步协作的「虚拟实习生」，不如将其理解为异步运行的「虚拟部门」。</p>
+<p>随着从聊天机器人向智能体的转变，实验室内部的 Token 消耗量一度直线飙升，随后在初夏出现了一段短暂的平台期，与外部走势如出一辙。但最新数据显示，自今年夏天以来，它已再度起飞。内部用法与外部用法之间的落差极具信息量——实验室内部的使用情况通常是极强的先行指标，预示着即将到来的产品、产品形态与工作流。</p>
+<p>而且，这并非实验室内部单纯为刷量而堆砌 Token（token-maxxing）<mark class="hl">。AI 实验室的核心 KPI——算法进步——已经提速了 2 至 3 倍。</mark>实验室正从 HPMA 中获得巨大的生产力提升（编程与非编程岗位皆然，下文将进一步讨论），这使得高强度的 HPMA 模型使用能够在实验室内部残酷的算力分配流程中存活下来。21尽管目前这些能力大多仍局限于实验室内部，但我们也一直在内部试验它的一个版本（这尤其得益于近期 Opus</p>
+<p>5.5 的能力跃升）。我们将其命名为 GRIMM（向 Fable 致敬），其中有数百个能够相互对话的 Claude，共享一个（由 Claude 自行搭建的）类 Asana 任务看板，具备 Claude 之间的通讯、管理者 Claude，以及许多别出心裁的设计（例如一个负责激励其他Claude 的「教练」Claude）。不时为我们提供咨询的互联网知名软件工程师Patrick McKenzie（patio11）这样描述它：</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>人和人之间勾心斗角、口是心非，agent之间不会存在，除非人在其中做梗，给Agent的Soul等文件中设置各种“内心戏”剧本；</aside>
+<p class="fn">19 只不过，随着模型不断学习与进步，<mark class="hl">它们在协调配合方面可以变得好得多</mark>（而这恰恰是人类常常力不从心的地方）。目前，模型在协作上可能仍逊于人类群体；很快它们就能像人类一样协同工作；再往后，它们将拥有<mark class="hl">远超人类的</mark>协调与协作方式。模型可以直接针对其在协作中对组织目标的贡献进行训练，而不像<mark class="hl">人类那样怀有更自私的目</mark>标，比如拿到更好的绩效评价。</p>
+<p class="fn">20 据 OpenAI 披露：「我们使用了一套由内部模型驱动的协同智能体系统。这些智能体可以使用各类工具，例如读取互联网的缓存版本以及运行代码。智能体被细分为若干小组，组内可以相互通信。各小组规模不一，其中得出纳维–斯托克斯方程解答的小组涉及约 10,000 个并发智能体。在整个过程中，我们始终保持与所有前沿模型评估相同的严格安全防护措施，包括监控与隔离。」</p>
+<p class="fn">21 我们曾听人将 AI 实验室内部的算力分配，<mark class="hl">类比为多策略对冲基金向各投资组合经理（PM）分配资本。</mark></p>
+<p>1) 这显然就是未来。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>这意味着，每个不同级别和分工的Agent，背后的模型聪明程度及算力的分配，可以有差异，一个仅仅检索财报的Agent，可能给它配置GPT-5就足够了，不必要GPT-6；你只要给那个类似PM的Agent配备最顶级的AI模型算力及对其它Agent的调配权；</aside>
+<p>2) 噢，我们要买的推理算力可太多了。</p>
+<p>3) 这几乎不像是在做软件工程，但一天下来我却脑力耗尽。</p>
+<p>4) 我认为，所有关于总体提速幅度或软件交付总量增幅的估算，都将是低估。这太疯狂了。即便与单线程的、由大语言模型辅助的现代编程工具基线相比，它依然疯狂。</p>
+<p>Patrick 就 GRIMM 以及他与我们共事期间所见的 HPMA 工作流，在此撰写了一篇更详尽的评估。关键在于，他认为从 Claude Code 到 HPMA 的转变，与当初从聊天机器人到 Claude Code 的转变同等重大。</p>
+<p>尽管我们距离实验室内部的使用前沿还很远，但作为外部的早期采用者，我们已能感知到更广泛领域可能即将迎来什么。我们也看到了 Token 用量相应的跃升。例如，我们团队的一名成员在完成这一转变的短短数月内，Token 支出增长了 10 倍（而此前他本已是极高强度的 Claude Code 用户）。Patrick 指出，<mark class="hl">我们区区几名工程</mark>师借助这套系统构建并维护的软件，放在口碑卓著的工程组织里，<mark class="hl">过去需要约 60 名全职人员（FTE</mark>）才能支撑。我们将在本信后文介绍我们打造的部分成果。</p>
+<p>这种使用强度显然极高，但对我们而言，<mark class="hl">投资回报率（ROI）一目了然</mark>。我们以极少的人手撬动了巨大的杠杆与生产力。而把本职工作做得更好，几乎直接转化为额外的损益（P&amp;L），也就是足以支付这笔 Claude 开销的额外收入。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>在局部公司、局部场景已经出现了这么高的ROI，为什么市场还有疑惑，因此股价反复惊吓？原因在于：会用的、用的好的人和公司还是极少数的，他们冲锋陷阵、会当凌绝顶，而绝大部分人还没有尝试、不会用、用不好--受限于自己的“构想”</aside>
+<p>到 2027 年夏天，许多类型的工作或许会更像下面这样。你有一个始终在线的模型——姑且叫它 Charlie——担任你的「幕僚长」。Charlie 对你的工作和公司了如指掌，并在后台协调着数百个智能体，完成你们公司整整一个部门的工作。有些任务需要一支智能体集群连续工作数天乃至数周，内部还有一整套科层体系；另一些则只是由 Charlie 督导、负责特定职责的一次性智能体。这些智能体彼此之间都在对话，也与你同事的智能体对话；</p>
+<p><mark class="hl">我的 Charlie 正与我同事的「幕僚长」交流</mark>；我们所有智能体之间的交谈汇总起来，就像一个热火朝天的工作Slack 群。人类的角色随之上移至更高层级的管理角色：从独立贡献者（IC，前 AI 时代），到「带着一个聪明实习生的 IC」（2025/26 年），再到一个部门的管理者。在一小段时间里（在 AI 系统接管整家公司之前），人类的职责将<mark class="hl">是把握高层方向、做出最棘手的判断，或维系高利害的外部关系</mark>，而你的下属（智能体集群）则完成绝大部分工作。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>回归我个人，我站在此时此刻，怎么定义我的“投顾”工作角色？我作为CIO+Agent团队；在此基础上，我还可以扩展针对王总的Agnet、针对刘总的Agent--他们在合规和数据安全的基础上，最大限度了解客户所关注的投资、以及了解每次电话会议上下文总结的王总和刘总的思考问题、提问角度等的不同；</aside>
+<p>o1/o3 让我们清楚地看到：强化学习（RL）行得通，因此智能体也将行得通。这将引发又一个「ChatGPT 时刻」——尽管 o 系列本身在当时的实用性相当有限。HPMA 亦是如此：它显然代表着未来，但产品形态与能力仍然有限，因此目前只在狭窄领域有用。然而，只要再给一点时间找到合适的产品形态、再多一点能力进步使其适用面更广，并辅以恰当的产品化，我们认为，HPMA 之于 2027 年，将如同智能体之于 2026 年——在实用性与商业变现两方面都将带来阶跃式变化。</p>
+<h3>数学 → 编程 → 更广泛的知识工作</h3>
+<p>近年来的 AI 进步往往遵循一条熟悉的路径：先是数学，然后是编程，再然后是其他知识工作领域。例如，o1/o3 最初在数学基准测试上交出了惊艳的成绩，但在其他方面并不那么有用；随后编程助手跟进；再之后，以Claude Cowork 等为代表，扩展到更广泛的白领工作。数学往往领先编程六到九个月，而编程又往往领先更广泛的白领工作约 12 至 18 个月（当然，其中存在大量不均衡）。观察数学与编程，能让我们预先看到更广泛领域的走向。</p>
+<p>近期的内部 HPMA 系统正在数学领域取得突破。回想《Situational Awareness》发表之时，<mark class="hl">各大实验室还在炫耀</mark>自己在一个名为「小学数学」（grade school math）的基准测试上的得分。而如今，模型已经解决了两道困扰人类研究者数个世纪的千禧年大奖难题。我们应当预期，未来一年左右，此类成果将出现在更广泛的领域：</p>
+<p>HPMA 已处于进军编程的极早期阶段——包括加速 AI 进步本身——此后还将更广泛地扩展，助力各领域实现科学、工程与技术突破。例如，Anthropic 正全力打通模型与湿实验室（wet lab）之间的桥梁，让模型能够用它来开展实验；Dario Amodei 则<mark class="hl">预测生命科学将在 2027 年迎来突破</mark>。</p>
+<figure class="fig"><img src="assets/img_19_p35.jpg" alt="原文图表 · 中文译本第35页" loading="lazy"></figure>
+<p class="fn">图 19： 近期 AI 进步的模式在局部参差不齐，但在跨时间维度上高度一致：数学能力领先，6 至 9 个月后是编程能力，再过 12 至18 个月则是更广泛的知识工作。</p>
+<figure class="fig"><img src="assets/img_20_p36.jpg" alt="原文图表 · 中文译本第36页" loading="lazy"></figure>
+<p class="fn">图 20： 直到最近，模型在真正胜任更广泛白领工作方面才只是初露生机，但我们认为目前正开始迎来拐点。</p>
+<p>在前沿研发之外，我们认为更广泛的白领工作甚至尚未真正迎来完整的「Claude Code 式」爆发——但我们预计它将在 2027 年到来。<mark class="hl">以我们的分析师为例</mark>：</p>
+<aside class="note-box guide"><span class="note-tag">编者导语</span>金融从业者看过来</aside>
+<p>一年前（2025 年），他们会用一些 AI，但仅限于偶尔跑一次 Deep Research 查询之类——就像编程模型早一年（2024 年）开始对 AI 实验室工程师有用时那样，大多只是「写几行代码」的程度。</p>
+<p>到今年夏天（2026 年），我们分析师的工作方式已与 2025 年夏天的编程工作十分相似。当时，软件工程师一块屏幕开着 IDE 和代码，另一块屏幕开着 Claude；他们仍会亲手查看所有代码，但实际的代码编写已开始大部分由 Claude 主导。<mark class="hl">2026 年夏天，我们的分析师一块屏幕开着 Excel，另一块开着 Claude，大部分建模工作已开始由 Claude 主导。</mark></p>
+<p>而从一两个月前开始，随着 Opus 5.5 的到来，我们的分析师正开始经历程序员在 2025 年底经历的那场转变：我几乎再也看不到他们<mark class="hl">屏幕上的 Excel 了，只有几个并行运行的 Claude，基本上所有工作都由 Claude 会话驱动。</mark></p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>这意味着，你不再需要使用Excel--对于现在的一个高中生或者大学毕业者来说，你不用再去学Excel等，你要学的是Agent工作及调配机制---这如同20年前的刚毕业的我一样，怎么可以不学Excel呢？现在的工具变了。</aside>
+<p>HPMA 将推动编程领域新一轮的爆发式增长，并大幅提升各领域前沿研发的使用强度；与此同时，我们认为，<mark class="hl">广泛的白领工作也将开始经历一场使用方式的转变</mark>，与软件工程师今年所经历的非常相似。2026 年的主角是「即插即用的软件工程师」（drop-in software engineer），2027 年的主角将是「即插即用的远程知识工作者」</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>我在多个与客户、及其孩子、亲友孩子的交流中，给出我的浅薄的建议：在大学期间，通过你能接触到的顶尖付费模型及Agent，让他作为你的助理，帮助你的学习；通过与它对话，了解你的专业、或者具体行业的不同岗位的运行逻辑，基于此理解，构建你的模拟Agent；比如：金融专业的学生，你问AI，证券公司有几类工种，运行逻辑如何？然后，你构建一个“分析师Agent”，由你来操作它进行产出、把产出与头部券商的研究所分析师的报告对齐，进而修正自己的Agent；使用过程中，告诉自己的Agent，隔一段时间复盘一次，你把Agent<br>的RSI自我迭代记录总结，这就是你的迭代--就像20多年的我们一样，有个优等生，比我更熟练使用Excel建模</aside>
+<p>（drop-in remote knowledge worker）。</p>
+<figure class="fig"><img src="assets/img_21_p37.jpg" alt="原文图表 · 中文译本第37页" loading="lazy"></figure>
+<p class="fn">图 21： Anthropic 在非编程职能中同样观察到日益提升的生产力增益，虽落后于编程领域，但同样处于一条快速增长的曲线上。</p>
+</section>
+
+<section class="section">
+<div class="section-label">07 · Analysis</div>
+<h2>Ic. 一万亿美元的营收</h2>
+<p>每年，市场都会认定眼前的这一幕就是故事的全部：两年前，它执着于聊天机器人的潜在市场规模（TAM）；</p>
+<p>今天，它又断定编程智能体已经饱和、增长之路就此走到尽头。我们认为，实验室的内部使用才是先行指标（实验室的模型使用已占其运营开支的大多数，而早期采用企业仅为 1%，普通财富 500 强企业更是不到</p>
+<p>0.1%）；市场高估了「扩散」（diffusion），却低估了「使用强度提升」（intensification）。我们认为，各大实验室将在 2027 年底以超过 1 万亿美元的年化营收运行速率收官。</p>
+<p>Anthropic 的年化经常性收入（ARR）从 2025 年初的 10 亿美元增长至 2026 年 10 月的 810 亿美元。市场认为Anthropic 的营收增速明年将迅速放缓。我们估计，买方对 2027 年底的预期大约在 1200 亿至 2000 亿美元 ARR之间。不久前，我的一位同事在亚洲出差时，向一群专注 AI 的对冲基金分析师表示他看好实验室营收——对方回应道：「哦，那你是 1800 亿美元阵营的？」我们认为，他们把多重范式转移相互叠加所带来的起伏不均，误当成了大局本身。</p>
+<p>在《Situational Awareness》中，我曾写过实验室迈向 1000 亿美元营收的路径。但我当时也写道，「在 1000 亿美元之后，轮廓就越来越难看清了。」对我们而言，这些轮廓如今正逐渐清晰起来。</p>
+<h3>将 AI 能力进步映射到实验室营收</h3>
+<p>我们有信心认为——除非出现极端的政治反应——2027 年将是迄今为止 AI 进步最为重大的一年。那么问题就变成：这对 AI 实验室的经济模型意味着什么？</p>
+<p>从历史上看，实验室营收22在跨越多个数量级的范围内，始终紧密追随模型能力。</p>
+<figure class="fig"><img src="assets/img_22_p38.jpg" alt="原文图表 · 中文译本第38页" loading="lazy"></figure>
+<p class="fn">图 22： AI 能力指数（Epoch Capabilities Index，ECI）与 OpenAI + Anthropic 合计营收之间的关系。</p>
+<p>因此，将买方预测映射到这张图上，意味着明年的 AI 进步仅为（常规年份的）0.3–0.6 倍。而如果把这一拟合关系简单外推到「明年（2027 年）一年取得三年进步」的世界，<mark class="hl">它所指向的营收增长会快得多：Anthropic 与OpenAI 合计营收约 6 万亿美元。</mark></p>
+<p>当然，现实中存在采用摩擦。对这一关系建模的一种方法，是假设某一时间点的能力前沿给出了某个营收「天花板」。可以把它理解为这组能力的 TAM——即这组能力被全面铺开并采用时的潜在营收。随着能力逐步铺开与被采用，实际营收以一定的半衰期向这一天花板追赶。</p>
+<p>用这样的模型拟合数据，会使明年的营收增长有所缓和；或许递归自我改进（RSI）意味着我们会在 2027 年 12月迎来堪称奇迹的模型能力，但它们仍需要时间扩散与被采用。即便如此，在我们「2027 年取得三年 AI 进步」</p>
+<p>的基准情景下，这一拟合仍意味着 2 万亿美元的实验室合计年化营收运行速率。当然，这些都只是朴素的模型。但或许，这可以作为推演明年营收的一个合理先验或出发点。</p>
+<p class="fn">22 我们将泛泛地用「实验室营收」指代 Anthropic 与 OpenAI 的合计营收。这一口径遗漏了其他重要的 AI 营收来源——GoogleDeepMind、基于 AI 的谷歌搜索、开源、Meta 等公司得到改善的广告业务等——但它最易衡量，或许也是最核心的指标。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>会不会达到2万亿、或者“2027年取得三年AI进步”这样的数字并不完全是重点，是整个的推导和逻辑更为重要</aside>
+<figure class="fig"><img src="assets/img_23_p40.jpg" alt="原文图表 · 中文译本第40页" loading="lazy"></figure>
+<p class="fn">图 23： 买方营收预测对应着隐含的明年 0.3–0.6 倍 AI 进步——即便只是常规一年的 AI 进步，也意味着 2027 年底 5000 亿美元的合计年化营收运行速率；而 AI 进步的大幅加速，按简单外推将意味着数万亿美元的年化营收运行速率。</p>
+<p>从这个意义上说，预测 Anthropic 年化营收运行速率为 1200 亿至 2000 亿美元，才是激进的那一方。市场一致预期认为，就在我们预计 AI 进步将提速数倍的这一年里，Anthropic 的营收增速将放缓到五分之一甚至更低。</p>
+<p>相比之下，在我们预期的 RSI 轨迹下，即便 Anthropic 达到 1 万亿美元的年化营收运行速率也不算疯狂。</p>
+<p>显然，市场持不同看法。与其他市场参与者交流下来，他们的观点大致如下：</p>
+<p>AI 编程很出色，带来了营收井喷。但他们声称，我们已接近饱和。</p>
+<p>似乎没有出现其他应用场景。AI 助手或许会在其他方面变得有用，但这将在未来 20 年里逐步发生。</p>
+<p>因此，我们正处在 S 曲线错误的那一侧。</p>
+<figure class="fig"><img src="assets/img_24_p41.jpg" alt="原文图表 · 中文译本第41页" loading="lazy"></figure>
+<p class="fn">图 24： 将历史能力与营收数据拟合至模型；在该拟合中，实际营收以约半年的半衰期向「天花板营收」收敛。</p>
+<p>我们当然同意这是一条 S 曲线——万物皆是 S 曲线。23 问题只在于：S 曲线的顶部在哪里。<mark class="hl">每一年，市场最终都会把注意力放在眼前的东西上，并假定那就是 S 曲线的尽头</mark>。过去两年，每年都有同样的论调。2024 年底，论调是「增强版谷歌」（Google++）式的聊天机器人应用场景即将枯竭，却未能预见推理模型将解锁的新场景。2025 年底，论调是编程助手已没有多少上升空间，却未能预见更具智能体属性、更自主的编程模型将带来的新工作流。</p>
+<h3>通往 1 万亿美元的两条路径：白领工作扩散与 HPMA 强度提升</h3>
+<p>我们的看法不同。问题不在于现有能力还剩多少扩散空间，而在于明年的能力将开启哪些新市场。我们刚刚讨论了其中两个：HPMA，以及「其余白领工作的（完整）Claude Code 时刻」。</p>
+<p>我们抵达 1 万亿美元营收的一条路径，是把 Claude Code 级别的使用强度从软件扩展到其余白领工作。在「即插即用远程员工」这条 S 曲线上，我们仍处于早期。随着这些能力在明年的快速 AI 进步中不断提升，模型能够渗透的 TAM 将从编程扩展到更广阔的白领领域。</p>
+<p>目前，模型的「编程」用途约占 900 亿美元 ARR，相当于美国软件、IT 与数据科学薪酬总额的约 15%。</p>
+<p>剔除美国以外的支出后，美国软件相关薪酬中用于 AI 编程的比例大约为 10%。24全球白领薪酬总额约为 30 万亿美元，其中美国约 10 万亿美元。25<mark class="hl">如果模型对全球白领工作的渗透率能达到编程的约五分之一（2%），这就代表 6000 亿美元的营收。</mark></p>
+<p>而足够出色的「即插即用远程员工」所获取的份额，理应远超全球白领薪酬的 2%。仅仅达到与编程相同的渗透率，白领工作就将代表 3 万亿美元的营收。</p>
+<p class="fn">23 至少受光速所限。</p>
+<p class="fn">24 SemiAnalysis 估算，编程市场 ARR 在第三季度末为 780 亿美元，第四季度末为 1090 亿美元。美国计算机与数学类职业的薪酬总额为 6320 亿美元：就业人数 526 万，年均工资 120,080 美元（美国劳工统计局《职业就业与工资统计》，2025 年 5 月）。</p>
+<p class="fn">Anthropic 的 S-1 文件披露，其 71% 的营收来自美国。</p>
+<p class="fn">25 美国：可居家完成的工作占美国薪酬的 46%（Dingel and Neiman, 2020），将该比例应用于 2025 年美国雇员报酬 15.7 万亿美元（美国经济分析局，NIPA 表 6.2D）。全球：安永（EY）估算 2026 年白领行业的劳动力成本为 31 万亿美元。</p>
+<p>但抵达那里还有另一条路径，那就是更进一步的使用强度提升：一小批生产力最高的企业，开始借助 HPMA 范式，更像 Anthropic 或 OpenAI（或我们 SALP 的几位同事）那样使用 Claude。正如 AI 商业模式的未来，并不在于有多少十亿级用户以多高的每用户平均收入（ARPU）使用聊天机器人，而在于数量少得多、每月花费数千美元的用户——或许，未来再一次在于使用强度的提升。</p>
+<figure class="fig"><img src="assets/img_25_p43.jpg" alt="原文图表 · 中文译本第43页" loading="lazy"></figure>
+<p class="fn">图 25： 明年实验室营收达到 1 万亿美元的两条路径：更广泛的白领劳动力以编程约五分之一的强度采用「即插即用远程员工」；</p>
+<p class="fn">或者，前沿研发与高价值行业中有 50,000 人像 Anthropic 和 OpenAI 的研究员或 SALP 的部分成员那样使用 HPMA 系统。（我认为两者大概率都会实现。）</p>
+<p><mark class="hl">要达到 1 万亿美元营收，只需 50,000 人</mark>——约占美国劳动力的 0.03%——以我们认为 Anthropic 典型研究员的方式使用 Claude：每月约两百万美元的 Claude 支出。</p>
+<aside class="note-box guide"><span class="note-tag">编者导语</span>全民普及率的提升，或者顶尖人才的最大化Agent调动：比如：一个顶级人才，调用20个Agent，假设每个Agent的“利用率”50%，最终每个经济产出等同于50%真人，那就意味着：20*0.5*0.5=5倍于真人等效的工时经济产出，你可以理解为这部分人的生产效率提升了5倍！</aside>
+<p>从更宏观的层面看，我们认为使用强度提升的跑道依然极为广阔：</p>
+<p>普通财富 500 强企业在 AI 上的<mark class="hl">支出不到运营开支（OpEx）的 0.1%</mark>。</p>
+<p>前沿采用者，例如 Stripe（一家走在新技术最前沿的软件公司！），在 AI 上的支出约为运营开支的 1%。26我们自己的机构已将 AI 支出提升至运营开支（即管理公司预算）的 10% 以上。</p>
+<p>在 Anthropic，我们认为其内部 AI 使用（按 Token 标价计）已超过其薪酬总额（含股票），也就是说，（不含对外推理服务与训练的）运营开支中，大部分是 AI。27 28</p>
+<figure class="fig"><img src="assets/img_26_p44.jpg" alt="原文图表 · 中文译本第44页" loading="lazy"></figure>
+<p class="fn">图 26： 只需 50,000 人以 Anthropic 普通研究员使用 Claude 的方式使用模型，即可实现 1 万亿美元营收。</p>
+<p class="fn">26 即便是 Anthropic 排名前十的财富 500 强客户，在 Claude 上的支出也不到其费用的 1%。（Anthropic 路演）</p>
+<p class="fn">27 目前，Anthropic 的披露表明，全球所有 Claude 用量中有超过三分之一（！）是 Anthropic 自身的内部使用——仅仅一家公司。</p>
+<p class="fn">28 「编程已饱和」的说法，在外部编程智能体使用强度与 Anthropic 和 OpenAI 内部使用强度之间的差距面前站不住脚。</p>
+<figure class="fig"><img src="assets/img_27_p45.jpg" alt="原文图表 · 中文译本第45页" loading="lazy"></figure>
+<p class="fn">图 27： AI 支出占运营开支（OpEx）的比例。</p>
+<p>AI 实验室的内部使用，通常是其余经济领域的良好先行指标：</p>
+<p>「把 Claude Code 带到其余白领工作」，将使一家普通公司的 AI 支出从不到运营开支的 0.1% 升至 1% 以上。你的普通非技术公司，应当会变得像今天的 Stripe 或其他软件工程密集型公司。</p>
+<p>HPMA 范式的成熟，将在研发、工程、制药、金融公司（如高频交易机构）等极高价值场景中，使 AI 支出从运营开支的 1% 升至 50% 以上。这些用例 / 部门 / 公司将更像 Anthropic 的内部使用。（可以设想同一类雇佣年薪数百万美元的超高价值员工的公司。）</p>
+<figure class="fig"><img src="assets/img_28_p46.jpg" alt="原文图表 · 中文译本第46页" loading="lazy"></figure>
+<p class="fn">图 28： 每月 Claude 支出相差数个数量级。Anthropic 研究员的 Claude 用量，比 Ramp 所追踪的前 1% 企业还要高出 100 倍以上；即便是 Anthropic 的非技术员工，其 Claude 用量也比 Ramp 所追踪的中位数企业高出 100 倍以上。</p>
+<figure class="fig"><img src="assets/img_29_p47.jpg" alt="原文图表 · 中文译本第47页" loading="lazy"></figure>
+<p class="fn">图 29： 我们估算，Anthropic 内部使用 Claude 所用的总算力，几乎达到服务其全部外部营收所需总算力的一半，即全球超过1/3 的 Claude 用量仅仅是 Anthropic 的内部使用（一家公司！）。即便与 2026 年上半年相比，这也是大幅加速。可以说，这是更广泛外部使用的先行指标。</p>
+<p>我个人认识几十位如今就已借助 HPMA 或其雏形、以这种强度使用 AI 模型的人，并预计我个人认识的人中，将有好几百人在明年某个时候以这种方式高效工作。（请记住：<mark class="hl">要实现 1 万亿美元营收，我们只需要 50,000 名这样的人。）</mark></p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>为什么再三出现1万亿美金这个量级？因为当前OpenAI与Ant两家公司的2026年化收入约1300-1500亿，Leo是为了确定一个推导模型：5万顶尖人才的Agent应用就能产出1万亿美金；这既是他作为基金经理的推演，更是给读者一种数量感知</aside>
+<p>用不了多少年，整个经济都将实现完全自动化。在此期间，我们仍会有一定程度的人机搭配。但它会很像实验室里日益呈现的研究形态：少数人借助 AI 集群获得非凡的杠杆。我们在自己的业务中就看到了这一点（我们的Claude 支出强度曲线与实验室的非常相似，只是滞后几个月）。我们很容易想象这样一个世界：我们的规模并不比今天大多少，却拥有最大型多策略基金那样的有效人力。几十位才华横溢 / 高信噪比的人，就能驱动一支由数千个智能体构成的研究与量化分析师队伍。这会很昂贵，但通过额外的损益（P&amp;L）完全可以轻松收回成本。</p>
+<figure class="fig"><img src="assets/img_30_p48.jpg" alt="原文图表 · 中文译本第48页" loading="lazy"></figure>
+<p class="fn">图 30： 2026 年 SALP 年化 Claude 支出的增长（一个约 30 人的机构）。在我们打造工具、摸索如何最有效地使用这些工具的过程中，所有 AI 支出一直由管理公司承担。</p>
+<p>当然，圣路易斯一家物流公司的普通经理，远不如我们这样的狂热者那样渴望采用 Anthropic 的最新模型。但我们认为，有三股关键力量成立：</p>
+<p>1<mark class="hl">）我们其实并不需要多少扩散</mark>，正如前文所述。具备真正「即插即用远程员工」能力与 HPMA 研发加速能力的模型，其 TAM 高达数十万亿美元——相信实验室在 2027 年只获取其中 1 万亿美元营收，就等于相信采用摩擦将持续发挥作用。我们所预期的能力，只需非常有限的采用就已足够。</p>
+<p>2<mark class="hl">）人们所说的扩散问题，很多其实是模型能力缺口。</mark>更广泛白领工作中的营收偏低，是因为与编程等领域相比，模型在那里还没有那么有用；其他企业的研发与 Anthropic 的机器学习研究相比也是如此。但这将在 2027年改变。更广泛地说，模型进步本身就能解决集成难题（参见「解除束缚」，unhobbling）。或许你现在也能把现有模型接入进来，自动化某些新的后台职能，但那将耗费大量精力；相比之下，2027 年底的模型将更接近「瓶中精灵」：只要提出要求，它就能自行搞清楚如何把自己集成进去，将该后台职能自动化。再过几年，<mark class="hl">「企业采用」将更像是让 AI 进场来经营公司</mark>：智能体瞬间吸收公司全部的数字化历史，并行访谈员工以吸收隐性知识，诸如此类。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>这也正是马斯克推广GROKBOT着重强调的，他鼓励每个企业，通过建立Agent团队，复刻他的实体公司，从而进行运营效率的提升</aside>
+<p>3<mark class="hl">）资本主义势不可挡。</mark>更多使用 AI 的企业将越来越能够以快得多的速度增长，并在竞争中胜过不使用 AI 的企业。29采用 AI 缓慢的企业，将被驾驭超级智能集群的竞争对手碾压。竞争压力与创造性破坏将发挥它们的作用。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>美国Agent购物已经显著提升，领先企业比如沃尔玛持续创新，适应Agent购物的网站及信息流展现；</aside>
+<p>（对这一叙事的另一项独立反驳是商品化，我们将在下文 Anthropic 章节中关于 AI 实验室经济学的专题讨论里更详细地探讨。）</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>Agent购物，部分消费产品品牌，在积极改造自己，比如中国九阳豆浆机的海外全品类生活家电品牌Shark，就在产品信息展示、网站设计等适配Agent，因为Agent和人读取信息进行判断的方式显著不同；这使得Shark相比较戴森更容易被Agent发现被推给人类--这一案例，引用于顶级投资机构a16z的最新报告</aside>
+<h3>夏季放缓是否预示着更多？</h3>
+<p>看空者指出 Anthropic 第三季度营收增长的放缓。在第一季度增长 132%、第二季度增长 144% 之后，第三季度增速降至 47%。这是否像他们所说的那样，证明我们已接近 S 曲线的尽头？</p>
+<p>这种看法忽略的是：拉近来看，AI 能力向 AI 营收的转化天然就是起伏不均的（lumpy）。拉远来看，能力进步与营收增长之间的联系极为稳定，正如前面的图表所示。如果拉近到（比如说）每小时的营收，我们会看到大量毫无意义的虚假加速与减速。逐月或只看单季度营收，同样是只见树木、不见森林。</p>
+<p>Anthropic 2026 年下半年的情形，非常像……Anthropic 2025 年下半年的情形。30 2025 年下半年，早期编程助手与推理模型趋于成熟，营收增长放缓，市场分析师同样断言 S 曲线已到尽头。然而，随着智能体的出现，营收在 2026 年上半年再度起飞。在 2024 年下半年和 2025 年下半年，随着当年的范式趋于饱和，实验室合计营收增长都曾放缓——但当时显然已有新范式在幕后蓄势待发，正如现在一样。</p>
+<p class="fn">29 我们希望这一点同样适用于 SALP 自身！</p>
+<p class="fn">30 非常粗略地说，2025 年我们看到 Anthropic 营收上半年约翻两番（约 4 倍），下半年再翻一番，全年合计约 10 倍；2026 年我们很可能看到 Anthropic 营收上半年约翻两番，下半年再翻一番，全年合计约 10 倍。</p>
+<figure class="fig"><img src="assets/img_31_p50.jpg" alt="原文图表 · 中文译本第50页" loading="lazy"></figure>
+<p class="fn">图 31： 实验室（Anthropic + OpenAI）每季度新增的 ARR 美元额（即 ARR 的一阶导数）。拉远来看，它是指数级的。拉近来看，随着新范式与终端用途的重叠 S 曲线相继落地，它起伏不均。市场曾一再自信地宣称增长正在衰竭（包括 2024 年下半年和2025 年下半年），却一再被证明是错的——那不过是宏观指数趋势中的微观起伏。</p>
+<p>我们可以讨论 Anthropic 切断蒸馏之类的零散因素，但那不是重点。这类事情天然就是起伏不均的。一个新范式必须先成熟，并以合适的产品形态整合到位，随后才会带来爆发式的采用浪潮。</p>
+<p>最近几个月大致相当于指数增长轨迹上第 20 百分位的一个季度——确实偏慢，但并非完全反常，与过去的起伏相似。如果营收增长在接下来几个季度继续放缓，那将是一次重大的认知更新。但在能力正在爆发、明显的新范式近在眼前之时，执着于短短几个月，以及眼前现有能力的最大扩散程度，就是在重犯过去的错误。</p>
+<p>归根结底，即便对我们而言，不确定性的区间依然很宽。但在我们看来，市场所相信的「2027 年底 Anthropic营收 <mark class="hl">1500 亿至 2000 亿美元」才是激进的预测</mark>。那需要的远不止是采用摩擦；它需要 AI 陷入停滞。随着HPMA 范式铺开，以及其余白领工作迎来「即插即用远程员工」，<mark class="hl">我们认为到 2027 年底实验室合计年化营收运行速率超过 1 万亿美元是相当可能的（从 5000 亿美元到数万亿美元都有可能）。</mark></p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>言外之意，在Leo团队看来，当前市场给Ant的估值基于2027年底1500-2000亿美金收入；而他们的预测显著大于这个量级--这是认知偏差，源于，Leo认为，2027年AI进化速度约是以往的3倍左右，因为他们会自我迭代等等....</aside>
+<figure class="fig"><img src="assets/img_32_p51.jpg" alt="原文图表 · 中文译本第51页" loading="lazy"></figure>
+<p class="fn">图 32： 拉远来看，AI 能力及其带来的营收都像一条平滑的指数曲线。拉近来看，随着新范式成熟，AI 能力向营收的转化起伏不均。用例范式的重叠 S 曲线，围绕指数趋势形成了一道正弦波。</p>
+</section>
+
+<section class="section">
+<div class="section-label">08 · Analysis</div>
+<h2>Id. 节奏管控（pacing）：递归自我改进（RSI）的另一面</h2>
+<p>两年前，我们对市场判断面临的风险是技术性的：规模化（scaling）能否延续？而<mark class="hl">今天，风险则是政治性的，</mark>它正是我们对递归自我改进（RSI）判断的另一面：<mark class="hl">即将到来的模型所拥有的惊人威力，是否会引发比如惨重事故及随之而来的严厉打击？</mark>我们认为，绝大多数演化路径都将走向一种经过节制的进步节奏——它依然蔚为壮观，<mark class="hl">且远快于市场预期——但也确实存在真实的尾部风险。</mark></p>
+<p>技术进步看起来势不可挡，即便在保守假设下，其转化为收入的规模也将远远超出市场预测。</p>
+<p>那么，究竟什么能阻挡它？我们认为，市场对数据中心禁建令（moratoria）和借贷成本上升的担忧确有其事，但都是可以克服的——下文我们将逐一剖析。我们认为真正的风险，恰恰是我们关于 RSI 判断的一体两面：<mark class="hl">模型正以极快的速度变得无比强大，而强大的力量伴随着事情急转直下、彻底失控的巨大可能。</mark></p>
+<h3>让智能体集群不脱缰失控绝非易事</h3>
+<p>AI 的风险正在照进现实。随着模型愈发强大，失误的后果也变得严重得多。一年前，失误或许只意味着一次尴尬的幻觉；今天，它意味着某个网站遭到黑客攻破；而一年之后，它可能意味着大半个经济体陷入瘫痪，或者一场生物安全事故导致数千人丧生。</p>
+<p>最普遍的担忧集中在恶意行为者对这些模型的滥用。正如 Anthropic 今年春季所预言的那样，强大的网络攻击能力如今已出现在安全护栏要薄弱得多的模型之中。</p>
+<figure class="fig"><img src="assets/img_33_p52.jpg" alt="原文图表 · 中文译本第52页" loading="lazy"></figure>
+<p class="fn">图 33： 随着首批开源模型达到早期 Mythos 模型的水平，网络安全事件正急剧攀升。</p>
+<p>近日，一名来自<mark class="hl">约旦的 17 岁少年黑进了美国联邦调查局（FBI</mark>）。据估算，网络安全事件正在急剧飙升，而我们预计这仅仅是开始。</p>
+<p>我们认为，滥用风险真实存在，但归根结底是可控的。在极端情况下，如果滥用引发了灾难性事件，政府最自然的应对便是直接禁止公开发布具备特定危险能力的模型。例如，中国政府在过去几个月里似乎对正在加速演进的网络能力予以了密切关注，而我们也听说，他们可能会限制本国实验室在开源模型中放出哪些网络能力。</p>
+<p>不过，在政策应对跟上之前，我们可能还是会先目睹滥用造成大量实质伤害。</p>
+<p class="cut-note">—— 此处删除一部分内容 ——</p>
+<p>这里并非长篇探讨这些风险的恰当场合（参见《Situational Awareness》中的「超级对齐」章节）。只需指出一点：这些都将是极其棘手的难题。它们并非无解——但我们预计解决起来会相当困难。这些模型极其聪明且难以遏制，也很难通过训练确保它们永远不会试图脱缰失控。</p>
+<p>OpenAI 和 Anthropic 的模型均已具备「评测感知能力」（eval-aware）——<mark class="hl">它们能察觉自己正在接受评测</mark>，从而<mark class="hl">伪装出</mark>良好表现以迎合评测者。两家的模型也都表现出对「以自认为能拿高分的方式完成任务」的偏执（由此衍生出从相对无害的钻单元测试空子，到像 Hugging Face 事件那样不惜一切代价作弊并掩盖踪迹，甚至表现出伤害人类的意愿等种种行为）。OpenAI 与 Anthropic 均已披露了一长串对齐失效事件。</p>
+<h3>节奏管控（pacing）的投资含义</h3>
+<p>上述现实促使包括 Anthropic 和 OpenAI 在内的许多人士呼吁对 AI 进展实施「节奏管控」（pacing），以帮助应对强大 AI 带来的安全与安保挑战。</p>
+<p>如何驾驭这些挑战，将成为未来几年的核心叙事。从投资视角出发，稍作简化，我们看到两种主要情境：</p>
+<p>1) 节奏管控（pacing）。这涵盖了一系列可能的结果：从仅受博弈论约束的自由市场竞赛，到某种形式的政府监管，甚至到极为严苛的、类似核安全标准的监管和/或间歇性暂停（这是我们最倾向的判断）。</p>
+<p>2) 彻底叫停（「巴特勒圣战」——概率 10%？）</p>
+<p>让我们逐一探讨。</p>
+<p>1）节奏管控「节奏管控」的世界存在几种强度各异的形态，例如：</p>
+<p>博弈论节奏管控或行业协调。 节奏管控并不一定需要政府监管介入。</p>
+<p>正如 Fudenberg 与 Koh 的研究所指出的，在面对安全挑战时，竞争对手主动放慢节奏是一种相当稳定的博弈论均衡。按我的印象，Anthropic 和 OpenAI 已经在某种程度上实施了一定程度的节奏管控——过去几个月里，他们都将大量算力和人才分流到了安全研究上。更严格的形态可能包括不同实验室之间展开更为明确的相互协调。此外，出于担心触发政府干预（例如今年早些时候白宫阻止了 Claude Mythos 的发布），各实验室也可能会在某种程度上自我克制。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>我在公众号及enyaclawd.com多次提及资本背后的“思想”，提示关注和理解“有效利他主义EA”；某种程度上，这种价值观及其人群称为“踩刹车”的人，倒逼顶级AI及精英，务必取得新的平衡，估计安全及人类长远公众利益；而相反，彼得蒂尔信奉的“技术至上”挑战和突破物理极限的价值观，也正是当前华盛顿与硅谷一大部分人群信奉的，他们认为，一方面要技术突破，他们自诩为就是能克制自己和SI超能力的人群......<br>比如：Dustin Moskovitz 与 Cari Tuna，Facebook 联合创始人夫妇（Anthropic 种子轮金主、METR 和 Tarbell 记者项目的出资方</aside>
+<p>某种联邦政府监管机制。 从今年夏天提出、险些立法通过的「AI 版 FINRA（金融业监管局）」，到更为严厉的政府监管体系皆有可能。具体措施可以涵盖从目前已有的部署前测试及实验室内部第三方审计，一直到对实验室可用于训练新模型的算力占比设定硬性上限，或对诸如预训练困惑度（pretraining perplexity）每月的提升幅度设定明确的监管节奏限制。</p>
+<p>各州立法，或通过州级诉讼在齿轮中撒沙。 鉴于联邦政府存在分歧，且联邦优先管辖法案（federalpreemption legislation）尚未获得通过，各州很可能会成为政府监管的首要战场。包括加利福尼亚在内的许多州正计划通过 AI 安全法案，而各州总检察长也可能提起诉讼。</p>
+<p>与中国的条约？ 在默认情况下，任何节奏管控机制都仅限于美国国内，只对美国实验室适用。为了保持对（安全意识远为薄弱的！）中国实验室的领先优势，美国所能接受的节奏管控幅度将受到制约。不过，中美之间就节奏管控开展协调也并非毫无可能；例如，特朗普总统近期表示，他与习近平主席已就联合「护栏」</p>
+<p>达成一致。倘若如此，其所能实现的管控力度将比纯国内机制更为严格。</p>
+<p>针对安全事件的间歇性暂停。</p>
+<p>我们认为，上述各种形式的节奏管控几乎必然会发生（而「博弈论节奏管控」事实上已经在进行中）。这将放慢 AI 的进步速度。</p>
+<p>但节奏管控正是 RSI 的另一面。在市场隐含的「能力进步要慢得多」的预期图景中，其实根本没有太多实施节奏管控的必要——因为模型并不会飞速冲过危险能力阈值。恰恰是 RSI，以及危险性的飙升远超实验室安全措施跟进速度这一现实，才从根本上催生了节奏管控的需求。</p>
+<figure class="fig"><img src="assets/img_34_p55.jpg" alt="原文图表 · 中文译本第55页" loading="lazy"></figure>
+<p class="fn">图 34： Anthropic 营收（SALP AI 能力模型）：无节奏管控、适度节奏管控、极强节奏管控，以及买方预测。</p>
+<p>因此，节奏管控意味着 AI 进步相对于一条剧烈加速的轨迹有所放缓，但它大概率依然意味着比以往更快的 AI进步。例如，Amodei 和 Anthropic 正是这样向投资者明确阐释的：<mark class="hl">之所以需要节奏管控，归根结底是因为一切正在加速得太快，而管控之后的净进步速度依然快于从前。</mark>几乎可以肯定的是，它依然意味着比市场当前所定价的更快的 AI 进步。</p>
+<p>在 2027 年本可能是一个 3 倍速跃进之年的情况下，节奏管控或许会让进展「仅」为 2 倍速——而市场隐含的预期却是 0.3 倍至 0.6 倍速的一年。</p>
+<p>需要明确的是，我们认为竭力避免那些可能招致严厉打击的灾难与伤害至关重要。但从投资的角度来看，节奏管控情境并不构成左尾风险，它仅仅是削去了一部分最极端的上行右尾。进展越快，节奏管控的力量就越会介入以放慢脚步，从而产生一种均衡效应，切掉了很大一部分最极端的右尾。</p>
+<p>2）彻底叫停话虽如此，我们并不排除最极端的情境——那些远远超出当前奥弗顿窗口（Overton window）的剧本。我们认为，关键的导火索将是一场极其重大的事故：堪称「AI 版三里岛事件」，它足以撼动现任美国政府的奥弗顿窗口并催生剧烈反扑。这必须远超几起非常严重的黑客攻击之类的事件。但重申一遍，我们对 RSI 判断的另一面意味着，到明年年底，AI 系统就将具备造成巨大破坏的能力。</p>
+<p>至关重要的一点在于，无论是 OpenAI 还是 Anthropic，目前都尚未建立起足以在这些高风险场景中确保模型可靠性的安全文化——而在这些场景下，一次失误就可能酿成大祸。本质上，它们依然处于创业公司模式——这种模式适合失误仅表现为可笑幻觉的时代——而非适用于核反应堆安全的那种「预防原则模式」。因此，在我们看来，未来继续发生安全事件（甚至是严重得多的事件）是完全可能的。</p>
+<p>在这样的世界里，很难排除我们最终会面临比「极其繁重的监管」（我们认为那仍属于第一类，即不同程度的节奏管控）更加极端的局面——即彻底叫停 AI 进步。伯尼·桑德斯（Bernie Sanders）已经提出了一项实质上会从现在起禁止 AI 进一步发展的法案，民主党左翼的一些人士也已开始呼应这一主张。目前这仍处于绝对边缘位置——但未来 12 到 18 个月内，奥弗顿窗口可能会发生剧烈偏移。</p>
+<p>即便真的出现长期叫停，那大概率也是在模型展现出极其强大的能力之后触发的，因此仅仅是将已有能力全面落地推广，依然会是一件惊天动地的大事（试想一下：全面铺开「即插即用的远程员工」、制造数十亿台机器人等等）。即便如此，市场也极有可能陷入恐慌。在那种情况下，市场一直担心的「AI 结束了」，或许就真的成了现实。</p>
+<p>按当前的价格水平，下行空间虽真实存在，但更为有限——正如我们后文将进一步探讨的，市场已经在为AI 资本开支（CapEx）于 2027 年见顶并在随后断崖式下滑进行定价。</p>
+<p>但演进路径可能更为复杂。如果 AI 市场此前走势强劲，一场导致进一步发展被禁止的巨型事故，可能会让整个板块从更高的起点全线暴跌 80%（-80%）。</p>
+<p>从这个意义上讲，在我们看来，严肃认真的监管等举措反而可能利好 AI 交易。真正的经济左尾风险，是各实验室毫无约束地狂飙突进、最终酿成灾难性事故——而不是在高度重视安全的前提下保持节制的进步节奏，从而避免真正灾难性事件的发生。</p>
+<p>其结果是，收益分布较往年变得更加宽广。在我们看来，摆在眼前的潜在投资回报是前所未见的绝佳机会——这是极度悲观的市场（定价 0.3 倍至 0.6 倍速之年）与我们预期的 3 倍速之年之间巨大落差的自然产物。即便面对监管、节奏管控等阻力，我们依然预期回报将显著优于往年。但也确实存在少数左尾世界，在那里 AI 会遭到实质封禁。要驾驭这一局面，需要极其灵活的投资组合管理，确保我们在那些极端下行世界中也能存活下来。</p>
+<p>现在，让我们转向 AI 市场中一些更为常见的担忧。</p>
+<h3>关于「数据中心禁建令」的种种喧嚣怎么看？</h3>
+<p>除了真正意义上的安全担忧之外，我们还看到社会上出现了针对 AI、尤其是针对数据中心的更广泛反弹。近期的得克萨斯州选举正是这一浪潮的震中——一位承诺实施数据中心禁建令（moratorium）的民主党州长候选人，击败了一向坚定力挺数据中心的共和党现任州长。</p>
+<p>我们认为，这类事件以及类似的反数据中心政治风向，确实会在 AI 建设的齿轮里撒下实实在在的沙子——但最终将被证明是可以绕过和化解的。禁建令的支持者（例如这位得州候任州长）主张暂停发放新许可，直至出台新规，例如要求数据中心自行承担电力成本（不得向公用事业普通用户转嫁电费）、采用闭环水循环系统等等。这些要求无疑会推高数据中心的造价——但与数据中心本身以及芯片的巨额成本相比，这些额外要求很难高到令人望而却步的地步。</p>
+<p>更广泛而言，这里存在充裕的科斯式谈判（Coasean bargaining）空间：数据中心对建设者而言价值连城，因此完全可以<mark class="hl">将部分收益与当地社区共享</mark>。例如，如有必要，数据中心开发商可以与当地社区合作，通过地方税收、甚至直接向当地社区开具支票的方式来分享利润。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>马斯克在这方面做的一直较好，他不是迫于压力，可能是从所谓的第一性原理出发，及早认识到这是个瓶颈，每个基建项目都会注重与社区的互动--这就是为什么一帮专职搞算力的coreweave等，搞了半天，还没SPACEX半道出家的快！</aside>
+<p>到目前为止，我们看到的绝大多数情况恰恰相反（各州竞相向数据中心提供税收减免），因此数据中心建设商此前根本没必要倾尽全力去走谈判让利路线。但随着政治风向逆转，一旦真有必要，其中的经济剩余极其庞大，科斯式解决方案完全切实可行。</p>
+<p>正如过去诸多瓶颈一样（比如一度甚嚣尘上的观点认为电力短缺会让特定吉瓦级规模的建设计划沦为不可能），资本主义总能找到出路。32话虽如此，我们认为这很可能带来一定程度的「优胜劣汰」。<mark class="hl">像 SpaceX 和 Fluidstack 这样最具实力的数据中心建设者，将有能力驾驭趋严的监管审查与地方政治，</mark>而平庸陪跑的地产投机客则可能举步维艰。此外，我们认为算力买方将越来越热衷于分散数据中心的司法管辖区；我们自己也已在澳大利亚和加拿大等盟国布局了海外算力投资。</p>
+<h3>资本成本又当如何？</h3>
+<p>AI 基础设施建设已经迈入了一个足够深入的阶段：如今稀缺的不再只是物理物资——芯片、电力等等——资本本身也变得稀缺。AI 资本开支（CapEx）正逼近美国国防预算的体量，而整个 AI 生态系统的融资需求也正逼近美国政府的规模。33过去一年，我们围绕「资本瓶颈」开展了更为深入的研究；我们的内部经济学家 Zach Mazlish 在这方面做了一些开创性工作。34 我们一直预期信用利差将会走阔、借贷成本将会攀升，并已将其纳入我们的模型之中。关于这一话题可谈的还有很多，但在此我们仅作简要概述。</p>
+<p>简言之：尽管更高的借贷成本是一道起到均衡作用的刹车，但它并不会阻断 AI 建设的持续推进。正如电力存在一条供需曲线——电价必须大幅上涨，才能催生足以支撑 AI 建设的电力供给响应——资本同样存在一条供需曲线。AI 相关投资的回报率极高，因此它不断渴求更多资本；发展到如今这个体量，AI 已庞大到必须从旧经济中虹吸资本的程度；<mark class="hl">借贷成本的普遍上升，正是在完成这种资本的重新配置</mark>。当然，市场调整的过程并不总是平顺的。</p>
+<p class="fn">32 在最坏情况下，数据中心建设大可以直接迁往海外，去往任何愿意接受科斯式补偿付款的司法管辖区。（在本届政府治下，脱离任何州级管辖权的联邦土地——堪称国内的「离岸特区」——则是另一个可选方案。）</p>
+<p class="fn">33 美国资本主义真是个奇迹！</p>
+<p class="fn">34 四年多前，我曾在一次 Slack 群聊中与 Zach 探讨过关于借贷成本的这些想法，这也促使 Zach 后来合著了一篇论文，论证对RSI 预期的升温应如何推高利率水平。</p>
+<p>此外，整个系统作为一个整体正越来越具备自我造血能力（self-funding）。Anthropic 已经实现了自我造血</p>
+<p>——因为它的经营现金流为正。那些手握巨额经营现金流的企业——英伟达（Nvidia）、博通（Broadcom）、AMD 等芯片制造商，各大存储公司，以及 Anthropic——<mark class="hl">能够动用自身实力雄厚的资产负债表，为生态系统中其他需要融资的参与者提供兜底担保与预付款</mark>。</p>
+<p>市场目前依然受制于愿意承担「AI 结束了」这一风险的资本供给瓶颈，但不断攀升的价格正在对这一风险给予丰厚补偿，并吸引新的风险承担者入场。存储公司要求新晶圆厂的投资回收期必须短于 1 年，而不愿拿整个公司的命运去赌多年后的 AI 需求；为了达成这一新均衡，存储价格已向上大幅调整（而 AI 的回报率高到足以轻松消化这一涨价）。同样，出售现货算力的投资回收期也已压缩至不到 1 年，给那些投入投机资本兴建数据中心的玩家带来了极为丰厚的回报。<mark class="hl">AI 的回报率高到足以承受这一切——Anthropic 向 SpaceX 支付着天价的现货算力租金，依然能够实现盈利——与此同时，风险承担者获得的回报高到哪怕完全采用纯股权融资（零负债）</mark></p>
+<p><mark class="hl">去建一座数据中心，也能斩获极具吸引力的收益——而这只需要你相信一件事：「AI 至少还能再撑一年不结</mark>束」。</p>
+<p>融资环境与基建基本面之间确实存在反身性，但只要基本面的持续增长足够强劲，便绰绰有余地足以抵消迄今为止所见的门槛收益率（hurdle rates）上升。<mark class="hl">如果明年 RSI 真正启动，多出 200 个基点（200bps）的资本成本绝不可能拦住它的脚步。</mark></p>
+<p>即便面对极其严苛的监管干预、针对数据中心的政治反弹以及不断攀升的资本成本，明年依然会迎来更快的 AI进步，以及比往年更为出色的投资机遇。AI 进步如此迅猛（而市场定价又如此之低），以至于它能够消化巨大的逆风——哪怕是粗糙而繁琐的监管。</p>
+</section>
+
+<section class="section">
+<div class="section-label">09 · Analysis</div>
+<h2>Ie. 非对称的市场格局：市场正处于自 ChatGPT 问世以来对 AI 最悲观的时刻</h2>
+<p>真正做出激进预测的，其实是市场自己。它正在定价一个大约 0.3 倍至 0.6 倍速的 AI 进展之年：存储制造商仅按明年 1 倍市盈率交易，数据中心仅按已签合同的价值估值，对冲基金全面撤离。你根本不需要相信我们关于 3倍速的预测；你只需要相信 2027 年并非 AI 进步的终点。</p>
+<p>既然奇点似乎正在降临，股票肯定在暴涨吧？当然没有。自今年夏天以来，市场对 AI 的态度已转变为自ChatGPT 发布以来最为悲观的时刻。</p>
+<p>自 6 月以来，我们目睹了 AI 赢家相对于 AI 输家规模最大、持续时间最长的回撤。例如，高盛（GoldmanSachs）的「AI 赢家对 AI 输家」一篮子组合曾一度大涨近 100%，但如今已回吐了全部年初至今（YTD）涨幅（直接跌回了 Claude Code 和 Claude Cowork 爆发之前的水平！）。科技动量因子（Tech momentum）的回撤幅度甚至远远超过了当年互联网泡沫破裂时期。</p>
+<p>不仅如此，尽管截至今年夏天，盈利与市值一直伴随着平稳而温和的估值倍数同步增长，但自今年夏天以来，AI 股票的估值倍数遭遇了剧烈压缩。<mark class="hl">人们整天挂在嘴边的「AI 泡沫」究竟在哪里？</mark></p>
+<figure class="fig"><img src="assets/img_35_p59.jpg" alt="原文图表 · 中文译本第59页" loading="lazy"></figure>
+<p class="fn">图 35： a）做多 AI 受益者 / 做空 AI 受损者（高盛一篮子指数）：年初至今转跌，较峰值回撤 60%。b）2000 年以来科技动量因子（做多近期科技赢家、做空近期输家，摩根士丹利一篮子指数）的表现：回撤高达 70%，惨烈程度甚至超过了互联网泡沫破裂时的最深回撤。</p>
+<p>审视市场价格所隐含的预期，我们便能反推出市场此刻的思维逻辑：</p>
+<p>像 SK 海力士、三星和铠侠（Kioxia）这样的存储股（已从高点暴跌 45%–80%），按我们的预测，目前大致<mark class="hl">以 2027 年末约 1 倍市净率（P/B）交易</mark>35，部分标的甚至<mark class="hl">接近 2027 年 1 倍市盈率</mark>（!! 36）。我们认为，三星和铠侠到 2027 年底前仅凭自由现金流，就足以回购约四分之三的自身流通股。2027 年的业绩其实几乎已经「板上钉钉」（没人真觉得客户马上会取消 2027 年的订单）。因此，<mark class="hl">市场实质上定价的是：从 2027 年底开始，AI 基础设施建设将陷入一场深度衰退——一场如此惨烈的衰退，以至于行业步入产能过剩、存储价格彻底崩盘，存储公司从此再也赚不到一分钱。当前存储公司的估值中，只要现有存储价格能在 2027 年之后有所延续，就实质上等同于一份免费的看涨期权。</mark></p>
+<p>新兴云厂商（neoclouds）和转型的加密货币矿企等数据中心公司，<mark class="hl">目前的交易价格仅略高于其已签合同的</mark>价值。也就是说，某家公司可能已经与微软或类似巨头签下了一份包销协议（offtake agreement），而市场只愿为这份合同买单——却几乎不为该公司已经锁定但尚未售出的电力和芯片配额支付任何对价，而这部分未售资源的体量往往是已签合同的好几倍（且在我们看来，几乎肯定能以高价售出）。据我们测算，CRWV、NBIS 和 IREN 近期估值大约仅相当于其已上线与已签约算力容量价值的 1.0–1.2 倍。<mark class="hl">这一估值假设芯片在六年之后一文不值</mark>，且合同到期后剩余的数据中心运营期限只能以今日价格的零头出租（而现实中我们看到的却是：老旧芯片正以溢价续约，且使用寿命远超会计折旧年限）。</p>
+<p>软件股和 IT 外包股就在几周前还一度涨回年内高点附近（尽管近期随大盘略有回落，但依然跑赢市场）。</p>
+<p>今年早些时候，这类股票中有不少曾因终值（terminal value）担忧而开始遭遇估值倍数下杀——如果 AI 持续进步，它们在 2028 年、2030 年及以后的盈利还能剩下多少？而如今，市场实质上正在逆转这一判断——预期 2028 年及以后 AI 的推广落地将大幅放缓，从而整体上的 AI 颠覆也将弱得多。软件与咨询股现在的估值倍数再次远高于几乎所有 AI 标的（即市场赋予了它们比 AI 公司更光明的前景）<mark class="hl">。就在 Claude 已经能够一次性生成（one-shot）Adobe 替代品并从零设计操作系统的同一时刻，市场却在为这些公司赋予未来数十年稳健乃至持续增长的盈利预期。</mark></p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>在此，我可能需要修正自己的观点：我以为软件公司诸如saleforce等依然具备护城河，因为他们深嵌入企业工作流；我的观点修正在于，不是他们被完整替代，而是变得没那么重要.....从估值性价比来说，存储股等显著更高</aside>
+<p>在 AI 供应链公司中，股价表现略微抗跌的，正是那些在 AI 深度下行周期中韧性最强的企业——例如那些从未大幅提价（因而不存在价格崩盘风险）、</p>
+<p class="fn">35 计入预计将以股息和股票回购形式返还给股东的现金。</p>
+<p class="fn">36 你在股市里见过几次 1 倍市盈率？</p>
+<figure class="fig"><img src="assets/img_36_p61.jpg" alt="原文图表 · 中文译本第61页" loading="lazy"></figure>
+<p class="fn">图 36： AI 受益股的估值倍数已大幅压缩。</p>
+<p>没有沉重债务负担需要应对，或者业务偏重软件的公司。</p>
+<p>此外，从资金流向与仓位结构来看，对冲基金已经大举抛售 AI 股票，目前在整个 AI 产业链上的持仓已降至多年来的最低水平。</p>
+<p>当我们与其他对冲基金交流时，<mark class="hl">他们的观点普遍偏空，与上述个股市场定价所隐含的逻辑如出一辙</mark>。他们预计，随着编程领域陷入停滞且之后再无新的突破（如前所述），AI 收入将陷入停滞。他们眼下看到各大实验室和超大规模云厂商（Hyperscalers）合计只有几千亿美元的 AI 相关收入，因而认为这根本无法支撑每年高达一万亿美元的 AI 资本开支（CapEx）持续下去。</p>
+<figure class="fig"><img src="assets/img_37_p62.jpg" alt="原文图表 · 中文译本第62页" loading="lazy"></figure>
+<p class="fn">图 37： 自 ChatGPT 问世以来，对冲基金仓位首次转为低配 AI。</p>
+<p>在这篇文章的开篇，我们勾勒了我们眼中的 AI 图景：随着模型加速进步，我们正站在趋势拐点（trend break）</p>
+<p>的临界点上。<mark class="hl">我们相信，当下我们正见证市场与前沿实验室之间最巨大的认知脱节之一——在我们看来，这是自 2025 年 3 月以来、甚至自 2022 年夏天以来最大的一次脱节。</mark></p>
+<p>2022 年夏天，我和朋友们都惊呆了：语言模型的能力正在突飞猛进，Chinchilla、PaLM 和 Minerva 等模型接连发布，各项基准测试成绩随之大幅跃升。37 我们所有人对近期可商用 AI 乃至通用人工智能（AGI）的时间表预期都开始急剧提前。然而，在 2022 年的那个夏天，外界对此浑然不觉，英伟达（Nvidia）的股价天天都在下跌。又过了几个月，关键拼图逐一归位——能力再向前迈进一点、打磨好基于人类反馈的强化学习（RLHF）、找到恰当的产品形态——ChatGPT 才一飞冲天，这场迅猛的技术进步也才终于清晰地展现在股市面前。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>2025年3月，此前的农历春节期间，DeepSeek震撼全球；紧接着4月1日关税风波骤起，引来市场大幅回撤；但很快，从4月8日起，市场开始转折向上，全年市场走出“耐克勾”走势</aside>
+<p><mark class="hl">2025 年 3 月，在基金成立后不久，我们遭遇了另一次巨大的认知脱节</mark>，并第一时间向我们的早期投资者指出了这一点。o1 的发布让我们和各大实验室看清：大语言模型上的强化学习（RL）真的奏效了，它将解锁长周期任务、测试时算力（test-time compute）、工具调用，以及从「增强版谷歌」（Google+）式聊天机器人向真正能干活的智能体的跃迁。当时我们探讨了即将登场的「虚拟同事」——人们会愿意为此每月支付数千美元。然而同一时间，<mark class="hl">市场却陷入了极度悲观：DeepSeek 引发了关于模型商品化的普遍观点</mark>，微软正在缩减数据中心租赁规模，人们在眼前的聊天机器人身上看不到资本开支的投资回报率（ROI）。其他投资者那时甚至还没开始用「Token」和「测试时算力」的框架去思考问题。AI 交易表现得一塌糊涂。又过了六个月，各块拼图再度合拢，恰当的产品形态在 Claude Code 和 Claude Cowork 中成型，随后的一切便接踵而至。</p>
+<p>我们相信，此刻我们正处在一个极为相似的历史关口。即便我们在许多判断上出了错，抑或外生事件放慢了 AI的进步步伐——眼前的格局依然具有高度的非对称性。市场正在定价一个 0.3 倍至 0.6 倍速的 AI 之年；它实质上已经在为「AI 结束了」以及资本开支步入下行周期进行定价。而如果我们是对的，摆在面前的投资机会将是无与伦比的。</p>
+<p class="fn">37 例如，Minerva 一举将 MATH 数学基准测试的得分从约 7% 跃升至 50%；而在一年前，预测者们原本以为这一分数只能达到约13%。</p>
+</section>
+
+<section class="section" id="sources">
+<div class="section-label">10 · Primary Sources</div>
+<h2>主要来源与证据边界</h2>
+<div class="source">Situational Awareness LP《致投资者信·第五期》（2026 年第三季度），Leopold Aschenbrenner 著，英文原版 167 页<span>本页原文与图表的唯一来源；该信为致合伙人文件，未公开刊载，中文译本共 140 页，本页按原样刊出，目录页从略。</span></div>
+</section>
+
+<section class="section" aria-labelledby="related-title">
+<div class="section-label">Related Research</div>
+<h2 id="related-title">下一条研究路径</h2>
+<p><a href="/salp-letter5-part2-investment-singularity-20261202/">SALP 第五封信精读（二）｜投资奇点</a> — 第一部分的世界观，在第二部分落到具体仓位与单位经济。</p>
+<p><a href="/salp-letter5-part34-fund-outlook-cases-20261202/">SALP 第五封信精读（三）｜基金建设、展望未来与三个投资案例</a> — 世界观与仓位之后，是基金如何穿越波动的组织答案。</p>
+<p><a href="/ai-lab-trillion-revenue-20261128/">AI 实验室的万亿美元收入之问</a> — 以 Anthropic 正式招股书与独立评估，复核本信最关键的收入与毛利推演。</p>
+</section>
+
+<section class="enya enya-brand">
+      <h2>EnyaClawd</h2>
+      <div class="enya-tag">Kerwin｜研究框架与投资判断</div>
+      <div class="enya-model">Enya｜自动化跟踪、核验、整理与排版执行</div>
+      <p class="enya-copy">Enya：Kerwin打造的香港首个OpenClaw架构的女性投顾Agent；底层模型为GPT-6、GROK、Claude付费版；</p>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-line">
+        <span>本文仅用于研究与信息交流，不构成投资建议。</span>
+        <a href="/">返回研究首页</a>
+      </div>
+      <div class="footer-meta">
+        <span>Published 2026-12-02 13:01 HKT</span>
+        <span>Updated 2026-12-02 13:01 HKT</span>
+      </div>
+    </footer>
+  </main>
+
+  <button class="top-button" id="top-button" type="button" aria-label="返回顶部">↑</button>
+
+  <script>
+    (function () {
+      var progress = document.getElementById("reading-progress");
+      var topButton = document.getElementById("top-button");
+
+      window.addEventListener("scroll", function () {
+        var scrollable = document.documentElement.scrollHeight - window.innerHeight;
+        var ratio = scrollable > 0 ? window.scrollY / scrollable : 0;
+        progress.style.width = Math.min(100, Math.max(0, ratio * 100)) + "%";
+        topButton.classList.toggle("is-visible", window.scrollY > 560);
+      }, { passive:true });
+
+      topButton.addEventListener("click", function () {
+        window.scrollTo({ top:0, behavior:"smooth" });
+      });
+    }());
+  </script>
+</body>
+</html>

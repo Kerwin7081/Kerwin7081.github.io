@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="SALP《致投资者信·第五期》精读（三）：第三部分「基金建设」、第四部分「展望未来」与附录 A 案例研究（Fluidstack、Lumentum、Bloom Energy）中文全文，附编者逐页划线与批注。">
+  <title>SALP 第五封信精读（三）｜基金建设、展望未来与三个投资案例｜Kerwin Research Hub</title>
+  <style>
+    :root {
+      --surface:#fff1e5;
+      --paper:#fffaf5;
+      --paper-2:#f7e7d8;
+      --outer:#e6d8cb;
+      --ink:#262220;
+      --muted:#746b65;
+      --line:#cdbfb3;
+      --line-dark:#968b83;
+      --green:#103f35;
+      --green-2:#1f5a4d;
+      --green-pale:#dce8e2;
+      --copper:#9a5c38;
+      --risk:#9f332b;
+      --serif:Georgia,"Times New Roman","Songti SC","STSong",serif;
+      --sans:Arial,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    }
+
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0;
+      color:var(--ink);
+      background:var(--outer);
+      font-family:var(--sans);
+      font-size:17px;
+      line-height:1.88;
+      overflow-x:hidden;
+    }
+    a { color:inherit; text-underline-offset:3px; }
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible {
+      outline:3px solid #d29b5d;
+      outline-offset:3px;
+    }
+    button,
+    input { font:inherit; }
+    .skip-link {
+      position:fixed;
+      left:12px;
+      top:-80px;
+      z-index:1000;
+      padding:8px 12px;
+      border:1px solid var(--green);
+      background:var(--paper);
+      color:var(--green);
+    }
+    .skip-link:focus { top:12px; }
+    .progress {
+      position:fixed;
+      left:0;
+      top:0;
+      z-index:950;
+      width:0;
+      height:4px;
+      background:var(--copper);
+    }
+
+    .eyebrow,
+    .section-label {
+      font-size:10px;
+      font-weight:800;
+      letter-spacing:.16em;
+      line-height:1.4;
+      text-transform:uppercase;
+    }
+
+    .site-shell {
+      width:min(1120px, calc(100% - 32px));
+      margin:30px auto;
+      background:var(--paper);
+      box-shadow:0 18px 52px rgba(68,49,37,.16);
+    }
+    .topbar {
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:18px;
+      padding:11px 24px;
+      background:var(--green);
+      color:var(--paper);
+      font-size:11px;
+      line-height:1.4;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+    }
+    .topbar a { text-decoration:none; }
+    .masthead {
+      display:grid;
+      grid-template-columns:auto 1fr auto;
+      align-items:center;
+      gap:24px;
+      padding:18px 32px;
+      border-bottom:1px solid var(--line-dark);
+      background:var(--surface);
+    }
+    .brand-mark {
+      color:var(--green);
+      font:700 27px/1 var(--serif);
+      text-decoration:none;
+    }
+    .brand-mark span {
+      display:block;
+      margin-top:7px;
+      color:var(--muted);
+      font:700 9px/1.4 var(--sans);
+      letter-spacing:.16em;
+      text-transform:uppercase;
+    }
+    .nav {
+      display:flex;
+      justify-content:center;
+      gap:18px;
+      font-size:11px;
+      font-weight:700;
+    }
+    .home-route {
+      color:var(--green);
+      font-size:12px;
+      font-weight:800;
+      text-decoration:none;
+    }
+
+    .cover {
+      padding:62px 64px 48px;
+      border-bottom:1px solid var(--line-dark);
+      background:var(--surface);
+    }
+    .cover-grid {
+      display:grid;
+      grid-template-columns:minmax(0,1fr) 210px;
+      gap:52px;
+      align-items:end;
+    }
+    .eyebrow { margin-bottom:18px; color:var(--copper); }
+    .cover h1 {
+      max-width:790px;
+      margin:0;
+      font:700 clamp(34px,5.6vw,49px)/1.06 var(--serif);
+      letter-spacing:-.02em;
+    }
+    .cover h1 span {
+      display:block;
+      margin-top:11px;
+      color:var(--green);
+    }
+    .thesis {
+      max-width:800px;
+      margin:24px 0 0;
+      font:400 clamp(17px,2.4vw,21px)/1.55 var(--serif);
+    }
+    .cover-meta {
+      display:flex;
+      flex-wrap:wrap;
+      gap:9px 18px;
+      margin-top:28px;
+      padding-top:18px;
+      border-top:1px solid var(--line);
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.6;
+    }
+    .cover-meta b { color:var(--ink); }
+    .cover-seal {
+      padding:24px 18px;
+      border:1px solid var(--green);
+      color:var(--green);
+      text-align:center;
+    }
+    .cover-seal strong { display:block; font:700 36px/1 var(--serif); }
+    .cover-seal span {
+      display:block;
+      margin-top:9px;
+      font-size:10px;
+      line-height:1.55;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+    }
+    .scope-note {
+      padding:18px 64px;
+      border-bottom:1px solid var(--line);
+      background:var(--paper-2);
+      color:var(--muted);
+      font-size:13px;
+      line-height:1.7;
+    }
+    .scope-note b { color:var(--ink); }
+
+    .section {
+      padding:44px 64px;
+      border-bottom:1px solid var(--line);
+    }
+    .section-label { margin-bottom:9px; color:var(--green); }
+    .section h2 {
+      margin:0 0 21px;
+      font:700 clamp(28px,4vw,36px)/1.17 var(--serif);
+      letter-spacing:-.012em;
+    }
+    .section h3 { margin:30px 0 12px; font:700 21px/1.35 var(--serif); }
+    .section p { margin:0 0 16px; }
+    .lead { font-size:18px; line-height:1.78; }
+    .verdict {
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      border-top:1px solid var(--line-dark);
+      border-bottom:1px solid var(--line-dark);
+    }
+    .verdict-item {
+      padding:19px 18px;
+      border-right:1px solid var(--line);
+    }
+    .verdict-item:last-child { border-right:0; }
+    .verdict-item b {
+      display:block;
+      margin-bottom:8px;
+      color:var(--green);
+      font:700 18px/1.35 var(--serif);
+    }
+    .verdict-item span {
+      display:block;
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.65;
+    }
+    .evidence-grid {
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:1px;
+      margin-top:24px;
+      border:1px solid var(--line-dark);
+      background:var(--line);
+    }
+    .evidence {
+      padding:18px;
+      background:#fff;
+    }
+    .evidence strong {
+      display:block;
+      color:var(--green);
+      font:700 28px/1 var(--serif);
+    }
+    .evidence span {
+      display:block;
+      margin-top:7px;
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.55;
+    }
+    .table-wrap {
+      width:100%;
+      overflow-x:auto;
+      border:1px solid var(--line-dark);
+    }
+    table {
+      width:100%;
+      min-width:760px;
+      border-collapse:collapse;
+      font-size:15px;
+      line-height:1.58;
+    }
+    th {
+      padding:12px 14px;
+      background:var(--green);
+      color:#fff;
+      text-align:left;
+    }
+    td { padding:12px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
+    tbody tr:nth-child(even) { background:var(--surface); }
+    .dark-panel {
+      margin-top:24px;
+      padding:26px;
+      background:var(--green);
+      color:var(--paper);
+    }
+    .dark-panel h3 { margin-top:0; color:#fff; }
+    .source {
+      padding:12px 0;
+      border-bottom:1px solid var(--line);
+    }
+    .source span {
+      display:block;
+      margin-top:4px;
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.55;
+    }
+
+    .enya {
+      padding:36px 64px;
+      background:var(--green);
+      color:var(--paper);
+    }
+    .enya h2 {
+      margin:0;
+      font-family:var(--serif);
+      font-weight:700;
+      font-size:clamp(28px,4vw,38px);
+      line-height:1.08;
+    }
+    .enya-tag { margin-top:10px; font-family:var(--serif); font-size:16px; font-weight:600; line-height:1.55; }
+    .enya-model { margin-top:5px; color:#c7dbd2; font-size:12px; line-height:1.5; }
+    .enya-copy { max-width:760px; margin:16px 0 0; color:#dce8e2; font-size:16px; line-height:1.7; }
+    .roles {
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:20px;
+      margin-top:24px;
+    }
+    .role {
+      padding-top:12px;
+      border-top:1px solid rgba(255,255,255,.35);
+    }
+    .role span {
+      display:block;
+      margin-top:5px;
+      color:#dce8e2;
+      font-size:13px;
+      line-height:1.6;
+    }
+    .footer {
+      padding:22px 32px;
+      background:var(--ink);
+      color:#e8ddd5;
+      font-size:12px;
+      line-height:1.7;
+    }
+    .footer-line {
+      display:flex;
+      justify-content:space-between;
+      gap:20px;
+      align-items:flex-start;
+    }
+    .footer-meta {
+      display:flex;
+      flex-wrap:wrap;
+      gap:4px 18px;
+      margin-top:5px;
+      overflow-wrap:anywhere;
+    }
+    .footer a { color:#fff; }
+    .top-button {
+      position:fixed;
+      right:20px;
+      bottom:20px;
+      width:44px;
+      height:44px;
+      border:1px solid var(--paper);
+      border-radius:50%;
+      background:var(--green);
+      color:#fff;
+      font:700 20px/1 var(--serif);
+      cursor:pointer;
+      opacity:0;
+      visibility:hidden;
+      transition:opacity 150ms ease;
+    }
+    .top-button.is-visible { opacity:1; visibility:visible; }
+
+    @media (max-width:960px) {
+      .cover-grid { grid-template-columns:1fr; }
+      .cover-seal { width:210px; }
+      .verdict { grid-template-columns:repeat(2,1fr); }
+      .verdict-item { border-bottom:1px solid var(--line); }
+      .verdict-item:nth-child(2n) { border-right:0; }
+      .evidence-grid { grid-template-columns:repeat(2,1fr); }
+    }
+    @media (max-width:760px) {
+      .site-shell { width:100%; margin:0; box-shadow:none; }
+      .topbar { padding:10px 18px; }
+      .topbar span:last-child { display:none; }
+      .masthead { grid-template-columns:1fr auto; padding:15px 20px; }
+      .nav { display:none; }
+      .cover,
+      .section { padding:38px 22px; }
+      .scope-note { padding:16px 22px; }
+      .cover { padding-top:44px; }
+      .enya { padding:38px 22px; }
+      .footer { padding:22px; }
+      .footer-line { display:block; }
+      .footer-line a { display:inline-block; margin-top:10px; }
+      .roles { grid-template-columns:1fr; }
+    }
+    @media (max-width:520px) {
+      body { font-size:16px; line-height:1.86; }
+      .cover h1 { font-size:clamp(30px,9vw,38px); line-height:1.08; }
+      .section h2 { font-size:29px; }
+      .section h3 { font-size:20px; }
+      .lead { font-size:17px; }
+      .verdict,
+      .evidence-grid { grid-template-columns:1fr; }
+      .verdict-item { border-right:0; }
+      table { font-size:14px; }
+      .cover-seal { width:100%; }
+    }
+    /* MOBILE-BROWSER-LOCK-1.2.0 */
+    html {
+      -webkit-text-size-adjust:100%;
+      text-size-adjust:100%;
+    }
+    img,
+    svg,
+    video { max-width:100%; height:auto; }
+
+    @media (max-width:760px) {
+      body { font-size:16px; line-height:1.80; }
+      .site-shell { width:100%; margin:0; box-shadow:none; }
+      .topbar { padding:8px 20px; font-size:9px; }
+      .topbar span:last-child { display:none; }
+      .masthead { grid-template-columns:minmax(0,1fr) auto; gap:14px; padding:12px 20px; }
+      .masthead > * { min-width:0; }
+      .nav { display:none; }
+      .brand-mark { font-size:23px; }
+      .brand-mark span { margin-top:5px; font-size:8px; }
+      .home-route { font-size:12px; white-space:nowrap; }
+      .cover { padding:27px 20px 24px; }
+      .cover-grid { grid-template-columns:1fr; gap:16px; }
+      .eyebrow { margin-bottom:12px; font-size:9px; line-height:1.5; letter-spacing:.12em; }
+      .cover h1 {
+        font-size:clamp(24px,7vw,28px);
+        line-height:1.18;
+        letter-spacing:-.012em;
+        overflow-wrap:anywhere;
+      }
+      .cover h1 span {
+        margin-top:12px;
+        font-size:clamp(18px,5.2vw,21px);
+        line-height:1.34;
+      }
+      .thesis { margin-top:17px; font-size:16px; line-height:1.72; }
+      .cover-meta {
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:7px 12px;
+        margin-top:20px;
+        padding-top:14px;
+        font-size:11px;
+        line-height:1.55;
+      }
+      .cover-meta span:last-child:nth-child(odd) { grid-column:1/-1; }
+      .cover-seal { display:none; }
+      .scope-note { padding:14px 20px; font-size:12px; line-height:1.7; }
+      .section,
+      .enya { padding:30px 20px; }
+      .section h2 { font-size:clamp(23px,6.4vw,26px); line-height:1.25; }
+      .section h3 { margin-top:24px; font-size:19px; }
+      .lead { font-size:16px; line-height:1.72; }
+      .enya h2 { font-size:clamp(22px,6vw,26px); line-height:1.1; }
+      .enya-tag { margin-top:9px; font-size:15px; line-height:1.58; }
+      .enya-model { margin-top:5px; font-size:12px; line-height:1.5; }
+      .enya-copy { margin-top:15px; font-size:15px; line-height:1.65; }
+      .roles { gap:14px; margin-top:20px; }
+      .role { padding-top:10px; }
+      .role b { font-size:15px; }
+      .role span { margin-top:4px; font-size:13px; line-height:1.55; }
+      .verdict,
+      .evidence-grid,
+      .roles { grid-template-columns:1fr; }
+      .verdict-item { border-right:0; border-bottom:1px solid var(--line); }
+      .table-wrap { max-width:100%; -webkit-overflow-scrolling:touch; }
+      table { font-size:14px; }
+      .footer { padding:20px; }
+      .footer-line { display:block; }
+      .footer-line a { display:inline-block; margin-top:10px; }
+      .footer-meta { display:grid; gap:4px; margin-top:8px; }
+      .top-button {
+        right:16px;
+        bottom:calc(16px + env(safe-area-inset-bottom));
+      }
+    }
+
+    @media print {
+      body { background:#fff; }
+      .topbar,
+      .masthead,
+      .progress,
+      .top-button { display:none; }
+      .site-shell { width:100%; margin:0; box-shadow:none; }
+    }
+  
+    .hl { background:rgba(214,178,94,.45); padding:0 1px; }
+    .note-box { margin:18px 0; padding:14px 18px; background:#f7e7d8; border-left:3px solid #9a5c38; font-size:15px; line-height:1.8; }
+    .note-box .note-tag { display:block; margin-bottom:6px; color:#9a5c38; font-size:11px; font-weight:800; letter-spacing:.14em; }
+    .note-box.guide { background:var(--green-pale); border-left-color:var(--green); }
+    .note-box.guide .note-tag { color:var(--green); }
+    .fn { color:var(--muted); font-size:13px; line-height:1.7; }
+    .quote { margin:0 0 10px; padding-left:18px; border-left:2px solid var(--copper); font:400 19px/1.7 var(--serif); }
+    .attr { margin:0 0 22px; color:var(--muted); font-size:14px; text-align:right; }
+    .fig { margin:22px 0; }
+    .fig img { width:100%; border:1px solid var(--line); }
+    .cut-note { margin:22px 0; color:var(--muted); font-size:14px; letter-spacing:.2em; text-align:center; }
+    @media (max-width:760px) { .note-box { font-size:14px; } .quote { font-size:17px; } }
+  </style>
+  <style id="kerwin-web-3-7-desktop-qa">
+    /* DESKTOP-QA-LOCK-1.0.0: canonical desktop geometry for kerwin-editorial-research-v1
+       (references/desktop-browser-qa.md; audit requires this locked stylesheet id) */
+    @media (min-width:961px) {
+      body { overflow-x:hidden; }
+      .site-shell { width:min(1120px, calc(100% - 32px)); margin:30px auto; }
+      .cover { padding:62px 64px 48px; }
+      .cover-grid { grid-template-columns:minmax(0,1fr) 210px; gap:52px; }
+      .section { padding:44px 64px; }
+      .enya { padding:36px 64px; }
+    }
+  </style>
+</head>
+<body class="kw-research kw-wide"
+      data-layout-id="kerwin-editorial-research-v1"
+      data-page-slug="salp-letter5-part34-fund-outlook-cases-20261202">
+  <a class="skip-link" href="#main-content">跳至正文</a>
+  <div class="progress" id="reading-progress" aria-hidden="true"></div>
+
+  <main class="site-shell" id="main-content">
+    <div class="topbar">
+      <span>Kerwin Research Hub · SALP 第五封信精读 · AI Capital Cycle</span>
+      <span>Evidence first · Snapshot 2026-12-02 HKT</span>
+    </div>
+
+    <header class="masthead">
+      <a class="brand-mark" href="/">
+        EnyaClawd
+        <span>Independent Investment Research</span>
+      </a>
+      <nav class="nav" aria-label="页内导航">
+        <a href="#verdict">核心判断</a>
+        <a href="#analysis">深度分析</a>
+        <a href="#sources">主要来源</a>
+      </nav>
+      <a class="home-route" href="/">研究首页 ↗</a>
+    </header>
+
+    <section class="cover">
+      <div class="cover-grid">
+        <div>
+          <div class="eyebrow">SALP《致投资者信·第五期》精读连载 · 第三、四部分与附录 A</div>
+          <h1>
+            SALP 第五封信精读（三）
+            <span>基金建设、展望未来与投资案例研究</span>
+          </h1>
+          <p class="thesis">第三、四部分从行业推演回到基金自身：一次巨幅回撤换来的风控与组织建设清单，加上对未来一年的公开下注——一年之后，要么是我们，要么是市场，必有一方颜面扫地。</p>
+          <div class="cover-meta">
+            <span><b>研究日期</b> 2026年12月2日</span>
+            <span><b>数据快照</b> 2026-12-02 HKT</span>
+            <span><b>研究对象</b> SALP 第五封信第三、四部分与附录 A（中文译本 pp.107–133）</span>
+            <span><b>证据边界</b> 原文为致合伙人信件，未公开刊载；附录 B 与披露声明从略</span>
+          </div>
+        </div>
+        <aside class="cover-seal" aria-label="关键数据">
+          <strong>III+IV</strong>
+          <span>第三、四部分与附录 A · 全文精读</span>
+        </aside>
+      </div>
+    </section>
+
+    <div class="scope-note">
+      <b>口径说明：</b>本页为外文投资者信件中文译本的精读刊载：原文观点归原作者 Situational Awareness LP 所有；黄色底纹为编者 Kerwin 的阅读划线，金色框为编者批注，批注为编者个人判断。本页内容不构成投资建议。
+    </div>
+
+    <section class="section" id="verdict">
+<div class="section-label">01 · Executive Verdict</div>
+<h2>第三、四部分要点：先活下来，再谈头筹</h2>
+<p class="lead">这一页的主题不是观点，而是组织：一次险些出局的回撤，如何改写一家基金的风控、融资与建队方式。</p>
+<div class="verdict">
+<div class="verdict-item"><b>七月复盘</b><span>巨幅回撤的成因与教训：研究上的小团队优势，在投资组合管理、风险控制与资金司库上反而是短板。</span></div>
+<div class="verdict-item"><b>欲拔头筹，必先完赛</b><span>不依赖追索权融资、暂停做空——以极小的优势折损，换取大幅的风险削减与留在场内的资格。</span></div>
+<div class="verdict-item"><b>面向规模化建队</b><span>引入东海岸的街头实战智慧，把组织从研究小组升级为能匹配资金规模的投资机构。</span></div>
+<div class="verdict-item"><b>工具即杠杆</b><span>Claude 已改变 SALP 的运作方式；附录 A 的三个案例（Fluidstack、Lumentum、Bloom Energy）展示论点如何落仓。</span></div>
+</div>
+</section>
+
+<section class="section" id="analysis">
+<div class="section-label">02 · Prologue</div>
+<h2>篇首语</h2>
+<p>第三部分从行业推演回到基金自身：2026 年 7 月的巨幅回撤发生了什么、汲取了哪些教训，以及他们在构建什么样的投资机构；第四部分是全信正文的收官；附录 A 刊出三个投资案例研究。文中黄色底纹为编者阅读划线，金色框为编者 Kerwin 的批注，写于 2026 年 12 月 2 日逐字阅读之时。附录 B（新团队成员简介）与重要披露声明从略。</p>
+<p>最后说一句方法上的话：从一个现象级案例出发，深度研究和阅读，更是理解一个行业的重要方式，而不是只读自媒体转述的摘要与断章取义。一封 167 页的长信，值得被完整地读完；这个连载，就是把「完整地读」做给同行看。</p>
+</section>
+
+<section class="section">
+<div class="section-label">03 · Analysis</div>
+<h2>第三部分 · 基金建设</h2>
+<p>我们正致力于从一家草创期的敏捷团队蜕变为成熟稳健的投资机构，以匹配我们当下的资金规模与预期中的市场动荡。从投研引擎到投资组合构建、风险管理、合规与运营体系，我们相信自己能够打下坚实基础，在下一篇章中蓬勃发展。</p>
+</section>
+
+<section class="section">
+<div class="section-label">04 · Analysis</div>
+<h2>IIIa. 七月发生了什么，以及我们从中汲取的教训</h2>
+<p>我们践行了自身世界观中赋予我们紧迫感、促使我们把握机遇的那一半——却未能践行另一半，即清醒认识到前路将会无比动荡。</p>
+<h3>七月</h3>
+<p>正如我们在本信开头所言：2026 年开市时，基金资产净值（NAV）略高于 40 亿美元。截至六月底收盘，资产净值已增长近 10 倍，其中约 90% 来自投资损益（P&amp;L）（大部分产生于第二季度 AI 股票的大幅飙升）。</p>
+<p>毋庸置疑，今年上半年无比繁忙。整个团队加班加点，既要把握摆在面前的市场机遇，又要跟上公司高速扩张的步伐。我们深知，风险并不会随着基金规模的扩大而线性增长。为此，我们采取了一系列举措，包括引入更广泛的风险情景测试、降低持仓集中度并缩减最大单票头寸规模，以及扩大期权工具的使用以加强下行保护。</p>
+<p><mark class="hl">进入 7 月 1 日时，我们的投资组合敞口约为 1.6 倍多头与 1 倍空头。59</mark>然而，七月的市场波动远比过去更为剧烈，而我们的基金规模也已庞大得多。</p>
+<p>我们实时运行着一系列历史压力情景（并针对 AI 因子做了逆向倾斜调整）以及 AI 专属风险情景，用以测算每日保证金需求，并据此调整投资组合，以确保我们拥有充足的现金缓冲。我们通常按日将超额现金与投资组合敞口维持在目标区间内，而不是「任由仓位随市场漂移」。归根结底，超额现金与敞口水平由我们最具约束力的风险情景决定。</p>
+<p class="fn">59 此处为核心毛敞口（gross）的 Delta 等值（delta-equivalent）数据，未计入零风险或极低风险的对冲抵消头寸（例如箱式锁定头寸 boxed positions）；这些头寸并非七月亏损的驱动因素。</p>
+<p>对我们构成核心约束的风险情景通常是我们的<mark class="hl">「DeepSeek」情景——即一场剧烈、高度相关的单日 AI 因子专属崩盘</mark>。我们会确保自己拥有充裕的流动性来扛过这类冲击，随后能够削减双边总敞口（degross），以恢复投资组合在面对后续进一步崩盘时的抗压特性。同时，我们还受<mark class="hl">「互联网泡沫破灭」情景</mark>（以 2000 年科技股回撤为蓝本）的约束——即一场持续数周的残酷回撤，个股跌幅在 40% 至 50% 左右。</p>
+<p>从六月底到七月前几周，我们的持仓遭遇了极端行情。许多 AI 标的回撤超过 50%，部分核心重仓多头跌幅更是超过 60%。尤为关键的是，多空价差（L/S spreads）出现了极其剧烈的逆向波动。</p>
+<p>原本通常会与多头头寸呈 1:1 联动的对冲空头——例如做空美光（Micron）以对冲做多海力士（Hynix）或铠侠（Kioxia）——跌幅远小于多头（-30% 对比 -55%/-65%）。<mark class="hl">我们为防范崩盘而在这些标的上买入的看跌期权（puts），其保护效果远不如预期</mark>；60 我们期权保护最少的标的跌得最惨，而崩盘保护最充分的标的反而跌得最少。</p>
+<p>我们的「AI 颠覆」主题阿尔法（Alpha）空头组合——我们原本就知道它在 AI 因子崩盘时无法起到对冲作用，并为此预留了温和的逆向波动预算——却出现了大幅逆向飙升，涨幅达 +30% 至 50%。</p>
+<p>此次行情的整体剧烈程度超出了我们对互联网泡沫破灭中最惨烈数周的建模预估，而且在表面上并无基本面催化剂的情况下，成为了迄今为止 AI 因子历史上最严重的一次深度回撤。</p>
+<p>截至 7 月 22 日（周三），我们<mark class="hl">当月至今（MTD）的毛回撤约为 31%</mark>——这是一次严重的回撤，但与我们过去经历过的波动并非毫无相似之处，尤其是在连续数月强劲表现之后。按照既定预案，我们在整个七月持续削减双边总敞口，使敞口与目标保持一致，并每日补充非受限现金。但随着我们经历回撤并不断削减流动性较好的仓位，整个投资组合的流动性开始变差——管理投资组合这项任务本身，也变得与仅仅几个月前截然不同，原因正是组合规模的急剧膨胀以及随之而来的灵活性丧失。相对于这些公司的总市值，我们的实际持股比例其实并不高；仅就我们自身而言，在大多数核心重仓股中的持仓量大约只相当于一天的成交量甚至更少。但随着暴跌不断加深，我们不断削减投资组合中流动性较好的部分，剩余持仓（尤其是空头一侧）的流动性结构便日趋恶化。</p>
+<p class="fn">60 更广泛地说，我们的防崩盘看跌期权此前主要针对单日剧烈暴跌，因为在基金规模较小时，单日暴跌才是核心瓶颈。这类防崩盘看跌期权在面对剧烈但历时更长的持续性崩盘时帮助较小——在规模更小、更灵活的投资组合中，这原本不是问题，但在我们成长到如今的体量后，这便成了致命掣肘。</p>
+<p>在<mark class="hl">七月的最后一周，纽约市场上开始疯传我们陷入严重困境的谣言风暴，我们在多头和空头两侧同时遭遇了极其不利的极端行情</mark>。空头端的波动变得格外惨痛——许多「AI 颠覆」主题空头标的在短短几天内暴涨近 30% 甚至更多，61 远远超出了我们的模型假设。62 在如此剧烈的波动和流动性已大不如前的组合状态下，我们很难足够迅速地持续将敞口和现金恢复至目标水平。</p>
+<p>我们逐渐认识到，这些行情已经演变为<mark class="hl">自我催化式的踩踏</mark>：脆弱性滋生出进一步的脆弱性，除非我们采取果断行动，否则痛苦不会自行消退。我们评估了多种恢复投资组合流动性的方案，并采取了我们认为最能保护投资者资本——包括保住年内可观收益——的措施。</p>
+<p>7 月 29 日至 30 日，我们通过一笔大规模大宗交易对投资组合进行了去杠杆，平掉了全部空头敞口，并出售了大约一半的二级市场多头敞口。我们完全消除了对主经纪商（Prime Broker）杠杆的任何依赖，确保自己不再容易受到自我催化式踩踏动态的冲击。<mark class="hl">当月，基金净回撤 67%。</mark></p>
+<p>为了保住继续战斗的资格，我们做了不得不做的事。</p>
+<h3>我们汲取的部分教训</h3>
+<p>波动率是获取长期投资回报的代价，我们与各位有限合伙人（LP）都对大幅回撤有所心理准备。考虑到 AI 股票的跌幅之深，七月本该是一次 50% 以上的回撤。但我们在承受了这轮预期中大幅回撤的同时，却在存续能力上险些失守。我们能否「留得青山在、继续战斗」，绝不应有丝毫悬念。</p>
+<p>让各位有限合伙人失望——你们中有许多人早在起步阶段就押注于我们、信任我们并一路支持我们——是这件事中最令我痛心的部分。</p>
+<p class="fn">61 例如 Cognizant 或 Workday。</p>
+<p class="fn">62 与多头端亏损不同（由于期权 Gamma 效应和保证金规则，多头每亏损 1 美元的损益可能只消耗 30 美分的流动性），空头端每亏损 1 美元的损益会消耗 1 美元甚至更多的流动性，导致我们在亏损的同时总杠杆敞口被动抬升（grossing us up）。空头亏损因此变得极其惨痛。</p>
+<p>七月的经历赋予了我一种前所未有的坚定决心<mark class="hl">：确保我们绝不再置身于如此境地。</mark></p>
+<p>归根结底，七月暴露的是我在构建这只基金的方式上所犯下的失误。</p>
+<p>我们已经与许多位投资者就七月事件的具体成因进行了深入沟通。在这里，我想反思几条我们可以从中汲取、并用于指导未来的更宏观教训：<mark class="hl">紧迫感 vs. 审慎防备</mark>，在成长过程中给自己留出时间让机构趋于成熟；坚定信念vs. 仓位布局，<mark class="hl">在短期内敬畏市场</mark>；以及将我们的最坏情景假设校准至奇点级别的剧烈波动。</p>
+<p>紧迫感 vs. 审慎防备从根本上说，我们内心怀有一种巨大的紧迫感。今年春天的某个时候，递归自我改进（RSI）的迫近对我们而言变得无比清晰。AI 领域的演进速度快得惊人，而且即将进一步大幅提速。我们渴望抓住这些历史性机遇，这进一步加深了我们的紧迫感。这种紧迫感往往能够激发拼搏精神与主观能动性——在某种意义上，正是它催生了我们整个事业——<mark class="hl">但在这次事件中，它却适得其反</mark>。</p>
+<p>管理我们这只基金所面临的部分挑战——不仅体现在七月，在更广泛的意义上也是如此——在于如何驾驭我们所经历的超高速增长。在短短 20 个月的时间里，我们必须依次学会如何作为一家小型基金、中型基金、大型基金，乃至全球最大规模的基金之一来运作。每一次量级的跨越，都需要重新思考我们的投资组合管理方式。而这一切，都是由一支才华横溢但人数相对精简的团队完成的。</p>
+<p>在第一季度（数十亿美元规模的基金）与第二季度末（数百亿美元量级，主要源于投资损益）之间的某个节点，我们的风险与投资组合管理环境发生了结构性的范式转移。此前，我们一直处于「相对于市场而言是小型基金」的运行机制中。那时，风险的本质是认知优势（edge）与波动率之间的权衡。判断失误意味着承受亏损</p>
+<p>——但由于我们体量小、身段灵活，我们总能迅速削减总敞口、消化亏损，然后继续前行。然而在短短几个月内，我们切换到了一个截然不同的机制中——我们成为了所在市场中体量最大的参与者之一。风险不再是经典的「认知优势 vs. 波动率」问题；我们现在受制于平仓冲击成本。我们从价格接受者转变成了内生性市场参与者；从拥有充裕的容错空间，变成了容错空间微乎其微。</p>
+<p>随着我们在规模与知名度上都成为 AI 市场的核心玩家，我们面临着全新且棘手的市场博弈生态：疑似有人泄露我们的持仓与交易信息、市场参与者针对我们的仓位进行逆向狙击的对抗性博弈，63 以及我们沦为市场（偶尔还有 Twitter 上）热议的梗与焦点。</p>
+<p>需要明确的是，我们认为在超大资金规模下稳健运作并驾驭高速增长是完全可行的。我们也一直在积极搭建相应的系统、流程与团队。</p>
+<p>但我们的扩张速度实在太快，以至于即便倾尽全力推进系统建设，依然敌不过七月汹涌而来的市场动态。事后回想，在我们完善系统与扩充团队的过渡期间，我们本应主动降低风险敞口，为自己留出更大的容错空间。</p>
+<p>此外，<mark class="hl">渴望把握所有机遇的紧迫感，导致我们试图在同一时间铺开太多战线</mark>。举例而言，在基金成立早期，我们的空头组合大部分只是用于对冲风险因子；但进入 2026 年后，随着机会集扩大，我们大幅扩充了「阿尔法空头组合」。我们的判断是，像 Claude Code 和 Cowork 这样的产品正在真正开始颠覆软件、IT 外包商和咨询公司等传统业务。<mark class="hl">而正是这个空头组合，引发了我们在七月遭遇的诸多问题</mark>。64奇点或许正在降临，但我领悟到，有时候正确的应对方式不是更加拼命地狂奔，而是退后一步审视全局。</p>
+<p>坚定信念 vs. 仓位布局<mark class="hl">长期看对方向，并不能在短期内保护我们</mark>。我们最初之所以成功，是因为我们发掘了那些我们比市场理解得更透彻、且尚未被广泛持有的公司。但我们的成功本身改变了环境。随着我们的持仓大幅飙升，它们变成了拥挤交易，波动率随之急剧放大。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>这就是反噬作用；</aside>
+<p>在某种意义上，我们的商业模式本质上就是在「<mark class="hl">积聚拥挤度</mark>」：我们经常寻找那些备受冷落、估值低廉的公司，因为我们认为它们将从我们所洞察的 AI 趋势中释放巨大潜力。<mark class="hl">随着越来越多市场参与者意识到这些趋势</mark>，这些股票会从被广泛做空的对象摇身一变为对冲基金的宠儿。今年春天，我们的许多核心持仓都经历了这一转变。</p>
+<p class="fn">63 需要说明的是，市场博弈本无所谓公平与否。不让自己暴露在脆弱境地之中，是我们自己的责任。</p>
+<p class="fn">64 我们深知自己的多头组合风险极高，因此将其作为风险建模的首要重点。我们低估了崩盘行情中空头端逆向波动的剧烈程度，且我们建模所依赖的相关性在短时间内发生了剧烈漂移。</p>
+<p>投资组合的风险特征由此发生了天翻地覆的变化。一年前或许完全稳妥的杠杆水平，此时已变得极度危险，极易受到对冲基金与散户集中去杠杆踩踏的冲击。<mark class="hl">我们的长期投资逻辑可能完全站得住脚，但发生剧烈、自我强化式回调的风险已经大幅攀升。</mark>事后看来，很明显，<mark class="hl">哪怕叙事出现一丝微小的松动</mark>，都足以引发一场大规模崩盘。</p>
+<p>在研究层面，作为一个精干的小团队待在自己的小圈子里独立思考，为我们带来了巨大优势：我们能够从第一性原理出发思考 AI，不为每周的市场杂音和情绪所动。<mark class="hl">但在投资组合管理、风险控制、资金司库管理等方面，这种做法却是错误的——我们缺乏东海岸（华尔街）的街头实战智慧。</mark></p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>Leo独特之处是出身于AI实验室，能从产业链技术脉络洞悉，但是以此进入资本市场并非所向披靡，因为资本市场不仅仅看基本面</aside>
+<p>回顾过去，我们在<mark class="hl">战术性仓位布局上花费的心思极少</mark>。你可能会问，六月份部分重仓股已经大幅上涨之后，为什么我们没有多卖出一些？一只我们认为有 10 倍潜力的股票，到六月可能已经涨了 3 倍——但我们会觉得它从那个位置往后依然还有 3 倍空间。<mark class="hl">我们的观点往往与市场共识分歧极大，以至于我们从未练就战术性止盈的肌肉记忆</mark>。</p>
+<p>这是我们必须培养的能力。无论我们对长期前景抱有多么坚定的信念，<mark class="hl">一旦交易拥挤度或隐含波动率飙升</mark>，就到了适度削减敞口的时候。此时投资组合的风险已经上升，风险收益比已经恶化。</p>
+<p>我们曾抱有一<mark class="hl">种傲慢的西海岸心态</mark>，觉得「我们看得更透彻，<mark class="hl">完全可以无视东海岸那帮</mark>对 AI 持有荒谬看法的人」。但市场让我们<mark class="hl">学会了谦卑</mark>。即便我们（自认为）在长期维度上更聪明，但市场在短期内比我们更聪明。</p>
+<p>要想赚到钱，我们必须对此心怀敬畏。</p>
+<p>我们需要搭建起完善的系统，并引入经验丰富的专业人才，至少在投资组合管理与风险控制层面，为我们注入一种「东海岸的敏锐直觉（fingerspitzengefühl）」。</p>
+<p><mark class="hl">看得太早，就等同于看错</mark>。正如人们常说的，「陈词滥调之所以成为陈词滥调，正是因为它们显而易见地正确」——而我们付出了惨痛的代价才真正领悟了这一点。</p>
+<p>我们的最坏情景假设 vs. 奇点时代的剧烈波动进入七月时，我们对核心风险的思考大致是这样的：「好吧，目前 AI 绝对没有结束，但我们必须为『AI 结束了』做好准备，那看起来或许会像互联网泡沫破灭中最惨烈的那几周。」然而在七月，我们遭遇了比模型预估更为惨烈的行情——可 AI 根本没有结束。那不过是一次短暂的颠簸：又一个中国新模型的发布、一条关于营收数据疲软的传闻，如此而已。在我们看来，基本面并未发生任何改变。</p>
+<p>七月时 AI 事实上并未终结，这一事实意味着未来我们可能会面临远比这糟糕得多的局面。试想一下，如果七月爆发的不是传闻，而是最坏的基本面噩耗——例如，一场灾难性事故发生后，政府下令全面叫停 AI。我们预计届时的市场波动将会狂暴得多。如果在七月这样的回撤中许多股票都能暴跌 60%，那么在那种情景下，我们或许会看到个股暴跌 80%。</p>
+<p>不仅如此，我们自身的世界观本身就预示着，随着人类步入人工超级智能（ASI）时代，未来几年必将动荡不安。毕竟，<mark class="hl">这就是奇点！从失控的智能体集群酿成大祸，到大国战争，再到国有化，一切皆有可能</mark>——至少在我们看来，其发生的概率远高于普通市场参与者的预期。而这，正是我们此前未能做好仓位应对的那一半世界观。</p>
+<p>未来五年做好 AI 投资的方式，将与过去五年截然不同。随着我们步步逼近奇点，市场的暴涨与暴跌都将变得愈发极端。</p>
+<p>仅仅修补几个原本能让七月结局不同的失误，是远远不够的；我们需要在投资组合构建以及公司治理架构上实现根本性的韧性跃升，才能安然渡过这些潜在的惊涛骇浪。</p>
+</section>
+
+<section class="section">
+<div class="section-label">05 · Analysis</div>
+<h2>IIIb. 我们在构建什么：欲拔头筹，必先完赛</h2>
+<p>在我们的下一篇章中，我们将保留核心引擎，同时打造一套更出色的底盘架构（chassis），以实现本质上截然不同的韧性水平。波动，可以接受；生存风险，哪怕我们错得一塌糊涂，也绝不允许。这意味着我们必须能够安然渡过比七月恶劣得多的风浪。我们的投资组合（账簿）将继续保持全额实缴基础；<mark class="hl">我们正在搭建「第二道防线」风控职能和正式的风险治理框架；公司团队也已从最初的三人壮大到接近 30 人，涵盖合规、中后台、资金管理（Treasury）、基础设施与信息安全等多个领域。</mark></p>
+<p>夏末秋初这段时间，我几乎与每一位合伙人都进行了深入交流，复盘七月发生的一切，并就 SituationalAwareness LP（简称 SALP）下一阶段的发展方向听取了大家的意见。过去几个月里，我们相当于处于「进坞整修（dry dock）」状态——正常开展投资，但不对外募资，而是将精力聚焦于内部建设。</p>
+<h3>保留公司最宝贵的基因</h3>
+<p>我们已经推行、并将继续推进诸多变革，但首先我想谈谈我认为应当坚守的东西——在我们的交流中，许多合伙人也都对这些要素给予了高度肯定。</p>
+<p>首先，我们打造了一支才华横溢的团队，在个股研究上具备卓越的竞争优势。创业伊始，团队只有我们三个人；如今我们已经远远超越了那个阶段。我们集结了一支《十一罗汉》（Ocean's 11）式的精英队伍，由一群崇尚卓越文化的顶尖人才组成。<mark class="hl">我们的研究团队对 AI 未来走向及其对经济影响的深刻理解，是我们最强大的资产。</mark></p>
+<p>这支研究团队有着经过实绩检验的履历：<mark class="hl">敢于坚持市场认为荒谬的观点，并见证其最终成为现实</mark>。我们屡次精准发掘出我们认为将翻倍乃至数倍上涨的股票，并亲眼见证它们兑现涨幅（正如本信前文所举的若干案例）。</p>
+<p>目前这支团队正马力全开，我相信他们近期产出的一系列洞察，将来会像我们过去对 AI 的预判以及早期围绕存储产业链的投资逻辑一样，被证明极具先见之明。</p>
+<p>许多合伙人都曾向我们强调，希望我们「<mark class="hl">保持自己的锐气与锋芒</mark>」，在深信某一投资逻辑时不要停止重拳出击。我们拥有一批理解 AI、并愿意为了长期复利而容忍波动的投资者群体。这极为难得，也正是我们能够以现有方式开展投资的前提。<mark class="hl">我们无意变成一家畏首畏尾的基金</mark>。因此，一旦我们建立起高度确信，仍会<mark class="hl">果断挥出重棒</mark>，大家也应当继续预期组合在双向维度上都会存在波动。</p>
+<p>我们依然能接触到行业内<mark class="hl">最顶级的一级市场融资轮次</mark>。创始人们愿意与我们合作，因为我们往往在对 AI 机遇的认知上与他们高度同频，并在这一领域被视为思想领袖。我们的研究团队能够比许多同行在更具技术深度的层面上与创始人展开对话。凭借行动果断、出手迅速，我们得以争取到优惠条款、理想的获配额度，并设计出包含认股权证（warrants）和优惠按比例优先认购权（pro rata rights）等要素的特殊交易结构。我们预计将继续作为一家一二级市场混合型基金运作，并同时深耕两个市场。</p>
+<p>我们绝不想丢掉让我们与众不同的特质。我们计<mark class="hl">划继续大胆投资于 AI 的未来</mark>。</p>
+<p>但七月付出的沉痛教训同样意味着，我们必须做出一些根本性的改变。我们必须为我们的研究引擎打造一套更好的底盘架构——一套以<mark class="hl">韧性</mark>为根基的底盘架构。</p>
+<h3>波动可以有，但韧性永不可缺。</h3>
+<p>韧性是我们下一篇章的核心支柱。</p>
+<p>只要值得承担，我们可以容忍相当幅度的波动。未来我们依然可能、也必然会再次经历大幅回撤。但绝不能再有任何生存风险。</p>
+<p>这一门槛远高于「能熬过七月即可」。如前所述，<mark class="hl">一条根本性的教训是，我们必须具备抵御比七月惨烈得多的冲击的韧性。</mark>即便是基于我们自己对未来几年的推演，市场也注定伴随剧烈波动。在理想世界里，我们能完美驾驭每一次风浪；但在未来的操作框架下，即便我们完全被打个措手不及，也必须能够扛过风暴。公司必须有能力熬过那些不可避免的时期——当正确的长期逻辑与不利的短期市场表现并存之时，以及当投资基本面遭遇突发剧变冲击之时，皆须如此。</p>
+<p>这意味着无论是投资组合管理，还是组织架构本身，都<mark class="hl">必须迎来根本性的变革</mark>。</p>
+<p>投资组合构建自七月底以来，我们的投资组合一直保持全额实缴状态。我们持有股票65和期权，不依赖任何可能迫使我们被动卖出的追索权融资。66具体而言，我们当前的做法包括：</p>
+<p><mark class="hl">不做空</mark>。67 从历史表现看，我们在空头端仅具备对冲基金的一般优势，但在多头端却拥有非同寻常的优势。</p>
+<p>然而，七月之所以出现重创，空头失灵难辞其咎——无论是用于对冲的空头未能如预期发挥作用，还是押注「AI 颠覆」的阿尔法（Alpha）空头都出现了大幅逆向走势。就现状而言，暂停做空以极小的优势折损换取了大幅的风险削减，目前将<mark class="hl">重心聚焦于多头端显</mark>然是明智之举。</p>
+<p><mark class="hl">不使用主经纪商（Prime Broker）杠杆。</mark>即便发生最极端级别的崩盘，也不可能演变为生存危机。</p>
+<p>在我们希望于多头端获取额外杠杆弹力（torque）且发现定价错配机会时，<mark class="hl">使用期权</mark>。一旦判断失误，我们的损失被锁定在固定金额内；无需依赖复杂的风险模型，也不会引入可能带来生存风险的融资杠杆。我们团队内部拥有实力强劲的期权量化人才。</p>
+<p class="fn">65 包括全额实缴的收益互换（swaps）。</p>
+<p class="fn">66 我们实质上是按照最大可能亏损（max loss）的标准为自己缴纳保证金。例如，我们可能会持有某一期权，并通过卖空标的股票进行 Delta 对冲（delta-hedge）以管理敞口，但我们会缴存与该头寸最大亏损等额的抵押品。</p>
+<p class="fn">67 <mark class="hl">买入看跌期权（puts），</mark>以及对我们所持期权进行、且按最大亏损足额抵押的 Delta 对冲除外。</p>
+<p>我们认为，这种<mark class="hl">将股票与期权</mark>相结合的表达方式，非常契合我们对未来几年走势的判断形态：既预期未来数年存在巨大的上行空间，又考虑到诸如全面禁止 AI 之类极端情景的某种可能性。这种做法诚然存在一定局限，例如期权市场的流动性限制，以及客观上更低的杠杆率。但我们预计，在大幅提升组合韧性的同时，这一策略依然能够带来强劲的业绩表现。</p>
+<p>假以时日，我们预计这一架构将会逐步演进：先爬、再走、后跑。最终，我们的新任首席风险官（CRO）与风险委员会（详见下文）将就投资组合参数做出决策。任何演进都将以内部风控流程和治理体系的成熟为前提（详见下文）。随着进展推进，我们将及时向各位汇报。</p>
+<p>举例而言，随着时间推移，我预计我们可能会恢复部分出于对冲和获取阿尔法（Alpha）目的的做空操作，适度引入极低风险的多空（L/S）杠杆以便管理税务敞口，并可能谨慎采用一定程度的多头端杠杆（但显然将远低于以往水平）。</p>
+<p>检验标准不会改变：我们必须能够安然渡过比七月恶劣得多的情景。我们的风险情景设计与投资组合构建必须敬畏「奇点时刻」的剧烈波动。在这里高调宣称两年后这一切究竟会长什么样固然听起来很美，但这并非我们的行事风格。我们希望深思熟虑、以模型为驱动，并给自己留出过去所欠缺的沉淀时间。</p>
+<p>这次复盘还让我们<mark class="hl">在战术性管理组合敞口方面学到了重要一课</mark>。我们的强项在于研判股票在长期时间维度上的最终落点，<mark class="hl">但过去对局部仓位结构、交易拥挤度以及短期下行风险关注不足</mark>。我们打算<mark class="hl">提升止盈能力</mark>，更加尊重市场仓位结构，并正在开发帮助我们<mark class="hl">机械化执行这一纪律的</mark>系统。我们相信，这是这些教训能让我们成为更优秀投资者的重要途径之一——不仅在于更好地管控风险，更在于更充分地把握我们面前的机会集合。</p>
+<p>获充分授权的风控组织我们正在将过去由同一小撮人兼任的两项职责拆分开来，并对这两条线进行重塑与资深人才招募：风控与投资组合构建。</p>
+<p>我们正在招聘一位经验丰富的首席风险官（CRO）——希望能很快与大家分享好消息——并围绕这一岗位组建专属团队。CRO 将出任风险委员会主席。CRO 及其团队将<mark class="hl">负责提出投资组合风险限额建议，以确保即便我们判断失误，下行幅度也完全处于我们的预期控制之内</mark>。作为我们正在制定的正式风险治理框架的一部分，这些风险限额最终将由风险委员会审议通过。我们目前已经正式启动了风险委员会，预计随着未来几个月工作的推进以及新任 CRO 的加盟，该委员会将实现实质性演进。</p>
+<figure class="fig"><img src="assets/img_02_p115.jpg" alt="原文图表 · 中文译本第115页" loading="lazy"></figure>
+<p class="fn">图 60： SALP 下一篇章的风险管理流程。</p>
+<p><mark class="hl">投资组合构建团队</mark>——由我们现有的量化团队及新招募成员组成——<mark class="hl">负责研究如何最大化风险收益比</mark>：将研究团队的基本面观点转化为实际投资组合，并在风控团队划定的风险边界内寻找最优交易表达。我们在这方面布局了雄心勃勃的项目，旨在建立一套量化方法，将我们的观点转化为日常的投资组合管理；后文将对此详述。</p>
+<p>建立制度化流程的意义在于，我们的风险管理<mark class="hl">不应依赖于任何单一的个人，包括我本人在内</mark>。重要的是，新组建的风控团队是一项控制职能（即银行界所说的「第二道防线」）。它的全职且唯一使命，就是保持高度偏执的警觉。我们深刻认识到，<mark class="hl">必须将风险管理与风险承担相分离</mark>——否则就难免陷入警觉度不足的境地。投资组合构建团队必须兼顾风险；风控团队也必须具备商业意识。但我们相信，这两项并行职能之间将形成一种健康而富于制衡张力的对话。</p>
+<p><mark class="hl">善于驾驭风险是一项至关重要的竞争优势</mark>，对于一家拥有我们这样认知视野与投资者基础的基金而言尤其如此。我们的目标绝不是简单地相比七月降低杠杆，然后像其他普通 TMT 多空（L/S）基金一样运作。放眼长远，我们的志向是为我们这种风格的基金打造业界最顶尖的风控组织。</p>
+<p>搭建这些职能部门是我们当前的头等大事。未来几个月，我们将随着推进情况随时向各位汇报。</p>
+<h3>壮大团队：面向规模化而建</h3>
+<p>两年前，我们只是三个守着一台彭博终端的小伙子。如今我们已接近 30 人，而且绝大多数新增人手都集中在非投资团队。</p>
+<p>如果我们对 AI 的判断是正确的，我们的投资组合规模将会再次迅速膨胀。这一次，组织建设必须走在规模扩张之前：我们要打造的是一台拥有强大、可扩展系统的精密机器，而不是依赖少数个人的英雄主义或在行进中临时拼凑的草台班子。我们一直致力于让组织走向成熟，以匹配我们的体量——不仅着眼于市场风险，还系统性地审视公司其他环节的潜在风险，并在合规、安全、财务与运营、资金管理、法务等各个领域，延揽拥有深厚经验的顶尖专家。</p>
+<p>要把这件事做对，意味着即便处于紧迫的 AI 时间线上，我们也要保持跑马拉松的节奏。同时，这也意味着倘若我们再次增长过快，我们必须拥有主动停下来审视的勇气与智慧。</p>
+<p>这也意味着必须自上而下重塑一种新的企业文化。最近有人跟我说，我们最初经营公司的方式就像在开一辆实验性质的 F1 赛车：每个弯道都压在物理极限上，容错空间微乎其微，全靠超人般的驾驶技术硬扛，任何一丝失误都可能车毁人亡。我并不确定我们应当变成一辆家用买菜车，但我认为我们应该成为类似保时捷 911 那样的座驾。它依然是一辆速度极快的跑车（而且是一辆做工精良的德国车）。但它配备了防抱死制动系统（ABS）、牵引力控制系统、溃缩吸能区和安全气囊。</p>
+<figure class="fig"><img src="assets/img_03_p117.jpg" alt="原文图表 · 中文译本第117页" loading="lazy"></figure>
+<p class="fn">图 61： 团队合影（大部分成员）。</p>
+<figure class="fig"><img src="assets/img_04_p118.jpg" alt="原文图表 · 中文译本第118页" loading="lazy"></figure>
+<p class="fn">图 62： 我们将重点放在了扩充组织的非投资职能部门上。</p>
+<p>有些时候，「创业模式」是正确选择；而在另一些时候，「预防原则（precautionary principle）」才是正确之道。我们希望塑造一种既崇尚大胆与笃定、又珍视韧性与审慎的文化。管理层将在决策、招聘、激励、管理以及向公司上下传递经验教训的方方面面以身作则，践行这一文化。</p>
+<p>合规、重大非公开信息（MNPI）与监管在复盘七月事件时，我们收到了一条极具智慧的<mark class="hl">忠告：不要只顾着「打上一场仗」，更要前瞻性地审视全公司未来可能面临的各类潜在风险领域。</mark>其中一个核心领域就是<mark class="hl">我们的法务与监管架构</mark>。我们身处一个受到严格监管的行业，并且深知自己与众多领先的 AI 实验室及其他 AI 领域关键参与者关系密切，因此我们需要一套能够应对这些独特风险的合规体系——尤其是在 Anthropic 和 OpenAI 即将步入公开市场之际。</p>
+<p>六月，为了匹配公司的发展速度，我们引入了两位资深高管来壮大团队：新任总法律顾问（GC）Jim Frolik 68，以及新任首席合规官（CCO）Kimberly Summe。Jim 和 Kimberly 拥有极为丰富的行业经验，到任后迅速主导了自下而上的全面审查，并对我们的合规项目和法务运营进行了系统升级。</p>
+<p>Jim 在过去逾 25 年里一直为对冲基金提供 SEC 与 CFTC 合规以及全套注册投资顾问（RIA）运营事务的法律咨询，被公认为全美该领域的顶尖专家之一。Kimberly 在过去十年中担任红杉资本全球股权基金（SequoiaCapital Global Equities，一家大型西海岸一二级联动基金）的 CCO、总法律顾问兼首席运营官（COO），被视为加州乃至全美最顶尖的对冲基金法务与运营领袖之一。</p>
+<p>为了配合他们的工作，我们还延揽了 Michael DiGrande 和 Elli Kavros 支持合规体系建设。Michael 此前曾在红杉资本全球股权基金辅佐 Kimberly，先后担任副 CCO 及 CCO，拥有超过十年的行业经验。Elli 在业内深耕逾25 年，最近任职于领先的合规咨询机构 ACA，此前曾在多家对冲基金及摩根士丹利担任内部合规职务。两人最初均以临时顾问身份加入，随后全职受聘出任副 CCO。目前，我们拥有四名全职专注于合规工作的专业人员。</p>
+<p>此外，Jim 和 Kimberly 还搭建起了一支极为出色的外部律所顾问团队，协助处理各类法律与监管事务。当然，七月事件及其引发的公众关注，也给公司带来了额外的审视。作为一家受监管实体，正如我们所预料并此前向大家通报过的，我们的监管机构 SEC 已就七月发生的情况展开问询以了解详情。对于 SEC 的所有要求，我们均已予以全面配合与响应。</p>
+<p class="fn">68 Jim 自六月起便通过其所在律所将几乎全部时间投入到我司事务中，并于九月正式入职。</p>
+<p>作为一家持续处于公众视野中的大型机构——或许在我们重回成功轨道时尤甚——我们深知自己将继续受到严格审视，并正在采取一切必要措施做好充分准备。在合规条线配齐控制机制与资深班底，一直是我们的头等要务。</p>
+<p>在此，有必要直面<mark class="hl">最显而易见的一项合规风险：我的妻子在 Anthropic 任职，担任 Dario Amodei 的幕僚长（Chief of Staff）</mark>。</p>
+<p>我和妻子相恋于我们两人进入 Anthropic 或 OpenAI 之前（尽管五年多前最初将我们拉近的核心纽带，正是彼此对 AI 的共同热忱）。她在 Anthropic 员工尚不足 100 人时便已加入，而我也在大约同一时期加入了OpenAI。有一段时间，我们分别效力于互为竞争对手的两家 AI 实验室，当时我们就摸索出了一套将工作与私人生活严格区隔的准则——绝不讨论任何敏感或机密的公司信息。自创立 Situational Awareness LP 以来，我们一直延续着同样的做法。</p>
+<p>彼时，无论是 Anthropic 还是 Situational Awareness LP，知名度都远不及今天。而如今，Anthropic 或许已经成为整个 AI 生态中最核心的公司，我们的基金也在规模与影响力上今非昔比，这使得利害关系进一步放大。</p>
+<p>Kimberly 和 Jim 与多位顶尖外部法律顾问——其中包括顶尖的前 SEC 和美国司法部（DOJ）执法人员——展开合作，<mark class="hl">制定了一套专门针对这一潜在利益冲突的合规方案</mark>。该方案借鉴了我们的外部律所曾为其他投资顾问机构设计、用于处理配偶任职冲突情形的成熟制度。具体到涉及 Anthropic 的交易，我们建立了一套事前审批机制（preclearance），要求在 CCO 批准交易之前必须综合考量多项前置要素。我们对这一机制感到满意，但也将随着事态发展持续评估和完善我们的合规方案。</p>
+<p>运营体系我们同样高度重视<mark class="hl">资金管理（Treasury</mark>）团队的建设，负责维护与各家主经纪商的关系，并统筹监督保证金、流动性与融资管理。我们延揽了 David Geffen 担任交易对手关系主管（Head of Counterparty Relations）。自基金创立最早的日子起，他便一直是我们的挚友与导师；他创办的 Geffen Advisors 在业内享有盛誉，被公认为主经纪商关系咨询以及主经纪商与交易协议谈判领域的顶尖伙伴之一。他逐步加深了参与程度，如今几乎将全部精力都投入到了我们公司。</p>
+<p>Sven Khatri 加入我们担任<mark class="hl">资金策略主管</mark>（Head of Treasury Strategy）——他拥有加州理工学院（Caltech）博士学位，此前曾在 Citadel 负责资金量化（Treasury Quant）业务。他的职责横跨量化、风控与资金管理三大领域，专注于以高度量化的方法管理保证金、流动性与融资事务。（回过头来看，在经历了漫长的资金管理人才搜寻后，我们最终录用这位加州理工博士，简直是再自然不过的事。）</p>
+<p>运营风险管控与卓越运营同样是我们的核心抓手，今年我们在公司的业务运营侧取得了长足进步。</p>
+<p>基金创立之初，我们的中后台职能主要依赖外包服务商。过去一年，随着业务范围与复杂度的提升，外包模式已难以满足需求，因此我们着力将这些职能收归内部自建。一月，Pat DeGraca 加入公司担任首席财务官（CFO）。Pat 曾在多家大型复杂机构任职，最近一份履历是担任多策略管理人平台 Freestone Grove 的首任CFO，早年还曾效力于 Masa、Alta Park 和 Two Sigma。随后我们引入了 Tom Glaser 担任副 CFO；Tom 曾在包括 Think Investments 在内的多家旧金山对冲基金担任 CFO，并在 Pear VC 积累了一级市场经验。近期，曾在 Two Creeks 任职的优秀基金财务总监（Fund Controller）Hadley Cook 也加入了他们的团队。</p>
+<p>我们还延揽了 Amanda Polidoro 担任运营主管（中台）（Head of Operations (Middle Office)）。Amanda 是一位极其敏锐干练的对冲基金运营专家。她最近任职于旧金山规模最大的对冲基金之一 Farallon，此前还曾就职于高盛（Goldman Sachs）和摩根士丹利（Morgan Stanley）。随着我们的交易越来越多地借助系统化工具，我们预计交易量将持续攀升。Amanda 正在打造一流的系统与团队来承接这一交易规模。</p>
+<p>各位现在应当都已经认识了加入我们担任投资者关系（IR）主管的 Niki Webster。Niki 职业生涯的大部分时间都任职于高盛西海岸资本引荐（Capital Introductions）团队，深受当地各大基金的爱戴。她帮助我们将诸多 IR流程制度化、规范化，目前是各位处理任何事务的首要联络人；如果您有任何需求，请随时联系她，我们将竭诚为您服务。让每一位合伙人获得卓越的合作体验，对我们至关重要。</p>
+<p>近来我们发力的另一个新领域，是组建支持公司软件技术栈的专属团队。搭建完善的工具链与基础设施，是开启 SALP 更加成熟的新篇章的基石。近期我们引入了 Jamie Rumbelow 来统筹协调这项工作。此外，DavidPigott 也于八月加入公司，全面负责全公司信息安全，目前 Casey Sparks 正协助他推进基础设施与云安全建设。</p>
+<p>投资团队研究团队与 Carl 携手合作，无疑是创业早期最重要的决定。69正如我们在上一封信中所暗示的，十二月 Michael Wang 从 Avala Global 加入了我们。为了招聘分析师，我们开展了长达六个月的广泛遴选，考察了数十位候选人。在面试过程中，Carl 几乎把所有人都逼到了思维极限。</p>
+<p>我们发现，<mark class="hl">兼具一流严谨度与围绕 AI 机遇展开宽广而富有创造力思考的能力，是极其罕见的特质</mark>。但我们在Michael 身上找到了这种结合。Michael 曾先后在 Point72 和 Avala 担任分析师，带来了深厚的传统买方实战经验，同时对 AI 领域了如指掌。在将我们的宏观判断与自下而上的公司分析相衔接、剖析个股交易格局（setup），以及研判市场催化更新的时点与方式（乃至其他市场参与者的持仓结构）等方面，他都是不可或缺的核心力量。</p>
+<p>今年夏天，我们将 Michael 晋升为股票研究主管（Head of Equities）。他已成为与 Carl 并肩的核心团队领导者，目前协助统筹我们的股票研究工作，推动公司情景建模的系统化，而 Carl 则继续引领关于 AI 下一篇章的蓝海式前沿构想（blue sky thinking）。</p>
+<p>今年早些时候，在 Michael 的协助下，我们招揽了 Shu Yang Wei。Shu Yang 才智过人，为团队注入了极佳的活力。他曾是新加坡最优秀的军校学员（凭借出色表现获颁「荣誉之剑」），并以最高荣誉（summa cumlaude）作为哈佛大学最优秀的经济学毕业生毕业。在新加坡政府投资公司（GIC）历练一段时间后，他加入了我们。他迅速成长为一名独一无二的分析师和团队中不可或缺的成员。他在公司分析上的惊人产出令人叹服，同时正如我们后文将谈到的，他在将 AI 应用于财务建模与投研工作方面也极具前瞻性。</p>
+<p class="fn">69 Carl 是我认识的最聪明的人。不仅如此，早在 20 年前他就洞悉了今天所有这些 AI 浪潮必将到来——因此在过去 20 年里，他每天都在潜心推演这一切的深远影响。就个人而言，我从 Carl 身上学到的东西比世上任何人都多；他极高的洞察密度以及与他之间的思想碰撞，至今仍是这份工作每天带给我的最大乐趣。</p>
+<p>我们还希望进一步打磨对若干核心宏观驱动因素<mark class="hl">的建模，例如递归自我改进（RSI）的速度、AI 能力向企业端扩散的节奏、从实验室商业化变现到现货算力价格等各环节的微观经济学，以及 AI 带来的宏观经济影响</mark>。我们的老友 Zach Mazlish 在我们看来做出了关于 AI 经济学最具洞察力的一批研究，其中包括我们最喜爱的论文之一：《<mark class="hl">变革性人工智能、生存风险与实际利率</mark>》（Transformative AI, existential risk, and real interest rates）。当时他正临近博士毕业，我们便邀请他加入团队。他的研究将我们对 AI 局势和 AI 产业经济学的认知加以形式化、体系化，并层层传导至我们组合中的每一家公司。他极其擅长横跨经济学、金融市场与 AI 预测这三大领域。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>会去阅读这篇原文</aside>
+<p>我们对新晋投资人才的门槛极其严苛——我们<mark class="hl">深信信噪比（signal-to-noise ratio）至关重要</mark>——为此我们搜遍了华尔街最顶尖的人才。现有的科技/AI 分析师中无一人能够通过 Carl 的面试，因此我们进一步拓宽了寻访范围。最终，我们找到了 RunLin Wang——他是 Farallon 的顶尖绩优基金经理，此前在那里成功管理着医疗健康投资组合。我们循序渐进地说服他：AI 机遇值得他完成这次跨界跃迁。尽管他才刚刚起步，但我们对他的潜力感到无比振奋。</p>
+<p>创业之初，Carl 和我就是整个投资团队。我们接触过的其他分析师——无论是在面试中还是在其他基金里——往往难以真正严肃地接受我们的世界观，并将其完整传导至具体公司分析中。而当他们一旦接受了这一世界观，又常常会失去精准度。「如果你们真这么相信，随便买什么都能大赚一笔吧，」我们常听到这样的说法。</p>
+<p>话虽如此，但究竟什么才是最值得买的标的？与真正顶级的投资机会相比，单纯的 AI 贝塔（Beta）表现其实相形见绌。在实战中，我们看到了极其剧烈的收益分化（dispersion）。</p>
+<p>如今，我们拥有了一支堪称非凡的团队在背后提供支撑。这支团队深刻理解我们看待 AI 的视角，并正在协助我们进一步拓展和深化这幅图景。我们目前覆盖的公司数量远超去年。我们不断发掘出许多如果只靠我们两个人绝无可能发现的新创意与细分主题。</p>
+<p>创业之初，我们非常擅长把握 AI 的未来演进方向，但在投资实务上还有太多需要学习。过去两年间，我们锻造出了一套强大的股票研究引擎——如今已极其擅长将我们的 AI 洞察落地到具体股票上，把自上而下的宏大视角与自下而上的公司深度研究融会贯通，并将其转化为个股阿尔法（Alpha）。</p>
+<p>量化团队去年，Joe Zurier 加入了我们。他此前曾在 Jane Street 协助管理一个期权交易台，是一位名副其实的数学天才。</p>
+<p>他主导着我们更具长期性、雄心勃勃的量化研究项目。今年夏天，我们从摩根士丹利引入了 Anjalie Kini 担任期权策略师。我们希望确保自己在期权执行上精益求精，并精准识别我们与市场定价之间的核心分歧点。Anjalie是唯一一位在 Joe 极具难度的期权定价面试中拿到满分的候选人，并迅速成为团队的核心骨干。最后，正如前文所述，Sven Khatri 加盟出任资金策略主管，横跨量化、风控与资金管理三大领域。</p>
+<p>如果说过去两年我们完成了从 AI 宏大远景到股票研究引擎的跨越，那么我们此前失手的地方，在于未能将这些个股阿尔法（Alpha）转化为恰当的投资组合构建。把这件事做对，正是我们下一篇章的核心工程，也是我们当前与未来招聘的重中之重。前文已经介绍了我们正在组建的风控团队和投资组合构建团队。</p>
+<p>在投资组合构建方面，我们的目标是开发系统化工具来辅助管理投资组合（账簿）。我们正在打造量化投资组合优化工具，将基本面研究团队给出的公允价值概率分布、期权市场隐含的价格路径、风险情景、交易拥挤度数据、执行成本等众多维度纳入其中，从而帮助我们明确应当如何确定仓位规模、选择交易表达方式，以及进行日常组合再平衡。</p>
+<p>我们希望借助系统化工具，更清晰地识别何时应当重拳出击、何时应当落袋为安。系统化工具能够帮助我们看清何时风险收益比呈现出极佳的不对称性——以及何时风险收益比恶化、波动率与拥挤度攀升、应当逢高减仓止盈。更重要的是，它还能减少我们需要做出的决策数量（并提升这些决策的质量）：该引擎可以帮助计算每日的增量减仓与加仓（并帮助我们系统化地预先锁定这些操作），而我们则可以专注于微调该引擎的核心参数以及基本面观点。</p>
+<p>我们为我们所打造的团队深感自豪，最引以为傲的则是我们的团队文化。这里洋溢着深厚的协作精神、对使命的敬畏与专注、全身心的投入以及真挚的同袍情谊。我们以概率的语言表达观点；在温暖融洽的氛围中，不同的声音始终受到欢迎。即便经历了七月风波、身处 AI 熊市之中，团队依然充满乐观精神，继续保持专注、全力以赴。</p>
+<p>创立这只基金之初，我们立志打造终极的 AI 智囊团（brain trust），我认为我们做到了：如果你对这一领域痴迷不已，世上几乎找不到比这里更适合你的地方。每一顿午餐、每一顿晚餐，我们都在激烈辩论未来。每个人都热爱自己所做的事情，也热爱与身边的伙伴并肩作战。能与大家共事，于我而言是莫大的快乐。</p>
+<p>这支团队已成为我个人源源不断的动力源泉。我由衷热爱这支团队，他们理应拥有一套能够让他们尽情施展才华的底盘架构。</p>
+<p>关于新加入团队成员的完整个人简介，请参阅附录 B。</p>
+<h3>Claude 在 SALP 的应用</h3>
+<p>我们办公室里还多了一位新帮手：Claude。最早筹建基金时，每当我们与服务商甚至部分投资者交谈，对方常常会感到困惑：我们究竟是一家投资于 AI 的基金，还是一家用 AI 来炒股的基金。当然，我们是前者——基于我们对技术演进的预测去投资 AI 相关公司。</p>
+<p>但如今情况发生了变化。过去一年里，我们在全公司范围内开始看到 Claude 带来的极为显著的效率跃升——它已成为构建我们这种规模基金所需基础设施的核心工具。</p>
+<figure class="fig"><img src="assets/img_05_p123.jpg" alt="原文图表 · 中文译本第123页" loading="lazy"></figure>
+<p class="fn">图 63： 2026 年 SALP 在 Claude 上的年化支出增长情况。由于我们正处于开发工具并探索如何最高效利用这些工具的阶段，所有AI 支出均由管理公司承担。</p>
+<p><mark class="hl">我们已经从 Excel 电子表格和难用的专用对冲基金软件，迈向了一套广泛的内部基础设施</mark>。这套系统帮助我们追踪和分析方方面面的工作：从投资组合敞口、风险情景与保证金管理，到核心研究成果、财务模型与 AI 推演情景，再到持续监控潜在的优质标的、协助寻找最优期权表达方式并测算执行成本，乃至税务追踪、核对交易差错（trade breaks）等等。对于其中哪怕只是一小部分功能，即便市面上存在现成的商业软件方案，很多时候也往往要价不菲。70Claude 还使我们得以开展远比以往更具野心的量化研究项目——具体到我们公司，就是前文提到的系统化投资组合优化工具的研发。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>这给我们一个视角，超级智能时代下，工具也在变化；取决于我们是否会用新的工具；也可以洞悉，顶级前沿模型可能会脱离传统工具的应用，从而打造新的工具集</aside>
+<p>尽管软件基础设施和量化研究是最早显现 AI 提效红利的领域，但我们也开始在投资研究端看到实质性的收益。</p>
+<p>根据我们的实践经验，正如前文所述，AI 在研究团队中释放价值的节奏，大致比在软件开发领域晚了一年左右。</p>
+<p class="fn">70 由于我们正处于开发工具并探索如何最高效利用这些工具的阶段，所有 AI 支出均由管理公司承担。</p>
+<figure class="fig"><img src="assets/img_06_p124.jpg" alt="原文图表 · 中文译本第124页" loading="lazy"></figure>
+<p class="fn">图 64： SALP 代码库中新增代码行数的增长趋势。</p>
+<p><mark class="hl">在高层次判断力方面，Claude 依然表现欠佳</mark>——无论是把握 AI 演进的整体轨迹及其深远影响、提出驱动我们研究的逆共识自上而下投资逻辑，还是对核心驱动因素做出关键判断，皆是如此。71 <mark class="hl">但它已经彻底加速了我们将既有观点层层推演、传导并落地到具体公司分析的能力</mark>。我们估计，截至目前，Claude 已经为我们的投资分析师工作带来<mark class="hl">了整体约 2 到 3 倍</mark>的提速。这使我们能够在保持一支精干、高信噪比核心投资团队的同时，大幅拓展并深化研究覆盖的广度与深度。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>受限于自我认知和工具限制，我的一些AI付费订阅、Agent搭建的体验，已经让我深深体会到“威力”和效率及质量的极大提升---如果我更会使用驾驭AI，可能又会是新的视野---因此，我强烈建议我身边的上学的、投资者等等，使用AI用于自己的学习和工作；尽可能使用付费版......</aside>
+<p>Claude 已经改变了我们组织的运作方式。我们相信这一增长趋势还将延续并加速，为我们的组织转化为极其庞大的经营杠杆。其他机构——例如那些知名的高频交易（HFT）公司——在过去几年里通过将 AI 应用于短线交易，已使其盈利能力实现了惊人跃升。我们相信，<mark class="hl">站在将 AI 应用于长期基本面投资的最前沿，将成为我们的一项关键竞争优势。</mark></p>
+<p class="fn">71 直到上一代模型之前，<mark class="hl">Claude 似乎一直对存储芯片价格和存储股涨得如此之猛感到困惑</mark>——在 Claude 看来，这简直不可思议。</p>
+<aside class="note-box"><span class="note-tag">✎ Kerwin 批注</span>我也有此体验，在2026年初我亲自搭建openclaw之后，在租用网络VPS时，我就看到了不同的套餐：1VCPU+4GB+20GB，以此类推；当时，我完全不了解这意味着什么？就选了个basic套餐；在我把财报跟踪、标的新闻舆情检索、预测市场监测等等自动定时跟踪任务交给OpenClaw时，它很快罢工了，给我说：我交代的任务太多了，CPU和运行内存不够....我问AI，这什么意思？它说：你有手机吧，你打开了很多窗口运行程序，过多了，就会卡顿-我理解到存储和CPU的重要性；但是当我问AI这是否意味着投资价值--它给我的分析，和Leo的感受一样；</aside>
+<p>我们预判，<mark class="hl">一场规模空前、持续演进且伴随剧烈波动的 AI 繁荣即将展开</mark>。迄今为止，我们<mark class="hl">看对了大方向，却低估了波动性</mark>。在我们的下一篇章中，各位将看到一个同样全神贯注于在这场史无前例的时代浪潮中发掘最佳投资标的的组织，但这一次，它将配备一套稳健的全天候（all-weather）运作体系。这种韧性已深深镌刻在我们的「二次创业」宪章中，贯穿于我的投资方法、我们的组织设计以及我们的风险管理体系之中。</p>
+</section>
+
+<section class="section">
+<div class="section-label">06 · Analysis</div>
+<h2>第四部分 · 展望未来</h2>
+<p>一年之后，要么是我们，要么是市场，必有一方会颜面扫地。</p>
+<p>与我早年梦想成为一名经济学家相比，我之所以更钟情于投身 AI 事业，诸多原因之一便是反馈循环。AI 的演进速度极快。你可以做出宏大而深远的宏观预判——这类判断若放在宏观经济学里，或许要花上几十年才能见分晓，甚至届时依然众说纷纭——但在这里，短短两三年后就能与现实对照验证。AI 世界的时间流逝宛如「狗年」（一年抵七年）。</p>
+<p>各方都已押下预测筹码，摊牌时刻正在逼近。市场已经清晰表明了立场：AI 浪潮将后继乏力、逐渐熄火。而我们也已亮明了观点：一场剧烈变革的时代近在咫尺。那些看似天方夜谭的论断——关于递归自我改进（RSI）与智能体集群、万亿美元规模的营收与工业大爆发、飙升的现货算力价格以及无处不在的技术淘汰——都将直面现实的检验。</p>
+<p>未来的结果区间依然宽广；几乎可以肯定，我们在故事的某些重要环节上会判断失误。但即便如此，<mark class="hl">我每天切身感受到的金融市场与 AI 世界之间的巨大割裂，绝无可能长久持续下去</mark>。</p>
+<p>经营一家对冲基金，同样有着极强的反馈循环。正如 Ilya 曾经说过的那样：<mark class="hl">「如果你把聪明才智看得高于一切其他人类品质，那你肯定要吃大苦头。」</mark>市场总有办法让你学会谦卑。而要打造一家基业长青的基金、并将我们的洞察转化为实实在在的回报，光靠精准的预测远远不够。</p>
+<p>我们自己也在按「狗年」的速度飞速历练。我们身上带着伤疤——我们固然希望当初能以更温和的方式获得这些教训，但或许唯有通过我们所经历的那种磨砺，这些教训才能真正铭刻于心。</p>
+<p>我们的观点依然特立独行，我们的预测依然大胆激进，但我们的心态已经改变。我相信，作为投资者，我们变得更加明智了。我们已经深切体悟到：前路注定难以预料，通往奇点之路必将剧烈动荡；因此，我们正在构建一个更具韧性的投资组合，以及一家更加成熟稳健的机构，以便陪伴大家走完全程。</p>
+<p>我们依然与诸位同舟共济、全情投入：Carl 和我几乎将个人全部身家都投入了本基金。Carl 和我对这支团队与本基金的信念，比以往任何时候都更加坚定。经历这几个月后，团队士气高昂，拿出了我迄今所见最出色的工作成果。我们正埋头苦干、日复一日地全力以赴，力求打造一家不负诸位持续信任的公司。</p>
+<p>最重要的是，谢谢你们。你们中有许多人在极早期就押注了我们。7 月之后，你们几乎每个人都抽出时间与我们深入交流，在我们夯实公司根基的过程中，给予了我们宝贵的建议、坚定的支持与充分的耐心。能有你们作为合伙人，我们深感荣幸与感激。</p>
+<p>如果说在 2024 年，通往通用人工智能（AGI ）的路径已经清晰可见，那么如今，通往超级智能（superintelligence）的路径也正变得愈发明晰。<mark class="hl">到 2028 年，除非出现监管禁令，一个由「异星天才」组成的文明就将降临。</mark>我们将步入未知之境，进入一个愈发奇异而动荡的世界。尽管在这封信中我们着重探讨了经济层面的影响，但前方等待我们的，将是一个充满重大文明级挑战的时代。</p>
+<p>在旧金山，一切已经开始显得非常诡异。而对世界上大多数其他地方而言，2027 年或许将是最后一个还能隐约感觉到「正常」的年份。</p>
+<p>谨上，Leopold Aschenbrenner 及其团队72</p>
+<p class="fn">72 衷心感谢 Carl Shulman、Nick Whitaker、Zach Mazlish、Michael Wang 和 Shu Yang Wei 为这封信做出的诸多宝贵贡献。</p>
+</section>
+
+<section class="section">
+<div class="section-label">07 · Analysis</div>
+<h2>附录 A：其他投资案例研究</h2>
+<p>以下简要介绍我们的其他几项投资：我们在一级市场的另一项主要（现有）投资 Fluidstack，以及二级市场的两项精选（历史）投资标的（Lumentum 和 Bloom Energy）。</p>
+<h3>我们的另一项重大一级市场押注：Fluidstack</h3>
+<p>除 Anthropic 之外，我们在一级市场的另一项主要投资是 Fluidstack（构成了我们非 Anthropic 一级市场组合的绝大部分）。<mark class="hl">2025 年秋季</mark>，我们通过他们与 Anthropic 的合作了解到这支团队，并于<mark class="hl">当年 10 月同意以 75 亿美元估值领投其 A 轮融资</mark>——事实上，我们对它的信念如此坚定，以至于实质上以优先认购之势抢先锁定了整个 A 轮，并实际拿下了整轮份额。<mark class="hl">今年春天，我们又与 Jane Street 以 210 亿美元估值联合领投了其 B 轮融资</mark>。</p>
+<p>对于作为跨一二级市场投资人的我们而言，Fluidstack 是一个颇有意思的案例，因为其中的投资洞察沿着一条不同寻常的方向传导。传统上，跨市场基金往往是将一级市场的洞察带入二级市场；而这一次，<mark class="hl">我们的投资动机却源自我们的二级市场组合</mark>。我们此前亲眼目睹了像加密货币矿企这样的公司如何几乎全凭运气手握关键数据中心资产，随后又见证了这些资产迎来重估——当初仅耗资 5000 万美元的资产，最终演变为数十亿美元的股权价值。那么，如果有一家公司有意识、有战略地主动布局这类资产，它的价值又会有多大？这正是 Fluidstack正在做的事情。我们最初的核心逻辑是，它正好处在三大趋势的交汇点上：</p>
+<p>1. Anthropic 。Fluidstack 是 Anthropic 的首选算力合作伙伴，也是押注 Anthropic 增长最具高弹性（torqued）的投资表达之一。</p>
+<p>2. TPU。Fluidstack 是最主要的外部 TPU 云服务商。谷歌去年首次开始对外（谷歌云之外）销售 TPU，并大力推动兑现其「Nvidia inside」（英伟达级内核）的价值。我们一直认为 TPU 是最优秀的芯片，而Fluidstack 则是押注 TPU 增长最具高弹性的投资表达之一。</p>
+<p>3. 一支具备情境意识（situationally aware）的团队。管理层在实验室真正需要这些资源之前数年，<mark class="hl">就前瞻性地购入现实世界期权（土地、电力、燃气轮机）</mark>，正是这一点使其能够在 AI 规模化持续推进时实现极为庞大的扩张规模。</p>
+<p>与二级市场可比公司相比，我们认为其当时的估值极具吸引力。</p>
+<p>自那以后，Fluidstack 的表现可谓势如破竹：</p>
+<p>两大顶尖前沿实验室及两款最佳 ASIC 的核心合作伙伴。除了与 Anthropic 及 TPU 之间高速扩张的合作关系外，Fluidstack 如今已成为第二家前沿实验室的核心合作伙伴，手握巨额大单。此外，他们还赢得了来自谷歌、Meta 以及美国战争部（Department of War）的重大合同。</p>
+<p>极其卓越的执行力。我们几乎与每一家新兴云厂商（neocloud）和数据中心服务商都交流过，也与许多同样调研过所有新兴云厂商和数据中心服务商的业内人士沟通过。大家的反馈如出一辙：Fluidstack 是最顶尖的，其执行速度与专业能力唯有 SpaceX 可与之匹敌。Fluidstack 部署 TPU 机架的速度比谷歌云自身快62%，部署 TPU Pod 集群的速度更是快 73%。他们正在打造的模块化数据中心，设计目标是从破土动工到服务就绪（RFS）<mark class="hl">仅需六个月</mark>，而非行业普遍的 1 至 2 年。</p>
+<p>通过垂直整合构筑长期特许经营价值（franchise value）。除了提前锁定燃气轮机和开关设备等关键资源外，Fluidstack 还在大力推进垂直整合。他们正在自主设计开关设备和电力配套设备，这项业务正迅速扩张至可与维谛技术（Vertiv，一家市值超 700 亿美元的上市公司）相媲美的规模。他们还在凤凰城建设一座面积达 100 万平方英尺的工厂，用<mark class="hl">于模块化制造数据中心，</mark>以实现吉瓦（GW）级数据中心的「批量打印」。</p>
+<p>低成本资本。由于 Fluidstack 重注于 ASIC，且其背后支持者在对抗英伟达（Nvidia）推广这些 ASIC 方面有着切身利益，因此它能够为自身项目争取到投资级（IG）信用兜底（来自谷歌、ASIC 设计厂商等）。与那些被拒之于债务市场门外的新兴云厂商不同，这让他们能够轻松获得融资。</p>
+<figure class="fig"><img src="assets/img_07_p129.jpg" alt="原文图表 · 中文译本第129页" loading="lazy"></figure>
+<p class="fn">图 65： Fluidstack 位于亚利桑那州凤凰城的制造工厂</p>
+<p>这也让 Fluidstack 在每吉瓦（GW）容量上不断攫取更高的价值：从在矿企场地代管运行芯片的每吉瓦 10 亿–30亿美元股权价值，提升至自建场地的每吉瓦 80 亿–130 亿美元，再到同时自有算力时的每吉瓦高达 150 亿–200亿美元。</p>
+<p>我们认为，Fluidstack 正稳步迈向在整体 AI 基础设施建设中占据两位数百分比份额的轨道，到 2028 年每年有望上线数十吉瓦（GW），并创造每吉瓦 100 亿–300 亿美元的净股权价值。</p>
+<h3>二级市场案例：Lumentum</h3>
+<p>2025 年第三季度，我们建仓了高功率磷化铟（indium phosphide）激光器的领先独立供应商（merchantsupplier）Lumentum，背后的投资逻辑与我们看好海力士（Hynix）有着相似的原因。在新型强化学习（RL）</p>
+<p>与智能体推理工作负载下，计算架构中浮现出了一个与之相关的核心瓶颈：<mark class="hl">芯片间互联</mark>——与内存一样，它的扩展速度也远不及 FLOPS。</p>
+<figure class="fig"><img src="assets/img_08_p130.jpg" alt="原文图表 · 中文译本第130页" loading="lazy"></figure>
+<p class="fn">图 66： 内存与互联墙：浮点算力（FLOPS）的扩展速度远快于内存带宽与互联带宽，使得内存与互联成为瓶颈。</p>
+<p>各类 XPU 芯片必须协同开展计算，因此芯片间通信一旦出现瓶颈，就会导致整个系统的 FLOPS 与内存利用率双双偏低。不仅如此，训练任务的规模已大幅膨胀，需要庞大的横向扩展（scale-out）网络来连接数万乃至数十万颗 XPU。推理端的要求同样日益严苛：模型规模与架构的演进意味着必须动用大量 XPU 协同生成 token。</p>
+<p>这催生了纵向扩展（scale-up）互联的兴起——即在较小规模 XPU 集群内部搭建带宽更高的高速网络。早期的纵向扩展网络位于机架内部且采用铜缆连接，因为铜缆廉价且可靠。但随着带宽提升和传输距离拉长，铜缆开始触及物理极限。</p>
+<p>我们看到了两大正在成型的趋势。<mark class="hl">第一，横向扩展（scale-out）</mark>网络持续扩张，不断推高每颗 XPU 所搭载的光通信器件渗透率（attach ratio）<mark class="hl">。第二，也是更具威力的一点：纵向扩展（scale-up）</mark>网络终将随时间推移全面转向光互联。随着模型规模不断增大，纵向扩展域（scale-up domain）的规模与带宽都必须同步扩张，这不断逼近铜缆的物理极限——铜缆在传输速率和传输距离上终归有其上限——尤其是在承载长上下文智能体模型的推理任务时更是如此。事实上，更大、更快的纵向扩展域，正是破解我们在转向强化学习（RL）与智能体时所识别出的内存带宽瓶颈的关键方案：<mark class="hl">互联更多芯片，就能共享访问更高的统一内存带宽。</mark></p>
+<p>由于纵向扩展（scale-up）网络所需的带宽比横向扩展（scale-out）高出一个数量级（OOM），将这些连接转向<mark class="hl">光互联将从根本上引爆激光器的需求</mark>。（其潜在市场规模 TAM 将暴增 5 倍以上，而且这还是叠加在 AI 整体高速增长之上的额外增量。）</p>
+<p>这正是深刻理解 AI 底层技术如何让我们比他人更能穿透迷雾、看得更远的又一例证。与我们交流过的许多聪明投资者，都「像激光一样聚焦」（套用双关）地试图从台湾供应链的蛛丝马迹中占卜纵向扩展是否会转向光互联，或者去请教那些将此斥为痴人说梦的行业人士。我们当然也做了这些调研，但我们把更大的权重放在了技术理解本身——在我们看来，技术规律决定了这一转型势在必行，而 AI 对算力性能的极致渴求自然会将其进程大幅提前，远快于那些阅尽周期、习惯性唱衰的专家共识所预期的时间表。</p>
+<p>Lumentum（股票代码：LITE）正是这一转型的头号受益者，也是最具优势生产光纵向扩展架构所需高功率激光器的厂商。我们与公司管理层的会谈及一线产业调研，进一步强化了我们对 LITE 技术实力以及管理层全力押注 AI 机遇的信念。今年第一季度，我们的判断得到了印证：英伟达（Nvidia）宣布将在其下一代 Rubin Ultra平台上采用部分光纵向扩展网络，时间点远早于分析师群体的普遍预期（就在公告前一天，我们还在与纽约最聪明的投资者之一争论，对方依然把短期内实现光纵向扩展斥为白日梦）。英伟达同时宣布向 Lumentum 投资20 亿美元，并就其激光器产能签署了长期协议。</p>
+<p>与存储行业类似，光通信网络在历史上一直是一门极其残酷的生意，饱受电信行业大起大落周期与巨大价格压力的折磨。AI 彻底改写了一切。在可预见的未来，激光器产能都将处于紧缺状态，正如英伟达出资支持Lumentum 的资本开支（CapEx）并签署长期包销协议（offtake contracts）所证明的那样。在过去二十年里，这是一个充斥着廉价元器件与残酷周期的行业；而今天，客户正在向供应商付钱，只为换取向其采购的权利。</p>
+<p>自我们建仓以来，LITE 股价已上涨数倍。尽管我们认为 LITE 在未来数年仍具备复利增长潜力，<mark class="hl">但随着市场将我们关于光纵向扩展转型的预期越来越多地计入股价，其内部收益率（IRR）有所收窄。因此，我们在第一季度末退出了该仓位。</mark></p>
+<h3>二级市场案例：Bloom Energy</h3>
+<p>在第一封致投资者信中，我们曾讨论过<mark class="hl">西门子能源</mark>（Siemens Energy）。当时我们指出，AI 每年将需要数十吉瓦（GW）的新增电力，而燃气轮机既是顺理成章的解决方案，也是核心瓶颈。由于电力成本相对于一座数据中心的总建设成本以及实验室依托该数据中心创造的营收而言微不足道，燃气轮机的定价存在巨大的上行空间。</p>
+<p>该股在 2024 年底收于 50 欧元，并在整个 2025 年始终是我们的核心持仓。</p>
+<p>整个 2025 年，我们的投资逻辑得到了全面印证。市场掀起燃气轮机抢购潮，行业陷入供不应求。公司订单排期拉长至三年以上，并不断锁定越来越高的价格。我们在第一封信中曾预测，其燃气业务利润率将从中等个位数攀升至 20% 以上，而该公司正稳步朝着明年达成这一目标迈进。</p>
+<p><mark class="hl">由于燃气轮机厂商凭借固定价格与预付款锁定了未来多年的产能、构建起极高的业绩能见度，市场对此给予了丰厚回报。随着投资者越来越将目光投向 2028 年及以后的盈利能力，该股在 2025 年底收于 120 欧元</mark>。</p>
+<p><mark class="hl">到 2026 年初，我们完全退出了这一仓位。</mark>由于公司已将可预见未来的产能席位悉数售罄，且扩产步伐相对缓慢，我们认为其盈利预期继续上修的空间已经有限。它不再具备我们所渴望的、对价格持续上涨的中期敞口。</p>
+<p>此外，<mark class="hl">我们认为市场在燃气轮机板块中计入的 AI 看多情绪与景气持久度，已经显著高于例如部分半导体标的</mark>。</p>
+<p>许多人将燃气轮机的产能约束解读为某些吉瓦（GW）级建设目标无法实现。<mark class="hl">我们不同意这种看法</mark>，因为我们相信资本主义的力量。电力供给存在一条供给曲线，随着电价攀升，企业家们必然会让新型、更具可扩展性的发电方式变得具备经济可行性。我们开始寻找谁将成为其中的受益者。</p>
+<p>虽然我们退出了西门子能源，但我们并未退出 AI 电力赛道。2025 年第三季度，我们在探寻电力瓶颈破解之道的过程中<mark class="hl">发现了 Bloom Energy</mark>，并开始逐步建仓。Bloom Energy 生产燃料电池，能够通过化学反应将天然气直接转化为电力。几乎每一位与我们聊起 Bloom 的投资者都对它嗤之以鼻，因为十多年来 Bloom 屡次承诺业务拐点将至却始终未能兑现，其方案成本高于燃气轮机，且过去在产品使用寿命方面也曾出现过问题。</p>
+<p>诚然，在 Bloom 存在的大部分时间里，与燃气轮机相比它都是一种更昂贵、且未经充分验证的电源方案，这使其市场空间极为有限。过去十多年里，燃气轮机一直供应充裕。但随着燃气轮机变得愈发昂贵且稀缺，<mark class="hl">我们认为整个行业将别无选择，只能沿着电力供给曲线向上攀升——而 Bloom 正守候在那里</mark>。当 AI 数据中心的短期租金高达每兆瓦每年 5000 万美元（$50M/MW-年）、长期租约也达到每兆瓦每年 2000 万美元（$20M/MW-年）时，在每兆瓦 200 万美元（$2M/MW）的资本开支（CapEx）上多花 50% 的溢价，以换取算力提前六个月上线，简直是闭着眼睛都会做的划算买卖。</p>
+<p>Bloom 吸引我们的<mark class="hl">另一个原因在于，它的产能扩张速度远快于燃气轮机</mark>，而且至关重要的是，公司管理层有强烈的意愿去扩产。燃气轮机依赖极其复杂的供应链和制造工艺，扩产往往耗时数年。且该行业在过去十年因一度扩产过快而陷入多年产能过剩，各大厂商至今心有余悸。相比之下，Bloom 有意将产品设计成更接近半导体制造工艺、而非传统工业流程的模式，从而具备极强的规模化扩张能力。我们的调研表明，只要需求到位，其供应链便能在短时间内扩产至每年数吉瓦的产能。Bloom 管理层也已公开承诺，将全力满足客户需求，绝不让自己成为瓶颈。</p>
+<p>综合以上因素，我们判断 Bloom 在短期内制造的所有产能都将被抢购一空，且有望卖出极具吸引力的价格；同时，Bloom 将迅速扩大产能，在短短几年内将年出货量从不足 1 吉瓦跃升至超过 5 吉瓦（5GW）。</p>
+<p>自我们建仓以来，随着全行业争相抢电，Bloom 在 AI 客户群体中迅速打开局面，并采取切实举措大幅扩张未来产能。甲骨文（Oracle）于今年 4 月签署了一项最高达 2.8GW 的采购协议，而布鲁克菲尔德（Brookfield）为采购 Bloom 产品提供融资的承诺规模也在今年 6 月从 50 亿美元提高到了 250 亿美元。Bloom 在2024 年的营收为 15 亿美元；而他们近期给出的今年营收指引已达到约 45 亿美元。</p>
+<p>我们于 <mark class="hl">2025 年 9 月以约 65 美元的价格首次建仓，该股随后在今年 6 月触及 345 美元的高点，截至撰稿时回落至 142 美元</mark>。随着我们的投资逻辑在今年逐步兑现、股价节节攀升，同时我们在市场其他角落发现了更具吸引力的机会，<mark class="hl">我们自 5 月起大幅减持了该仓位。</mark></p>
+</section>
+
+<section class="section" id="sources">
+<div class="section-label">08 · Primary Sources</div>
+<h2>主要来源与证据边界</h2>
+<div class="source">Situational Awareness LP《致投资者信·第五期》（2026 年第三季度），Leopold Aschenbrenner 著，英文原版 167 页<span>本页原文与图表的唯一来源；该信为致合伙人文件，未公开刊载，中文译本共 140 页，本页按原样刊出，目录页从略。</span></div>
+</section>
+
+<section class="section" aria-labelledby="related-title">
+<div class="section-label">Related Research</div>
+<h2 id="related-title">下一条研究路径</h2>
+<p><a href="/salp-letter5-part2-investment-singularity-20261202/">SALP 第五封信精读（二）｜投资奇点</a> — 本页的风控清单，正是为第二部分那种集中仓位准备的。</p>
+<p><a href="/salp-letter5-part1-shape-of-intelligence-20261202/">SALP 第五封信精读（一）｜智能的形态</a> — 回到起点：这家基金的世界观从何而来。</p>
+<p><a href="/ai-lab-trillion-revenue-20261128/">AI 实验室的万亿美元收入之问</a> — 与本信并读的独立复核：万亿美元收入情景需要哪些条件同时成立。</p>
+</section>
+
+<section class="enya enya-brand">
+      <h2>EnyaClawd</h2>
+      <div class="enya-tag">Kerwin｜研究框架与投资判断</div>
+      <div class="enya-model">Enya｜自动化跟踪、核验、整理与排版执行</div>
+      <p class="enya-copy">Enya：Kerwin打造的香港首个OpenClaw架构的女性投顾Agent；底层模型为GPT-6、GROK、Claude付费版；</p>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-line">
+        <span>本文仅用于研究与信息交流，不构成投资建议。</span>
+        <a href="/">返回研究首页</a>
+      </div>
+      <div class="footer-meta">
+        <span>Published 2026-12-02 13:01 HKT</span>
+        <span>Updated 2026-12-02 13:01 HKT</span>
+      </div>
+    </footer>
+  </main>
+
+  <button class="top-button" id="top-button" type="button" aria-label="返回顶部">↑</button>
+
+  <script>
+    (function () {
+      var progress = document.getElementById("reading-progress");
+      var topButton = document.getElementById("top-button");
+
+      window.addEventListener("scroll", function () {
+        var scrollable = document.documentElement.scrollHeight - window.innerHeight;
+        var ratio = scrollable > 0 ? window.scrollY / scrollable : 0;
+        progress.style.width = Math.min(100, Math.max(0, ratio * 100)) + "%";
+        topButton.classList.toggle("is-visible", window.scrollY > 560);
+      }, { passive:true });
+
+      topButton.addEventListener("click", function () {
+        window.scrollTo({ top:0, behavior:"smooth" });
+      });
+    }());
+  </script>
+</body>
+</html>
