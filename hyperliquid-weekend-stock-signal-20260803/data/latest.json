@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "observedAtUtc": "2026-12-10T19:20:53.696Z",
-  "observedAtHkt": "2026-12-11T03:20:53.697+08:00",
+  "observedAtUtc": "2026-12-11T10:00:15.883Z",
+  "observedAtHkt": "2026-12-11T18:00:15.883+08:00",
   "source": "https://api.hyperliquid.xyz/info",
   "dex": "xyz",
   "mode": "github_actions_4h",
   "cadenceHours": 4,
   "cashBaseline": {
     "SMSN": {
-      "close": 143.4225,
-      "date": "2026-12-04",
+      "close": 132.7928,
+      "date": "2026-12-11",
       "source": "Yahoo Finance · 005930.KS ÷ KRW=X",
       "comparable": true,
-      "nativeClose": 188800,
-      "fx": 1316.3900146484375,
+      "nativeClose": 175900,
+      "fx": 1324.6199951171875,
       "currency": "USD"
     },
     "SKHX": {
-      "close": 951.8456,
-      "date": "2026-12-04",
+      "close": 879.4975,
+      "date": "2026-12-11",
       "source": "Yahoo Finance · 000660.KS ÷ KRW=X",
       "comparable": true,
-      "nativeClose": 1253000,
-      "fx": 1316.3900146484375,
+      "nativeClose": 1165000,
+      "fx": 1324.6199951171875,
       "currency": "USD"
     },
     "DRAM": {
@@ -134,26 +134,228 @@
       "currency": "USD"
     },
     "KIOXIA": {
-      "close": 60.54,
-      "date": "2026-12-04",
+      "close": 54.2811,
+      "date": "2026-12-11",
       "source": "Yahoo Finance · 285A.T ÷ JPY=X",
       "comparable": true,
-      "nativeClose": 9743,
-      "fx": 160.93499755859375,
+      "nativeClose": 8750,
+      "fx": 161.197998046875,
       "currency": "USD"
     },
     "CXMT": {
-      "close": 5.9009,
-      "date": "2026-12-04",
+      "close": 5.9562,
+      "date": "2026-12-11",
       "source": "Yahoo Finance · 688825.SS ÷ CNY=X",
       "comparable": true,
-      "nativeClose": 39.29999923706055,
-      "fx": 6.659999847412109,
+      "nativeClose": 39.77000045776367,
+      "fx": 6.67710018157959,
       "currency": "USD"
     }
   },
   "assets": [
     {
+      "symbol": "NVDA",
+      "category": "AI半导体",
+      "midPx": 126.035,
+      "markPx": 125.98,
+      "oraclePx": 125.92,
+      "funding": 0.0000106493,
+      "openInterest": 3310756.7219999996,
+      "prevDayPx": 132.82
+    },
+    {
+      "symbol": "AMD",
+      "category": "AI半导体",
+      "midPx": 407.635,
+      "markPx": 406.88,
+      "oraclePx": 406.87,
+      "funding": 0.0000189405,
+      "openInterest": 38764.722,
+      "prevDayPx": 426.53
+    },
+    {
+      "symbol": "MU",
+      "category": "存储",
+      "midPx": 718.435,
+      "markPx": 717.92,
+      "oraclePx": 717.84,
+      "funding": 0.000008409,
+      "openInterest": 180756.124,
+      "prevDayPx": 718.67
+    },
+    {
+      "symbol": "TSM",
+      "category": "晶圆代工",
+      "midPx": 322.485,
+      "markPx": 322.3,
+      "oraclePx": 322.3,
+      "funding": 0.00000625,
+      "openInterest": 35326.514,
+      "prevDayPx": 336.11
+    },
+    {
+      "symbol": "AVGO",
+      "category": "AI半导体",
+      "midPx": 321.995,
+      "markPx": 321.96,
+      "oraclePx": 321.87,
+      "funding": 0.00000625,
+      "openInterest": 18158.98,
+      "prevDayPx": 320.15
+    },
+    {
+      "symbol": "MSFT",
+      "category": "平台",
+      "midPx": 438.14,
+      "markPx": 438.03,
+      "oraclePx": 438.03,
+      "funding": 0.00000625,
+      "openInterest": 35507.266,
+      "prevDayPx": 453.92
+    },
+    {
+      "symbol": "AMZN",
+      "category": "平台",
+      "midPx": 248.375,
+      "markPx": 248.27,
+      "oraclePx": 248.22,
+      "funding": 0.00000625,
+      "openInterest": 108325.016,
+      "prevDayPx": 254.29
+    },
+    {
+      "symbol": "META",
+      "category": "平台",
+      "midPx": 639.615,
+      "markPx": 639.61,
+      "oraclePx": 639.87,
+      "funding": -0.000015347,
+      "openInterest": 60028.792,
+      "prevDayPx": 645.84
+    },
+    {
+      "symbol": "GOOGL",
+      "category": "平台",
+      "midPx": 268.83,
+      "markPx": 268.79,
+      "oraclePx": 268.66,
+      "funding": 0.00000625,
+      "openInterest": 746339.198,
+      "prevDayPx": 280.44
+    },
+    {
+      "symbol": "TSLA",
+      "category": "高波动",
+      "midPx": 344.04,
+      "markPx": 344.05,
+      "oraclePx": 344.15,
+      "funding": 0.0000016077,
+      "openInterest": 98553.124,
+      "prevDayPx": 350.07
+    },
+    {
+      "symbol": "SMSN",
+      "category": "存储",
+      "midPx": 134.85,
+      "markPx": 134.81,
+      "oraclePx": 134.55,
+      "funding": 0.0000984195,
+      "openInterest": 207764.994,
+      "prevDayPx": 140.88
+    },
+    {
+      "symbol": "SKHX",
+      "category": "存储",
+      "midPx": 894.205,
+      "markPx": 893.62,
+      "oraclePx": 891.07,
+      "funding": 0.000164273,
+      "openInterest": 185485.4779999999,
+      "prevDayPx": 948.65
+    },
+    {
+      "symbol": "SKHY",
+      "category": "存储",
+      "midPx": 123.925,
+      "markPx": 123.86,
+      "oraclePx": 123.86,
+      "funding": 0.00000625,
+      "openInterest": 433229.56,
+      "prevDayPx": 129.54
+    },
+    {
+      "symbol": "SNDK",
+      "category": "存储",
+      "midPx": 85.578,
+      "markPx": 85.54,
+      "oraclePx": 85.54,
+      "funding": 0.00000625,
+      "openInterest": 355003.732,
+      "prevDayPx": 90.214
+    },
+    {
+      "symbol": "DRAM",
+      "category": "存储",
+      "midPx": 39.374,
+      "markPx": 39.365,
+      "oraclePx": 39.365,
+      "funding": 0.00000625,
+      "openInterest": 1545364.4,
+      "prevDayPx": 40.892
+    },
+    {
+      "symbol": "KIOXIA",
+      "category": "存储",
+      "midPx": 55.201,
+      "markPx": 55.146,
+      "oraclePx": 54.912,
+      "funding": 0.0002585505,
+      "openInterest": 109567.298,
+      "prevDayPx": 58.906
+    },
+    {
+      "symbol": "CXMT",
+      "category": "存储",
+      "midPx": 5.9102,
+      "markPx": 5.9097,
+      "oraclePx": 5.8937,
+      "funding": 0.0001502628,
+      "openInterest": 1150801.4000000001,
+      "prevDayPx": 6.1159
+    },
+    {
+      "symbol": "UNITREE",
+      "category": "扩展观察",
+      "midPx": 111.04,
+      "markPx": 111.02,
+      "oraclePx": 110.81,
+      "funding": 0.0000947986,
+      "openInterest": 241678.24,
+      "prevDayPx": 108.61
+    },
+    {
+      "symbol": "SP500",
+      "category": "指数",
+      "midPx": 7013.7,
+      "markPx": 7013.5,
+      "oraclePx": 7015.4,
+      "funding": -0.0000044133,
+      "openInterest": 71730.27,
+      "prevDayPx": 7200.9
+    },
+    {
+      "symbol": "XYZ100",
+      "category": "指数",
+      "midPx": 25852.5,
+      "markPx": 25848,
+      "oraclePx": 25847,
+      "funding": 0.00000625,
+      "openInterest": 13132.8414,
+      "prevDayPx": 26532
+    }
+  ],
+  "previousAssets": {
+    "NVDA": {
       "symbol": "NVDA",
       "category": "AI半导体",
       "midPx": 126.335,
@@ -163,7 +365,7 @@
       "openInterest": 3149116.776,
       "prevDayPx": 130.48
     },
-    {
+    "AMD": {
       "symbol": "AMD",
       "category": "AI半导体",
       "midPx": 412.53,
@@ -173,7 +375,7 @@
       "openInterest": 39834.572,
       "prevDayPx": 425.71
     },
-    {
+    "MU": {
       "symbol": "MU",
       "category": "存储",
       "midPx": 720.585,
@@ -183,7 +385,7 @@
       "openInterest": 182642.732,
       "prevDayPx": 719.41
     },
-    {
+    "TSM": {
       "symbol": "TSM",
       "category": "晶圆代工",
       "midPx": 324.9,
@@ -193,7 +395,7 @@
       "openInterest": 42665.88,
       "prevDayPx": 333.24
     },
-    {
+    "AVGO": {
       "symbol": "AVGO",
       "category": "AI半导体",
       "midPx": 324.98,
@@ -203,7 +405,7 @@
       "openInterest": 19226.34,
       "prevDayPx": 310.24
     },
-    {
+    "MSFT": {
       "symbol": "MSFT",
       "category": "平台",
       "midPx": 443.215,
@@ -213,7 +415,7 @@
       "openInterest": 33971.928,
       "prevDayPx": 454.45
     },
-    {
+    "AMZN": {
       "symbol": "AMZN",
       "category": "平台",
       "midPx": 249.82,
@@ -223,7 +425,7 @@
       "openInterest": 111806.57,
       "prevDayPx": 255.23
     },
-    {
+    "META": {
       "symbol": "META",
       "category": "平台",
       "midPx": 644.75,
@@ -233,7 +435,7 @@
       "openInterest": 57872.864,
       "prevDayPx": 643.5
     },
-    {
+    "GOOGL": {
       "symbol": "GOOGL",
       "category": "平台",
       "midPx": 272.235,
@@ -243,7 +445,7 @@
       "openInterest": 799760.6039999997,
       "prevDayPx": 279.59
     },
-    {
+    "TSLA": {
       "symbol": "TSLA",
       "category": "高波动",
       "midPx": 346.78,
@@ -253,7 +455,7 @@
       "openInterest": 115830.414,
       "prevDayPx": 351.71
     },
-    {
+    "SMSN": {
       "symbol": "SMSN",
       "category": "存储",
       "midPx": 136.985,
@@ -263,7 +465,7 @@
       "openInterest": 224159.856,
       "prevDayPx": 139.88
     },
-    {
+    "SKHX": {
       "symbol": "SKHX",
       "category": "存储",
       "midPx": 921.79,
@@ -273,7 +475,7 @@
       "openInterest": 185449.928,
       "prevDayPx": 951.31
     },
-    {
+    "SKHY": {
       "symbol": "SKHY",
       "category": "存储",
       "midPx": 125.97,
@@ -283,7 +485,7 @@
       "openInterest": 400514.04,
       "prevDayPx": 129.98
     },
-    {
+    "SNDK": {
       "symbol": "SNDK",
       "category": "存储",
       "midPx": 86.347,
@@ -293,7 +495,7 @@
       "openInterest": 374813.11,
       "prevDayPx": 90.579
     },
-    {
+    "DRAM": {
       "symbol": "DRAM",
       "category": "存储",
       "midPx": 39.9675,
@@ -303,7 +505,7 @@
       "openInterest": 1552199.6,
       "prevDayPx": 40.832
     },
-    {
+    "KIOXIA": {
       "symbol": "KIOXIA",
       "category": "存储",
       "midPx": 55.708,
@@ -313,7 +515,7 @@
       "openInterest": 124207.466,
       "prevDayPx": 59.935
     },
-    {
+    "CXMT": {
       "symbol": "CXMT",
       "category": "存储",
       "midPx": 5.9996,
@@ -323,7 +525,7 @@
       "openInterest": 1686422.6,
       "prevDayPx": 6.1175
     },
-    {
+    "UNITREE": {
       "symbol": "UNITREE",
       "category": "扩展观察",
       "midPx": 107.85,
@@ -333,7 +535,7 @@
       "openInterest": 243403.1,
       "prevDayPx": 108.15
     },
-    {
+    "SP500": {
       "symbol": "SP500",
       "category": "指数",
       "midPx": 7064.65,
@@ -343,7 +545,7 @@
       "openInterest": 64807.578,
       "prevDayPx": 7184.9
     },
-    {
+    "XYZ100": {
       "symbol": "XYZ100",
       "category": "指数",
       "midPx": 26052.5,
@@ -352,208 +554,6 @@
       "funding": 0.0000056693,
       "openInterest": 12568.0604,
       "prevDayPx": 26511
-    }
-  ],
-  "previousAssets": {
-    "NVDA": {
-      "symbol": "NVDA",
-      "category": "AI半导体",
-      "midPx": 131.75,
-      "markPx": 131.74,
-      "oraclePx": 131.66,
-      "funding": 0.0000100122,
-      "openInterest": 2875689.446,
-      "prevDayPx": 128.66
-    },
-    "AMD": {
-      "symbol": "AMD",
-      "category": "AI半导体",
-      "midPx": 425.995,
-      "markPx": 425.94,
-      "oraclePx": 425.88,
-      "funding": 0.00000625,
-      "openInterest": 38049.81,
-      "prevDayPx": 412.03
-    },
-    "MU": {
-      "symbol": "MU",
-      "category": "存储",
-      "midPx": 722.58,
-      "markPx": 722.45,
-      "oraclePx": 722.38,
-      "funding": 0.00000625,
-      "openInterest": 200235.424,
-      "prevDayPx": 653.48
-    },
-    "TSM": {
-      "symbol": "TSM",
-      "category": "晶圆代工",
-      "midPx": 339.235,
-      "markPx": 339.19,
-      "oraclePx": 339.31,
-      "funding": -3.7e-8,
-      "openInterest": 52887.38,
-      "prevDayPx": 337.79
-    },
-    "AVGO": {
-      "symbol": "AVGO",
-      "category": "AI半导体",
-      "midPx": 321.585,
-      "markPx": 321.54,
-      "oraclePx": 321.54,
-      "funding": 0.00000625,
-      "openInterest": 24384.54,
-      "prevDayPx": 309.9
-    },
-    "MSFT": {
-      "symbol": "MSFT",
-      "category": "平台",
-      "midPx": 453.1,
-      "markPx": 453.15,
-      "oraclePx": 453.27,
-      "funding": 0.0000039849,
-      "openInterest": 33967.196,
-      "prevDayPx": 470.55
-    },
-    "AMZN": {
-      "symbol": "AMZN",
-      "category": "平台",
-      "midPx": 254.33,
-      "markPx": 254.28,
-      "oraclePx": 254.24,
-      "funding": 0.00000625,
-      "openInterest": 113038.48,
-      "prevDayPx": 257.57
-    },
-    "META": {
-      "symbol": "META",
-      "category": "平台",
-      "midPx": 642.595,
-      "markPx": 642.75,
-      "oraclePx": 642.75,
-      "funding": 0.00000625,
-      "openInterest": 56183.468,
-      "prevDayPx": 652.4
-    },
-    "GOOGL": {
-      "symbol": "GOOGL",
-      "category": "平台",
-      "midPx": 280.6,
-      "markPx": 280.61,
-      "oraclePx": 280.56,
-      "funding": 0.00000625,
-      "openInterest": 749764.0119999999,
-      "prevDayPx": 282.27
-    },
-    "TSLA": {
-      "symbol": "TSLA",
-      "category": "高波动",
-      "midPx": 349.76,
-      "markPx": 349.77,
-      "oraclePx": 349.9,
-      "funding": -0.0000058874,
-      "openInterest": 117747.888,
-      "prevDayPx": 359.94
-    },
-    "SMSN": {
-      "symbol": "SMSN",
-      "category": "存储",
-      "midPx": 141.74,
-      "markPx": 141.74,
-      "oraclePx": 141.56,
-      "funding": 0.0000944525,
-      "openInterest": 222957.8879999999,
-      "prevDayPx": 138.21
-    },
-    "SKHX": {
-      "symbol": "SKHX",
-      "category": "存储",
-      "midPx": 965.895,
-      "markPx": 965.87,
-      "oraclePx": 966.24,
-      "funding": -0.0000093425,
-      "openInterest": 177786.35,
-      "prevDayPx": 935.12
-    },
-    "SKHY": {
-      "symbol": "SKHY",
-      "category": "存储",
-      "midPx": 131.465,
-      "markPx": 131.48,
-      "oraclePx": 131.48,
-      "funding": 0.00000625,
-      "openInterest": 410287.82,
-      "prevDayPx": 126.82
-    },
-    "SNDK": {
-      "symbol": "SNDK",
-      "category": "存储",
-      "midPx": 90.921,
-      "markPx": 90.91,
-      "oraclePx": 90.91,
-      "funding": 0.00000625,
-      "openInterest": 490609.534,
-      "prevDayPx": 87.064
-    },
-    "DRAM": {
-      "symbol": "DRAM",
-      "category": "存储",
-      "midPx": 41.222,
-      "markPx": 41.222,
-      "oraclePx": 41.21,
-      "funding": 0.00000625,
-      "openInterest": 1505974.3999999994,
-      "prevDayPx": 39.199
-    },
-    "KIOXIA": {
-      "symbol": "KIOXIA",
-      "category": "存储",
-      "midPx": 58.813,
-      "markPx": 58.82,
-      "oraclePx": 58.82,
-      "funding": 0.0000316361,
-      "openInterest": 122708.468,
-      "prevDayPx": 57.62
-    },
-    "CXMT": {
-      "symbol": "CXMT",
-      "category": "存储",
-      "midPx": 6.1936,
-      "markPx": 6.1986,
-      "oraclePx": 6.1986,
-      "funding": -0.0000415368,
-      "openInterest": 1897190.9999999986,
-      "prevDayPx": 5.9242
-    },
-    "UNITREE": {
-      "symbol": "UNITREE",
-      "category": "扩展观察",
-      "midPx": 108.185,
-      "markPx": 108.2,
-      "oraclePx": 108.2,
-      "funding": 0.00000625,
-      "openInterest": 244620.78,
-      "prevDayPx": 105.85
-    },
-    "SP500": {
-      "symbol": "SP500",
-      "category": "指数",
-      "midPx": 7204.65,
-      "markPx": 7205.4,
-      "oraclePx": 7205.8,
-      "funding": 0.00000625,
-      "openInterest": 64489.082,
-      "prevDayPx": 7217.4
-    },
-    "XYZ100": {
-      "symbol": "XYZ100",
-      "category": "指数",
-      "midPx": 26505.5,
-      "markPx": 26505,
-      "oraclePx": 26506,
-      "funding": 0.00000625,
-      "openInterest": 12369.8868,
-      "prevDayPx": 26445
     }
   },
   "history": [
@@ -29544,6 +29544,211 @@
           "funding": 0.0000056693,
           "openInterest": 12568.0604,
           "prevDayPx": 26511
+        }
+      ]
+    },
+    {
+      "observedAtUtc": "2026-12-11T10:00:15.883Z",
+      "assets": [
+        {
+          "symbol": "NVDA",
+          "category": "AI半导体",
+          "midPx": 126.035,
+          "markPx": 125.98,
+          "oraclePx": 125.92,
+          "funding": 0.0000106493,
+          "openInterest": 3310756.7219999996,
+          "prevDayPx": 132.82
+        },
+        {
+          "symbol": "AMD",
+          "category": "AI半导体",
+          "midPx": 407.635,
+          "markPx": 406.88,
+          "oraclePx": 406.87,
+          "funding": 0.0000189405,
+          "openInterest": 38764.722,
+          "prevDayPx": 426.53
+        },
+        {
+          "symbol": "MU",
+          "category": "存储",
+          "midPx": 718.435,
+          "markPx": 717.92,
+          "oraclePx": 717.84,
+          "funding": 0.000008409,
+          "openInterest": 180756.124,
+          "prevDayPx": 718.67
+        },
+        {
+          "symbol": "TSM",
+          "category": "晶圆代工",
+          "midPx": 322.485,
+          "markPx": 322.3,
+          "oraclePx": 322.3,
+          "funding": 0.00000625,
+          "openInterest": 35326.514,
+          "prevDayPx": 336.11
+        },
+        {
+          "symbol": "AVGO",
+          "category": "AI半导体",
+          "midPx": 321.995,
+          "markPx": 321.96,
+          "oraclePx": 321.87,
+          "funding": 0.00000625,
+          "openInterest": 18158.98,
+          "prevDayPx": 320.15
+        },
+        {
+          "symbol": "MSFT",
+          "category": "平台",
+          "midPx": 438.14,
+          "markPx": 438.03,
+          "oraclePx": 438.03,
+          "funding": 0.00000625,
+          "openInterest": 35507.266,
+          "prevDayPx": 453.92
+        },
+        {
+          "symbol": "AMZN",
+          "category": "平台",
+          "midPx": 248.375,
+          "markPx": 248.27,
+          "oraclePx": 248.22,
+          "funding": 0.00000625,
+          "openInterest": 108325.016,
+          "prevDayPx": 254.29
+        },
+        {
+          "symbol": "META",
+          "category": "平台",
+          "midPx": 639.615,
+          "markPx": 639.61,
+          "oraclePx": 639.87,
+          "funding": -0.000015347,
+          "openInterest": 60028.792,
+          "prevDayPx": 645.84
+        },
+        {
+          "symbol": "GOOGL",
+          "category": "平台",
+          "midPx": 268.83,
+          "markPx": 268.79,
+          "oraclePx": 268.66,
+          "funding": 0.00000625,
+          "openInterest": 746339.198,
+          "prevDayPx": 280.44
+        },
+        {
+          "symbol": "TSLA",
+          "category": "高波动",
+          "midPx": 344.04,
+          "markPx": 344.05,
+          "oraclePx": 344.15,
+          "funding": 0.0000016077,
+          "openInterest": 98553.124,
+          "prevDayPx": 350.07
+        },
+        {
+          "symbol": "SMSN",
+          "category": "存储",
+          "midPx": 134.85,
+          "markPx": 134.81,
+          "oraclePx": 134.55,
+          "funding": 0.0000984195,
+          "openInterest": 207764.994,
+          "prevDayPx": 140.88
+        },
+        {
+          "symbol": "SKHX",
+          "category": "存储",
+          "midPx": 894.205,
+          "markPx": 893.62,
+          "oraclePx": 891.07,
+          "funding": 0.000164273,
+          "openInterest": 185485.4779999999,
+          "prevDayPx": 948.65
+        },
+        {
+          "symbol": "SKHY",
+          "category": "存储",
+          "midPx": 123.925,
+          "markPx": 123.86,
+          "oraclePx": 123.86,
+          "funding": 0.00000625,
+          "openInterest": 433229.56,
+          "prevDayPx": 129.54
+        },
+        {
+          "symbol": "SNDK",
+          "category": "存储",
+          "midPx": 85.578,
+          "markPx": 85.54,
+          "oraclePx": 85.54,
+          "funding": 0.00000625,
+          "openInterest": 355003.732,
+          "prevDayPx": 90.214
+        },
+        {
+          "symbol": "DRAM",
+          "category": "存储",
+          "midPx": 39.374,
+          "markPx": 39.365,
+          "oraclePx": 39.365,
+          "funding": 0.00000625,
+          "openInterest": 1545364.4,
+          "prevDayPx": 40.892
+        },
+        {
+          "symbol": "KIOXIA",
+          "category": "存储",
+          "midPx": 55.201,
+          "markPx": 55.146,
+          "oraclePx": 54.912,
+          "funding": 0.0002585505,
+          "openInterest": 109567.298,
+          "prevDayPx": 58.906
+        },
+        {
+          "symbol": "CXMT",
+          "category": "存储",
+          "midPx": 5.9102,
+          "markPx": 5.9097,
+          "oraclePx": 5.8937,
+          "funding": 0.0001502628,
+          "openInterest": 1150801.4000000001,
+          "prevDayPx": 6.1159
+        },
+        {
+          "symbol": "UNITREE",
+          "category": "扩展观察",
+          "midPx": 111.04,
+          "markPx": 111.02,
+          "oraclePx": 110.81,
+          "funding": 0.0000947986,
+          "openInterest": 241678.24,
+          "prevDayPx": 108.61
+        },
+        {
+          "symbol": "SP500",
+          "category": "指数",
+          "midPx": 7013.7,
+          "markPx": 7013.5,
+          "oraclePx": 7015.4,
+          "funding": -0.0000044133,
+          "openInterest": 71730.27,
+          "prevDayPx": 7200.9
+        },
+        {
+          "symbol": "XYZ100",
+          "category": "指数",
+          "midPx": 25852.5,
+          "markPx": 25848,
+          "oraclePx": 25847,
+          "funding": 0.00000625,
+          "openInterest": 13132.8414,
+          "prevDayPx": 26532
         }
       ]
     }
