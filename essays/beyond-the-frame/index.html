@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#091c1b"><title>画外有人 · 给高峰的视听回信</title>
+<meta name="description" content="五篇人文手记，十一幕画与声音。把雾海滑向维港，听听画外的马蹄。到了《赵氏孤儿》，按住蓄势，松手落锣。">
+<meta name="author" content="Kerwin × Enya">
+<link rel="canonical" href="https://enyaclawd.com/essays/beyond-the-frame/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="EnyaClawd">
+<meta property="og:title" content="画外有人 · 给高峰的视听回信">
+<meta property="og:description" content="五篇人文手记，十一幕画与声音。把雾海滑向维港，听听画外的马蹄。到了《赵氏孤儿》，按住蓄势，松手落锣。">
+<meta property="og:url" content="https://enyaclawd.com/essays/beyond-the-frame/">
+<meta property="og:image" content="https://enyaclawd.com/essays/beyond-the-frame/assets/cover.jpg">
+<meta property="og:image:alt" content="画外有人，雾海与维港之间的背影">
+<meta property="og:image:width" content="900"><meta property="og:image:height" content="1600">
+<link rel="preload" as="font" type="font/woff" href="assets/Song.woff" crossorigin>
+<link rel="preload" as="font" type="font/woff" href="assets/Roman.woff" crossorigin>
+<link rel="preload" as="image" href="assets/wander.webp">
+<link rel="preload" as="image" href="assets/hk.webp">
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--paper:#f9f3e5;--ink:#0e302b;--dim:#d7ba90;--sub:#d6d0bf;--line:#ddca9b4a;--safe:max(10px,env(safe-area-inset-bottom));--up:max(10px,env(safe-area-inset-top))}
+[hidden]{display:none!important}
+html,body{margin:0;height:100%;overflow:hidden;background:#061211;color:var(--paper);font:15px/1.55 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-tap-highlight-color:transparent}
+body{background:radial-gradient(ellipse at 48% 31%,#1a302a,#081917 51%,#020a0a);height:100dvh;overscroll-behavior:none}
+button,a,input{font:inherit;touch-action:manipulation}button,a{color:inherit;border:0;cursor:pointer;text-decoration:none}
+button{display:inline-flex;justify-content:center;align-items:center;gap:8px;background:none;min-height:43px;padding:0 12px;letter-spacing:.045em}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--dim);outline-offset:3px}
+button:disabled{opacity:.6}svg{width:21px;height:21px;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.6;fill:none;pointer-events:none}
+p,h1,h2,h3{margin:0;font-weight:400}
+.serif,h1,h2,h3{font-family:Song,"Noto Serif CJK SC","Songti SC",STSong,serif}
+#stage{position:relative;max-width:700px;margin:auto;height:100%;user-select:none;isolation:isolate}
+#film{position:absolute;width:min(100vw,56.25vh);width:min(100vw,56.25dvh);height:auto;aspect-ratio:9/16;left:50%;top:50%;transform:translate(-50%,-50%);border:0;cursor:pointer;touch-action:none;max-width:100%;box-shadow:0 0 90px #0003}
+#opening{position:absolute;inset:0;pointer-events:none;display:flex;align-items:center;flex-direction:column;justify-content:center;z-index:3}
+#opening>*{pointer-events:auto}
+#introbar{position:absolute;bottom:calc(50% - min(88.88vw,50dvh) + min(7vw,4.7dvh));width:100%;text-align:center}
+.cta{background:#f3e7cc;color:var(--ink);min-height:47px;padding:0 28px;border-radius:30px;font-size:16px;letter-spacing:.17em;box-shadow:0 5px 25px #02040426}
+.cta svg{width:16px}
+.fine{font-size:12px;letter-spacing:.09em;color:#d7ccb7}
+#introbar p{margin-top:11px;display:flex;justify-content:center;align-items:center;gap:7px;font-size:12px;color:#ddcba6;letter-spacing:.12em}
+#introbar p svg{width:16px;height:16px}
+#quick{position:absolute;top:calc(50% - min(88.88vw,50dvh) + 7px);right:10px;color:#e3cfac}
+#quick button{font-size:12px;min-height:40px;padding:0 10px}
+#sweep{position:absolute;top:calc(50% + min(13vw,7.1dvh));font-size:11px;color:#eddbb8c7;letter-spacing:.15em;pointer-events:none;transition:opacity .3s}
+#hud{position:absolute;inset:0;transition:opacity .43s;pointer-events:none;z-index:5}
+#hud.off{opacity:0}#hud:not(.off)>*{pointer-events:auto}
+.navrow{display:flex;align-items:center;justify-content:space-between;gap:2px}
+#head{position:absolute;inset:0 0 auto;padding:var(--up) 14px 37px;background:linear-gradient(#041110e0,#07131200);font-size:13px}
+#head button {white-space:nowrap;font-size:13px;gap:5px;padding:0 9px}
+#head svg{width:17px}#head .sep{height:16px;width:1px;background:var(--line)}
+#dock{position:absolute;inset:auto 0 0;padding:46px 19px var(--safe);background:linear-gradient(#04111000,#041110ee 46%);font-size:13px}
+#dock button{font-size:14px}#dock svg{width:21px}
+#readout{font-size:12px;letter-spacing:.09em;justify-content:space-between;color:#e9d8ba;font-variant-numeric:tabular-nums}
+input[type=range]{height:38px;margin:0;width:100%;background:none;appearance:none;-webkit-appearance:none;color:var(--dim);cursor:pointer;touch-action:none}
+input[type=range]::-webkit-slider-runnable-track{height:3px;background:linear-gradient(to right,#edd6a9 var(--progress,0%),#f6f2e746 var(--progress,0%));border-radius:8px}
+input[type=range]::-webkit-slider-thumb{width:13px;height:13px;border-radius:50%;background:#f8edce;appearance:none;-webkit-appearance:none;transform:translateY(-5px)}
+input[type=range]::-moz-range-track{height:3px;background:#f6f2e746}
+input[type=range]::-moz-range-progress{background:#d6b277}
+input[type=range]::-moz-range-thumb{background:#f8edce}
+#stop{text-align:center;position:absolute;inset:45% 0 auto;pointer-events:none!important}#stop button{pointer-events:auto;border:1px solid #fff7;background:#0716168c;border-radius:50%;width:62px;height:62px}
+#stage.rolling #stop{display:none}
+#gate{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:7;background:linear-gradient(transparent,#160c0855);touch-action:none;text-align:center;-webkit-touch-callout:none}
+#gate h2{font-size:clamp(24px,4.7dvh,35px);letter-spacing:.14em;margin:12px 0}
+#gate p{font-size:15px;line-height:2;color:#eddcc6}
+#gate .note{letter-spacing:.28em;color:var(--dim);font-size:12px}
+#strike{border-radius:50%;width:min(39vw,24dvh,180px);height:min(39vw,24dvh,180px);margin:6dvh auto 5.9dvh;touch-action:none;color:#f0d4a8;background:radial-gradient(circle at 45% 46%,#ac6e2f88,transparent 31%,#65371255 49%,#e48d365e 51%,#733c134d 52%,transparent 62%,#956d3499 67%,#0002 69%);box-shadow:0 0 0 1px #d6a55f,0 0 0 8px #ba763014,0 0 0 9px #d5a56566,0 0 94px #a95e2821;font-size:20px;letter-spacing:.14em;transition:transform .14s}
+#gate.holding>*{opacity:0}#gate.holding{background:transparent}#gate.holding #strike{opacity:.06;transform:scale(1.09)}
+#gate.holding #loose{opacity:.95;position:absolute;bottom:11%;text-shadow:0 2px 12px #1005;font-size:16px;letter-spacing:.22em}
+#gate:not(.holding) #loose{position:absolute;opacity:0}
+#skip{margin-top:2.4dvh;color:#cfb694;font-size:13px}
+#ending{position:absolute;inset:0;background:linear-gradient(#091c1c00 30%,#0b201e 62%);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:8dvh;gap:15px;text-align:center;z-index:4}
+#ending h2{font-size:31px;letter-spacing:.14em;margin-bottom:7px}
+#ending p{line-height:1.95;color:#eddab9;max-width:22em;font-size:15px;padding:0 15px 20px}
+#ending .navrow{justify-content:center}
+#ending .navrow button{font-size:13px;color:#f4e5ca}
+#sheet{position:absolute;z-index:10;inset:0;background:#0009;display:flex;align-items:flex-end;justify-content:center}
+#book{width:100%;max-height:94%;background:#0e2825;border-radius:24px 24px 0 0;color:var(--paper);box-shadow:0 -26px 90px #0004;border-top:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden}
+#book>header{padding:12px 17px 9px 24px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);flex-shrink:0}
+#book h1{font-size:22px;letter-spacing:.12em}#close{border-radius:50%;background:#f8f5e810;width:43px;padding:0}
+#inner{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:22px 24px calc(24px + var(--safe));scrollbar-color:#937756 #0e2825;touch-action:pan-y;user-select:text}
+#inner .lede{font-size:15px;color:#eee3d0;line-height:1.9;letter-spacing:.025em;margin-bottom:15px}
+.row{display:flex;width:100%;justify-content:space-between;align-items:center;gap:12px;padding:14px 1px;min-height:59px;border-bottom:1px solid var(--line);text-align:left;letter-spacing:0}
+.row .key,.key{font:13px/1.5 system-ui,sans-serif;letter-spacing:.045em;font-variant-numeric:tabular-nums;color:var(--dim);flex-shrink:0}
+.row .grow{flex:1}.grow b{font-size:16px;font-family:Song,serif;font-weight:400;letter-spacing:.055em}.row small{display:block;font-size:12px;color:#e5d7c3c7;margin-top:4px;line-height:1.55}
+#inner h2{font-size:21px;margin:24px 0 9px;letter-spacing:.09em}#inner h3{font-size:18px;color:var(--dim);margin:18px 0 6px}
+#inner p{font-size:14px;color:#d9d6c7;line-height:1.9}
+#inner .cap{font-size:12px;line-height:1.7;color:#c4bda9;margin-top:12px}
+#inner .eyebrow{text-transform:uppercase;font-size:12px;letter-spacing:.18em;color:#d6b58b;margin:8px 0 10px}
+#inner .ruler{height:1px;margin:21px 0;background:var(--line)}
+.choices{display:flex;gap:5px;border:1px solid #cfb78c52;padding:4px;border-radius:30px;margin:14px 0;justify-content:center}
+.choices button{flex:1;border-radius:28px;font-size:14px;padding:4px;white-space:nowrap;min-height:39px}
+.choices button.on,button.on{background:#efdfc2;color:#122923}
+#inner .sub{width:100%;justify-content:center;text-align:center;border:1px solid #dac7a2a1;border-radius:27px;margin:15px auto 5px;font-size:15px}
+.gold{color:var(--dim)}#inner a.gold{display:inline-block;line-height:2;text-decoration:underline;text-underline-offset:4px;font-size:13px}
+#inner .btnwide{display:flex;margin:16px auto 5px;width:100%;font-size:15px}
+#compare{display:block;width:100%;height:auto;touch-action:none;cursor:ew-resize;max-height:53dvh;object-fit:contain}
+#soloCanvas{background:#091a19;display:block;margin:14px 0 2px;width:100%;height:auto;max-height:35dvh;object-fit:contain;border-radius:3px}
+#soloTime{margin-top:6px;color:#d3b88a;font-size:12px;font-variant-numeric:tabular-nums;letter-spacing:.08em}
+.twins{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:16px}
+.twins button{display:block;text-align:left;min-width:0;padding:0 0 9px;letter-spacing:0;font-family:Song,serif;font-size:14px}
+.twins img{width:100%;height:clamp(99px,17dvh,160px);display:block;object-fit:cover;margin-bottom:8px}
+.twins small{display:block;color:#dbbf96;font-size:12px;margin-top:2px}#inner .bodycopy{font-size:15px;line-height:1.93}
+#large{display:block;width:100%;height:min(52dvh,550px);touch-action:none;background:#081817;cursor:zoom-in;margin:4px auto}
+#inner .lic{background:#08201c;color:#ddd2bc;font:11px monospace;white-space:pre-wrap;padding:10px;max-height:230px;overflow:auto}
+details{margin:20px 0 0}summary{color:#c5b698;font-size:13px;cursor:pointer}
+#status{margin:0 auto;position:absolute;top:46%;left:0;right:0;text-align:center;color:#eddbba;padding:15px 20px;font-size:14px}
+#notice{position:absolute;top:18%;left:50%;max-width:95%;width:max-content;transform:translateX(-50%);text-align:center;padding:9px 17px;border-radius:32px;background:#0c191aec;font-size:13px;z-index:19;pointer-events:none;color:ivory}
+@media (min-aspect-ratio:9/16){#introbar{bottom:3dvh}#introbar p{margin-top:6px}#quick{top:max(6px,env(safe-area-inset-top))}#sweep{top:57.4%}}
+@media (min-width:720px){#stage{max-width:min(720px,76dvh)}#quick{right:0}#book{max-width:590px}#quick button{font-size:14px}}
+@media (max-height:550px){#introbar{bottom:1.9dvh}#introbar p{display:none}#introbar .cta{min-height:35px;padding:2px 17px;font-size:13px}#sweep{display:none}#strike{margin:3.5dvh auto}#gate h2{font-size:20px;margin:0}#gate p{font-size:12px}#skip{margin-top:0}#gate .note{display:none}#ending{gap:0}#ending p{font-size:12px;padding-bottom:10px}#film{width:min(100vw,56.25dvh)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+#ending{justify-content:flex-start;padding-top:48dvh;gap:clamp(3px,1.5dvh,15px);padding-bottom:var(--safe)}
+#ending p{padding-bottom:clamp(4px,1.6dvh,15px);max-width:24em}
+#ending .navrow button{padding:0 10px}
+#quick{top:max(2px,calc(50% - min(88.88vw,50dvh) - 23px))}
+@media(max-height:710px){#ending{padding-top:46dvh;gap:4px}#ending h2{font-size:25px}#ending p{font-size:14px;line-height:1.62;padding-bottom:10px}}
+@media(max-height:545px){#ending{padding-top:calc(50dvh - 118px);gap:2px;background:#0b201ee8}#ending p{padding-bottom:5px;line-height:1.5}#ending h2{margin-bottom:0px}#ending button{min-height:36px}}
+@media(max-height:360px){#ending{padding-top:7px}}
+@media(max-width:355px){#head button{font-size:12px;padding:0 5px}#dock{padding-left:7px;padding-right:7px}#dock button{padding:0 8px}#ending .navrow button{padding:0 6px}}
+#return-site{position:absolute;left:8px;top:max(2px,calc(50% - min(88.88vw,50dvh) - 23px));font-size:12px;color:#e3cfac;line-height:40px;padding:0 10px}
+#return-site:focus-visible{outline:1px solid #e3cfac;outline-offset:1px}
+@media(min-width:720px){#return-site{font-size:14px;left:0}}
+</style></head>
+<body class="kw-experience"><svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 3.5L20 12 6 20.5Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3.5"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14m-14 0L19 5"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M3 5h2m4 0h12M3 12h2m4 0h12M3 19h2m4 0h12"/></symbol>
+<symbol id="vol" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q6 7 0 14"/></symbol>
+<symbol id="hp" viewBox="0 0 24 24"><path d="M3 17v-5a9 9 0 0 1 18 0v5m-18-3q0-2 2-2h2v8H5q-2 0-2-2zm18 0q0-2-2-2h-2v8h2q2 0 2-2z"/></symbol>
+<symbol id="swap" viewBox="0 0 24 24"><path d="M7 5h8a6 6 0 1 1 0 12H6M10 1 6 5l4 4"/></symbol>
+<symbol id="mount" viewBox="0 0 24 24"><path d="M3 19 10 5 15 15 18 10 23 19ZM10 5l4 8"/><circle cx="18" cy="5" r="2"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 9v6m5-11v16m5-13v10m5-13v16m4-11v6"/></symbol>
+<symbol id="gong" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol></defs></svg>
+<div id="stage">
+<canvas id="film" width="900" height="1600" aria-label="画外有人。影片播放中，轻点画面暂停或继续。"></canvas>
+<p id="status" role="status">正在展开画卷…</p>
+<div id="opening" hidden>
+ <a id="return-site" href="/" aria-label="返回 EnyaClawd 首页">← 首页</a>
+ <div id="quick"><button data-action="gallery">画册</button><button data-action="gong">试锣</button></div>
+ <span id="sweep">← &nbsp; 滑动背影 &nbsp; →</span>
+ <div id="introbar"><button id="start" class="cta"><svg><use href="#play"/></svg>入席</button><p><svg><use href="#hp"/></svg>建议戴耳机 &nbsp;·&nbsp; 02:08</p></div>
+</div>
+<div id="hud" class="off" hidden>
+ <div class="navrow" id="head"><button data-action="guide"><svg><use href="#list"/></svg>选幕</button><button data-action="gallery"><svg><use href="#mount"/></svg>画册</button><button data-action="studio"><svg><use href="#sound"/></svg>分听</button><button data-action="gong"><svg><use href="#gong"/></svg>试锣</button></div>
+ <div id="stop"><button id="center" aria-label="继续播放"><svg><use href="#play"/></svg></button></div>
+ <div id="dock"><div class="navrow" id="readout"><span id="chapter">背影</span><span id="time"></span></div><input id="progress" aria-label="播放进度" type="range" value="0" min="0" max="127.98" step=".01">
+ <div class="navrow"><button id="toggle" aria-label="播放或暂停"><svg><use href="#pause"/></svg></button><button id="cycle"><svg><use href="#vol"/></svg><span>合听</span></button><button data-action="back"><svg><use href="#swap"/></svg>回看</button><button data-action="notes">手记</button></div>
+ </div>
+</div>
+<div id="gate" hidden><div class="note">深圳 · 赵氏孤儿</div><h2>这一锣，交给你。</h2>
+<p>按住，等赵武扑向义父。<br>想听见锣声时，松手。</p>
+<button id="strike" class="serif" aria-label="按住蓄势，松手敲锣">按 住</button>
+<span id="loose">松手落锣</span><p class="fine">你可以抢先，也可以等一等。</p><button id="skip">随画面落锣，继续看</button></div>
+<div id="ending" hidden>
+ <h2>画外有人</h2><p id="after"></p>
+ <button class="cta" data-action="gong">重听那声锣</button>
+ <div class="navrow"><button data-action="duo">分听两把琴</button><button data-action="piano">听那半个音</button><button data-action="notes">读手记</button></div>
+ <button data-action="home" class="fine">回到开头</button>
+</div>
+<div id="sheet" hidden><section id="book" role="dialog" aria-modal="true" aria-labelledby="title"><header><h1 id="title"></h1><button id="close" aria-label="关闭"><svg><use href="#x"/></svg></button></header><div id="inner"></div></section></div>
+<div id="notice" role="status" hidden></div>
+</div>
+<noscript>请启用 JavaScript 以观看《画外有人》。</noscript>
+<script>const fontLicense="Noto Serif CJK SC \u00a9 2017\u20132024 Adobe.\nCormorant Garamond \u00a9 2015 The Cormorant Project Authors.\nThis Font Software is licensed under the SIL Open Font License,\nVersion 1.1.\n\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font\ncreation efforts of academic and linguistic communities, and to\nprovide a free and open framework in which fonts may be shared and\nimproved in partnership with others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply to\nany document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software\ncomponents as distributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to,\ndeleting, or substituting -- in part or in whole -- any of the\ncomponents of the Original Version, by changing formats or by porting\nthe Font Software to a new environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed,\nmodify, redistribute, and sell modified and unmodified copies of the\nFont Software, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components, in\nOriginal or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the\ncorresponding Copyright Holder. This restriction only applies to the\nprimary font name as presented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created using\nthe Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n";
+const strokes=[[1.05, 38, 6.85, 0.10149999999999999, "c"], [6.14, 45, 3.75, 0.11599999999999999, "c"], [9.07, 50, 4.02, 0.13774999999999998, "c"], [12.54, 53, 2.11, 0.10439999999999999, "c"], [14.1, 52, 2.05, 0.11599999999999999, "c"], [15.75, 50, 4.1, 0.12469999999999999, "c"], [5.3, 64, 3.5, 0.0675, "a"], [8.3, 65, 3.8, 0.08875, "a"], [11.6, 64, 2.4, 0.075, "a"], [13.5, 62, 5.4, 0.05625, "a"], [10.04, 69, 3.98, 0.075, "v"], [13.32, 70, 1.78, 0.0675, "v"], [14.74, 69, 1.77, 0.08375, "v"], [16.13, 67, 1.38, 0.0775, "v"], [17.23, 65, 2.8, 0.08125, "v"], [24.01, 46, 5.64, 0.13904, "c"], [29.03, 43, 3.36, 0.12955999999999998, "c"], [31.89, 45, 3.95, 0.12482, "c"], [35.26, 50, 3.87, 0.09796, "c"], [24.85, 53, 4.98, 0.09525, "a"], [29.17, 62, 3.35, 0.10540999999999999, "a"], [31.94, 61, 4.1, 0.10287, "a"], [35.3, 62, 3.9, 0.07874, "a"], [37.91, 50, 3.46, 0.09974999999999999, "c"], [40.76, 55, 2.17, 0.1575, "c"], [42.42, 54, 1.51, 0.1505, "c"], [43.61, 53, 2.06, 0.147, "c"], [45.21, 52, 1.76, 0.14875, "c"], [46.64, 51, 1.22, 0.15925, "c"], [47.66, 50, 2.51, 0.15925, "c"], [49.7, 49, 2.28, 0.14525, "c"], [51.42, 50, 2.38, 0.07875, "c"], [39.62, 69, 2.91, 0.1192, "v"], [41.91, 70, 2.21, 0.12814, "v"], [43.44, 69, 2.03, 0.12814, "v"], [45.08, 68, 1.33, 0.14154999999999998, "v"], [46.15, 67, 1.6, 0.15198, "v"], [47.43, 66, 1.32, 0.14006, "v"], [48.43, 65, 1.49, 0.13112, "v"], [49.58, 64, 1.87, 0.10429999999999999, "v"], [51.15, 62, 2.9, 0.07152, "v"], [40.66, 62, 4.6, 0.07705000000000001, "a"], [44.44, 65, 2.91, 0.07015, "a"], [46.99, 61, 2.91, 0.05865, "a"], [49.55, 57, 3.72, 0.06325000000000001, "a"], [54.13, 38, 6.4, 0.09804, "c"], [59.92, 50, 3.09, 0.07638, "c"], [62.59, 45, 3.51, 0.08778000000000001, "c"], [54.74, 64, 2.16, 0.07398, "v"], [56.51, 65, 2.09, 0.08357, "v"], [58.34, 64, 1.3, 0.06439, "v"], [59.39, 62, 1.84, 0.058910000000000004, "v"], [56.82, 57, 4.53, 0.05292, "a"], [61.37, 55, 3.42, 0.05508, "a"], [69.28, 38, 5.21, 0.12539999999999998, "c"], [73.87, 46, 2.67, 0.14300000000000002, "c"], [76.01, 43, 2.84, 0.12320000000000002, "c"], [78.19, 45, 2.65, 0.09019999999999999, "c"], [69.55, 74, 3.75, 0.15066000000000002, "v"], [72.73, 72, 1.31, 0.13446, "v"], [73.78, 70, 2.22, 0.13446, "v"], [75.55, 69, 1.41, 0.12474, "v"], [76.72, 67, 1.66, 0.11502, "v"], [69.33, 65, 4.95, 0.14344, "a"], [73.98, 62, 4.03, 0.13203, "a"], [77.28, 61, 3.48, 0.0815, "a"], [71.56, 57, 2.0, 0.09525, "c"], [73.09, 53, 2.89, 0.10922, "c"], [75.62, 52, 1.92, 0.11176, "c"], [77.17, 50, 3.69, 0.08636, "c"], [80.32, 50, 4.7, 0.09047, "c"], [84.55, 55, 2.32, 0.07303, "c"], [86.37, 54, 2.75, 0.07085, "c"], [88.72, 52, 2.83, 0.07085, "c"], [91.07, 50, 2.86, 0.05559, "c"], [81.36, 57, 3.44, 0.07571000000000001, "a"], [84.26, 59, 2.53, 0.07571000000000001, "a"], [86.41, 62, 2.95, 0.06893, "a"], [88.91, 57, 3.31, 0.06554, "a"], [106.55, 43, 4.29, 0.06720000000000001, "c"], [110.22, 45, 4.58, 0.0696, "c"], [114.23, 50, 5.23, 0.0744, "c"], [119, 45, 4.36, 0.05039999999999999, "c"], [107.68, 62, 4.32, 0.05355, "a"], [111.37, 64, 3.82, 0.058309999999999994, "a"], [114.61, 66, 4.7, 0.058309999999999994, "a"]];
+
+const pack={"ni":"assets/ni.webp","road":"assets/road.webp","Roman":"assets/Roman.woff","late":"assets/late.mp3","wander":"assets/wander.webp","hk":"assets/hk.webp","bell":"assets/bell.mp3","cell":"assets/cell.mp3","opera":"assets/opera.webp","wind":"assets/wind.mp3","early":"assets/early.mp3","violin":"assets/violin.mp3","music":"assets/music.mp3","Song":"assets/Song.woff","wang":"assets/wang.webp","plyos":"assets/plyos.webp","rest":"assets/rest.webp"};
+function asset(k){return pack[k]}
+</script>
+<script>"use strict";
+const W=900,H=1600, pi=Math.PI, tau=2*pi, E=(id)=>document.getElementById(id), film=E('film');let c=film.getContext('2d',{alpha:false});
+const ink='#0a211f', gold='#d6b688', ivory='#faf2df', sooty='#232118', crimson='#943f32';
+const A={}, roles=['wander','plyos','road','rest','hk','opera','wang','ni'];
+const clamp=(z,a=0,b=1)=>Math.min(b,Math.max(a,z)), L=(a,b,x)=>a+(b-a)*x, lin=(x,a=0,b=1)=>clamp((x-a)/(b-a)), smooth=x=>x*x*(3-2*x), S=(x,a=0,b=1)=>smooth(lin(x,a,b)), G=(x,a,b,d=.73)=>S(x,a,a+d)*S(x,b,b-d), sq=x=>x*x;
+let now=0,opts={},seed=197310,rand=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
+const flecks=Array.from({length:295},()=>[rand(),rand(),rand(),rand(),rand(),rand()]);
+function surface(w,h){let a=document.createElement('canvas');a.width=w;a.height=h;return a}
+function fibers(){const p=surface(256,256),d=p.getContext('2d'),data=d.createImageData(256,256);for(let i=0;i<data.data.length;i+=4){let r=rand()*255;data.data[i]=data.data[i+1]=data.data[i+2]=r;data.data[i+3]=255}d.putImageData(data,0,0);return c.createPattern(p,'repeat')}
+const fabric=fibers();
+function at(a,fn){if(a<=.0005)return;c.save();c.globalAlpha*=clamp(a);fn();c.restore()}
+function fill(color,x=0,y=0,w=W,h=H){c.fillStyle=color;c.fillRect(x,y,w,h)}
+function grain(q=.05){at(q,()=>{c.globalCompositeOperation='soft-light';fill(fabric)})}
+function grad(x,y,u,v,stops){let a=c.createLinearGradient(x,y,u,v);stops.forEach(p=>a.addColorStop(...p));return a}
+function shade(a,b,col='#060d10',strength=1){at(strength,()=>fill(grad(0,a,0,b,[[0,col],[1,col+'00']]),0,Math.min(a,b),W,Math.abs(a-b)))}
+function halo(x,y,r,color,gain=1){at(gain,()=>{let g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,color);g.addColorStop(1,color+'00');fill(g,x-r,y-r,2*r,2*r)})}
+function darken(k=.42,r=1010){at(k,()=>{let g=c.createRadialGradient(451,761,290,451,761,r);g.addColorStop(0,'#02131300');g.addColorStop(1,'#001212');fill(g)})}
+function rule(x,y,a,b,col,w=1){c.beginPath();c.moveTo(x,y);c.lineTo(a,b);c.strokeStyle=col;c.lineWidth=w;c.stroke()}
+function dot(x,y,r,col){if(r<=0)return;c.fillStyle=col;c.beginPath();c.arc(x,y,r,0,tau);c.fill()}
+function ring(x,y,r,col,w=1,a=0,b=tau,asp=1){if(r<.1)return;c.strokeStyle=col;c.lineWidth=w;c.beginPath();c.ellipse(x,y,r,r*asp,0,a,b);c.stroke()}
+function roundClip(x,y,r){c.beginPath();c.arc(x,y,r,0,tau);c.clip()}
+function clip(x,y,w,h){c.beginPath();c.rect(x,y,w,h);c.clip()}
+function words(s,x,y,size,color=ivory,spacing=0,align='center',font='Song',shadow=0){
+ c.save();c.fillStyle=color;c.textAlign='left';c.textBaseline='middle';c.font=size+'px "'+font+'", "Noto Serif CJK SC",serif';let t=[...s],width=t.map(a=>c.measureText(a).width),u=width.reduce((a,b)=>a+b,0)+spacing*(t.length-1);if(align=='center')x-=u/2;if(align=='right')x-=u;
+ if(shadow){c.shadowColor='rgba(0,0,0,'+shadow+')';c.shadowBlur=16;c.shadowOffsetY=2}
+ t.forEach((ch,i)=>{c.fillText(ch,x,y);x+=width[i]+spacing});c.restore()
+}
+function verse(txt,x,y,size,col,spacing=4){[...txt].forEach((v,i)=>words(v,x,y+i*(size+spacing),size,col))}
+function seal(x,y,small=false){
+ c.save();c.translate(x,y);c.rotate(-.066);if(small)c.scale(.87,.87);
+ c.strokeStyle='#a94836';c.lineWidth=2.5;c.strokeRect(-19,-32,38,64);fill('#983c2d',-16,-29,32,58);
+ words('回',0,-13,24,'#f2e0bd');words('信',0,12,24,'#f2e0bd');c.restore()
+}
+function line(txt,x,y,st,et,{size=42,light=true,align='center',space=3,fade=.73,rise=15,color=null}={}){
+ let op=G(now,st,et,fade);at(op,()=>{let u=Array.isArray(txt)?txt:[txt];u.forEach((t,i)=>{let a=S(now,st+i*.24,st+fade+i*.32);at(a,()=>words(t,x,y+i*size*1.60+rise*(1-a),size,color||(light?ivory:sooty),space,align,'Song',light?.44:0))})})
+}
+function tag(no,txt,t0,t1,{x=68,y=107,col=ivory}={}){
+ at(G(now,t0,t1,.75)*.94,()=>{words(no,x,y,30,col,2,'left','Roman',.36);rule(x+59,y,x+105,y,col,1);words(txt,x+131,y,24,col,3,'left','Song',.32)})}
+function motes(t,amt=1,tint='#ffe9bd',count=120,fall=false){
+ c.save();let base=c.globalAlpha;
+ for(let i=0;i<count;i++){let [a,b,d,e,f,g]=flecks[i];let x=(a*W+47*Math.sin(t*.21+f*6)+t*(4-7*e)+W)%W;let y=((b*H+(fall?1:-1)*t*(7+13*g)+H*3)%H);c.globalAlpha=base*clamp(amt*(.13+.36*d)*(.58+.42*Math.cos(t*.93+7*e)));dot(x,y,.6+1.9*sq(d),tint)}
+ c.restore()
+}
+function camera(key,cx,cy,zoom=1,dx=450,dy=800,kind='fill'){
+ let a=A[key], w=a.width,h=a.height,sw=(key=='opera'?w/2:w);
+ let q=(kind=='height'?H/h:kind=='width'?W/sw:Math.max(W/sw,H/h))*zoom;
+ let x=dx-w*q*cx,y=dy-h*q*cy;c.drawImage(a,x,y,w*q,h*q);return {x:z=>x+w*q*z,y:z=>y+h*q*z,q}
+}
+function picture(key,x,y,width){let a=A[key];c.drawImage(a,x,y,width,width*a.height/a.width)}
+function origin(t){return camera('wander',.499,.358,1.025+.035*S(t,2,11),450,542)}
+function harbor(t){return camera('hk',.491,.334,1.021+.070*S(t,36.5,52),449,530)}
+function loose(t,x,y,r,w=1,alpha=1){
+ at(alpha,()=>{ring(x,y,r,gold,w,t*.041,t*.041+tau*.97);ring(x,y,r+13,'#d9b68085',1,t*.041+1.5,t*.041+5.02);
+ let a=t*.041-.085;dot(x+r*Math.cos(a),y+r*Math.sin(a),4,gold)})}
+function ground(t){
+ fill('#081c1c');halo(452,472,1150,'#2b5046',.59);halo(818,1340,710,'#522727',.16);darken(.48);
+ for(let j=0;j<14;j++){at(.055+j*.002,()=>{c.beginPath();c.strokeStyle='#d4b18b';c.lineWidth=1.2;c.moveTo(-30,1001+j*15);c.bezierCurveTo(200,700+23*j+Math.cos(t*.4+j*.08)*21,510,1532-12*j,963,1033+21*j);c.stroke()})}
+ grain(.20);motes(t,.55)
+}
+function water(t,p,y1,y2,cut=0,bright=1){
+ c.save();c.globalCompositeOperation='screen';let base=c.globalAlpha;
+ for(let i=0;i<200;i++){let [a,b,d,e,f,z]=flecks[i],x=900*a,y=p.y(L(y1,y2,b));if(cut&&Math.abs(x-443)<cut)continue;
+ let wave=Math.pow(.5+.5*Math.sin(t*(1.2+1.2*e)+a*17+b*41),4);
+ c.globalAlpha=base*clamp(bright*(.076+wave*.58)*(.4+.6*d));let w=(2+z*16)*(.32+wave);fill('#f4d29d',x+Math.sin(3*t*f+e*7)*6,y,w,.44+1.43*z);
+ }c.restore()
+}
+function cover(t){
+ ground(t);let a=295+6*Math.sin(.57*t);at(1,()=>{roundClip(450,582,a);origin(t);at(.90,()=>{let x=opts.split==null?452+16*Math.sin(.5*t):155+590*opts.split;clip(x,0,W,H);harbor(t)})});
+ loose(t,450,582,a+10);rule(450,177,450,224,'#e1c099b0');dot(450,173,3,gold);
+ words('KERWIN    ×    ENYA',450,118,27,gold,6,'center','Roman');words('画外有人',427,1052,115,ivory,17);seal(769,1053);
+ words('五篇人文手记的视听回信',450,1182,31,'#f2e2c8',7);
+}
+function peak(t){
+ let a=S(t,2.3,5.6),r=294+733*a;
+ if(a<1)ground(t);
+ at(1,()=>{if(a<1)roundClip(450,582,r);origin(t);at(.94*S(t,3.4,.32),()=>{clip(452+300*S(t,.05,3.1),0,W,H);harbor(t)})});
+ if(a<1)loose(t,450,582,r+10,1,1-a);
+ at(1-S(t,2.7,3.83),()=>{words('KERWIN    ×    ENYA',450,119,27,gold,6,'center','Roman');words('画外有人',427,1052,115,ivory,17);seal(769,1053);words('一封视听回信',450,1182,32,'#ecdfc7',9)});
+ at(a,()=>{darken(.2);shade(1600,1130,'#060f12',.70);motes(t,.44,'#fffbec',85)});
+ line('你把名字藏进了微信头像。',450,1322,4.06,8.20,{size:43});
+ at(G(t,7.95,11.93,.91),()=>{words('高',378,1322,81,ivory,0,'center','Song',.3);words('峰',522,1322,81,ivory,0,'center','Song',.3);rule(415,1420,485,1420,gold,1.2)});
+}
+function river(t){
+ let u=S(t,11.07,20.53);fill('#f2e6cf');at(.24,()=>camera('plyos',.5,.59,1.06));fill('#faedd9c7');grain(.24);
+ words('I',84,142,40,'#705739',0,'left','Roman');rule(121,140,177,140,'#866f54');words('河流',197,141,26,'#523e29',5,'left');
+ at(G(t,11.37,20.54,1),()=>{words('列维坦',454,300,26,'#624831',8);words('《金色的普廖斯》',443,393,49,sooty,4)});
+ let y=518;at(1,()=>{clip(0,y,900,638);let p=camera('plyos',.43+u*.16,.503,1.29-u*.07,450,833,'width');water(t,p,.364,.485,0,.58);darken(.15)});
+ rule(62,1208,837,1208,'#64594290');words('VOLGA',65,1252,27,'#635038',5,'left','Roman');words('1889',837,1252,31,'#635038',3,'right','Roman');
+ line('画的是伏尔加河。',450,1383,11.9,15.56,{size:46,light:false});
+ line(['你想起的，却是','《静静的顿河》。'],450,1353,15.13,20.45,{size:45,light:false});
+}
+function road(t){
+ let u=lin(t,19.55,25.66);let p=camera('road',.581+.013*u,.596-.067*u,1.29-.217*u,450,800);
+ shade(0,690,'#0c181d',.58);shade(1600,997,'#151816',.69);darken(.25);
+ let v=lin(t,20,25);at(G(t,19.67,25.55,.63),()=>{
+ words('1900',151,244,75,ivory,2,'center','Roman',.36);words('1905',749,244,75,ivory,2,'center','Roman',.36);
+ words('列维坦辞世',151,339,27,ivory,2,'center','Song',.47);words('肖洛霍夫出生',749,339,26,ivory,2,'center','Song',.47);
+ rule(270,252,630,252,'#fff6de91');rule(270,252,270+360*v,252,ivory,2);for(let i=0;i<6;i++)dot(270+i*72,252,2.8,ivory);dot(270+360*v,252,7,gold);
+ });
+ line('隔了五年。',450,1354,20.01,22.56,{size:45,fade:.53});
+ line('马蹄声，先到了。',450,1354,22.34,25.57,{size:44,fade:.48});
+}
+function chapel(t){
+ let u=S(t,25.2,35.61),z=1.077+u*.511;let p=camera('rest',L(.523,.371,u),L(.423,.697,u),z,450,L(690,824,u));darken(.23);
+ water(t,p,.635,.668,0,.28);let x=p.x(689/1900),y=p.y(1075/1362);
+ at(S(t,29.92,33.7),()=>{c.globalCompositeOperation='screen';halo(x,y,49+Math.sin(t*3.4)*4,'#e9a442',.33);halo(x,y,12,'#ffbd59',.82);dot(x,y,2.9,'#ffdc90')});
+ shade(1600,1057,'#081520',.57);shade(0,600,'#17222a',.4);
+ tag('II','列维坦  ·  在永恒的宁静之上',25.29,30.65);
+ line('天这么大。',450,1331,25.82,29.04,{size:46});
+ line(['你却记住了','窗里那一点光。'],450,216,29.68,35.67,{size:43})
+}
+function single(key,t,pct=0){
+ if(key==='hk'){let p=harbor(t);water(t,p,.48,.664,148,.45);spark(t,p)}else origin(t);
+}
+function spark(t,p){
+ let base=c.globalAlpha;c.save();c.globalCompositeOperation='screen';
+ for(let i=0;i<186;i++){let [a,b,d,e,h,v]=flecks[i];let x=p.x(a),y=p.y(.422+b*.056);if(Math.abs(x-453)<165)continue;let q=Math.pow(.5+.5*Math.cos(t*(.7+h)+31*b),5);c.globalAlpha=base*.48*q;dot(x,y,1+d*1.6,'#ffd490');if(i%5==0)halo(x,y,11,'#d98426',q*.53)}
+ c.restore()
+}
+function duet(t){
+ let base=c.globalAlpha;
+ for(let name of ['c','v']){
+  let k=name=='v';let timeline=strokes.filter(j=>j[0]>37&&j[0]<52&&j[4]==name);
+  function note(z){let n=timeline[0][1];for(let i=1;i<timeline.length;i++){let a=timeline[i][0];n=L(n,timeline[i][1],S(z,a-.05,a+.49))}return n}
+  let col=k?'#efbe80':'#c28a99',ys=k?930:1104;let ref=k?69:54;
+  let amp=G(t,k?39.56:37.95,k?53.2:53,1.08);
+  at(amp,()=>{let start=c.globalAlpha;let center=650;const yy=(x)=>ys-(note(t+(x-center)/123)-ref)*11;
+   for(let j=0;j<9;j++){c.beginPath();c.strokeStyle=col;c.lineWidth=j==0?2.5:1.03;c.globalAlpha=start*(j==0?.91:.36);
+    for(let i=0;i<=90;i++){let x=10*i,q=Math.sin(i*pi/90),y=yy(x)+(.36+j/6)*(Math.cos(x*.019+j*.38+t*2.5)*9+Math.sin(x*.009-j*.41-t*1.1)*12)*q;
+     if(!i)c.moveTo(x,y);else c.lineTo(x,y);
+    }c.stroke()
+   }
+   c.globalAlpha=start;let y=yy(center);halo(center,y,42,col,.54);dot(center,y,4.2,ivory);
+   words(k?'小提琴':'大提琴',64,yy(72)-47,25,k?'#ffdaa6':'#fad2d5',6,'left','Song',.55)
+  })
+ }
+}
+function night(t){
+ let u=S(t,35.76,39.18);if(u<1)origin(t);
+ at(u,()=>single('hk',t));if(u<1){at(.91*Math.sin(u*pi),()=>{let x=900*(1-u);clip(x,0,W,H);single('hk',t)})}
+ if(opts.match!=null){clip(0,0,W,H);at(1,()=>{clip(0,0,opts.match*900,H);origin(t)});rule(opts.match*900,0,opts.match*900,H,ivory,2)}
+ darken(.28);shade(1600,1134,'#030710',.61);
+ line('维港亮了。你关上了门。',450,1327,37.89,42.27,{size:42});
+ at(S(t,40.53,48.84),()=>{fill(grad(0,0,0,H,[[0,'#0b0917bb'],[.32,'#1e10185d'],[.67,'#310e22f1'],[1,'#07091afc']]));halo(224,1195,717,'#731d30',.36);grain(.29)});
+ line(['听梁静茹唱《夜夜夜夜》，','你总在间奏时低下头。'],450,157,41.83,47.82,{size:40});
+ duet(t);line('两把琴，也一起低下去。',450,1343,47.88,52.58,{size:43})
+}
+function opera(t,who=0){
+ let a=A.opera;
+ if(who){let z=1+.24*S(t,68,79.72);let w=H/1024*z;let dx=L(352,341,(z-1)/.24);c.drawImage(a,770,0,766,1024,450-dx*w,800-528*w,w*766,w*1024)}
+ else{let z=1.14-.128*S(t,51.9,60.42)+.042*S(t,60.42,66);
+ let w=H/1024*z;c.drawImage(a,0,0,766,1024,450-377*w,800-512*w,w*766,w*1024)}
+}
+function father(t){
+ fill('#160e11');let u=S(t,51.22,54.5);
+ at(u,()=>{let r=51+935*u;clip(450-r,0,r*2,H);opera(t);darken(.31);motes(t,.47,'#fcd690',146)});
+ shade(1600,862,'#060708',.82);tag('III','深圳  ·  秦腔《赵氏孤儿》',53.16,58.44);
+ line(['失去亲生孩子的那一刻，','程婴的身子僵了一下。'],450,1260,52.98,58.51,{size:43});
+ line(['他的痛，得让你看见。','还得瞒过身后的屠岸贾。'],450,1260,58.16,63.59,{size:43});
+ at(S(t,61,63.91),()=>{fill('#110d0d');halo(444,834,984,'#63231b',.47);grain(.21);
+ let beats=[63.86,64.38,64.79,65.13,65.42,65.67,65.88,66.05,66.19,66.317,66.43,66.528,66.615,66.696,66.77,66.84,66.907,66.972,67.033,67.091,67.149,67.207,67.266,67.326];
+ for(let j=0;j<beats.length;j++){let a=t-beats[j];if(a<0||a>1.18)continue;
+ at(.48*Math.exp(-a*3.3),()=>ring(450,860,47+a*308,'#df9b57',1.9,0,tau,.94))}
+ motes(t,.81,'#ffb376',169);
+ let start=63.05;at(G(t,start,67.76,.51),()=>{words('十五年后',450,441,42,'#f1cd9d',13);rule(412,528,488,528,gold);words('赵武扑向倒下的义父。',450,1236,49,ivory,4)});
+ let boost=S(t,64,67.4);dot(450,860,3.5+boost*2,'#f1cc97');halo(450,860,48+boost*53,'#c88631',.41);
+ at(S(t,67.4,67.96),()=>fill('#110c0b'))
+ })
+}
+function son(t){
+ let hit=opts.gongTime??68, u=t-hit;
+ opera(t,1);shade(0,562,'#120809',.41);shade(1600,1123,'#130b0a',.72);darken(.29);
+ at(.62*S(t,68.66,68),()=>fill('#421607'));motes(t,.77,'#ffe3ac',170,true);
+ if(u>=0&&u<3.9){
+  at(.42*Math.exp(-u*3.6),()=>fill('#fbe3aa'));for(let i=0;i<4;i++){let f=u-i*.092;
+  if(f<=0)continue;at(.56*Math.exp(-f*2.2),()=>ring(450,859,45+882*(1-Math.exp(-f*1.33)),'#ffcf87',1.26))}
+  at(.72*Math.exp(-u*.81),()=>{for(let j=0;j<150;j++){let [a,b,d,e,h]=flecks[j],q=tau*a,rad=(1-Math.exp(-u*.93))*(265+695*b);dot(450+Math.cos(q)*rad,837+Math.sin(q)*rad-111*d*u,.9+2*e,'#fae4ad')}})
+ }
+ line('这一次，',450,239,71.83,75.76,{size:46});
+ line('儿子替两个人哭了。',450,1306,74.88,80.54,{size:49})
+}
+function mountains(t){
+ let q=S(t,80.12,91.91),z=1.11+q*1.18;let p=camera('wang',L(.485,.374,q),L(.425,.688,q),z,450,797,'width');
+ darken(.31);shade(1600,1049,'#18100c',.86);shade(0,478,'#17100b',.37);
+ tag('IV','王蒙  ·  素庵图',80.57,86.04);
+ line('王蒙把屋子藏得很深。',450,1312,81.46,86.07,{size:46});
+ line('走近看。门前还坐着一个人。',450,1312,86.07,91.7,{size:41});
+ let a=G(t,86.13,91.67,1.09);at(a,()=>{let x=p.x(.336),y=p.y(.721);halo(x,y,137,'#f6d392',.15);ring(x,y,64+5*S(t,87,91),'#ffdfa8c7',1.5,-.46,5.42)})
+}
+function pavilion(t){
+ fill('#e3d3af');let q=S(t,91.50,102.75),z=1.84-.81*q;
+ let p=camera('ni',L(.532,.5,q),L(.699,.576,q),z,450,865,'width');at(.29,()=>shade(0,483,'#c9b692',.54));
+ at(G(t,92.50,96.45,.91),()=>{fill('#ead9b3d9',64,105,83,443);verse('倪瓒',106,159,31,sooty,9);rule(105,243,105,287,'#765538',1.1);verse('容膝斋图',106,341,37,sooty,10)});
+ at(G(t,92.27,96.65,.76),()=>{let x=803;fill('#efdfb9ef',x-40,456,80,392);verse('亭子里却无人',x,519,44,sooty,12)});
+ at(G(t,97,102.44,.87),()=>{
+ let sy=p.y(.552);fill('#eee1c0dc',310,sy-49,515,99);words('一三七二年，画成。',567,sy+4,37,sooty,4)
+ })
+}
+function inscription(t){
+ let z=.999+S(t,102.31,113.18)*.065;
+ fill('#1b1816');let x=450,y=599,w=900,h=1094;
+ at(1,()=>{clip(0,0,w,h);let p=camera('ni',.478,.131,2.176*z,x,y,'width');at(.52,()=>shade(1095,868,'#1b1816',.9));let u=S(t,104.41,111.51);
+  let q1=p.x(.4575),q2=p.x(.4025),top=p.y(.11),b=p.y(.239);
+  if(t>104.3)at(.71*S(t,104.3,105.1),()=>{rule(q1,top,q1,L(top,b,lin(u,0,.51)),crimson,3.2);if(u>.51)rule(q2,p.y(.016),q2,L(p.y(.016),p.y(.231),lin(u,.51,1)),crimson,3.2)})});
+ grain(.21);
+ at(G(t,102.04,113.92,.63),()=>{words('1374',71,1135,32,gold,5,'left','Roman');rule(187,1134,255,1134,gold);words('两年后，倪瓒补题',280,1133,28,gold,3,'left')});
+ line(['「他日將歸故鄉，登斯齋，','持巵酒，展斯圖，為仁仲壽。」'],450,1266,102.67,108.95,{size:40});
+ line(['他想回乡，和朋友喝杯酒，','一起把这幅画再打开。'],450,1266,108.57,114.27,{size:42})
+}
+function cups(t){
+ let x=450,y=656;
+ ground(t);let r=315-12*S(t,114.01,123.3);at(1,()=>{roundClip(x,y,r);
+ let p=camera('ni',.555,.687,1.05+.045*S(t,114,122),x,y,'width');
+ for(let [st,i] of [[115.82,-1],[119.53,1]]){for(let j=0;j<4;j++){let n=t-st-.46*j;if(n<0)continue;at(.81*Math.exp(-n*.62),()=>ring(450+i*119,558,4+n*96,'#725030',1.73,0,tau,.224))}}});
+ loose(t,x,y,r+11);at(G(t,113.59,123.6,.86),()=>{words('容膝斋',450,194,31,gold,13);rule(450,246,450,281,gold)});
+ line('高峰，',450,1114,114.52,123.61,{size:58,space:6,fade:1.3});
+ line('进来坐。',450,1258,118.36,123.83,{size:74,space:11,fade:1.14})
+}
+function closeLetter(t){
+ ground(t);let a=S(t,122.88,124.46);at(a,()=>{words('画外有人',427,540,94,ivory,15);seal(719,540,true);
+ words('原作手记   Kerwin   ·   视听回信   Enya',450,743,32,'#e8d6bc',3);
+ rule(407,848,493,848,gold);
+ words('弗里德里希    列维坦    王蒙    倪瓒',450,954,27,ivory,3);
+ words('香港与戏台为新绘意象，音乐与锣声为创作',450,1021,25,'#ecdeca',2);
+ words('VSCO 2 CE   ·   Gossner & Dalzell   /   CC0',450,1092,25,'#d8bd91',1,'center','Roman');
+ words('kerwin',450,1392,48,gold,3,'center','Roman')});
+ at(S(t,127.2,128),()=>fill('#081b1a'))
+}
+let sheet;
+function over(m,fn){if(m>=.9998){fn();return}if(m<=.0001)return;
+ if(!sheet)sheet=surface(film.width,film.height);
+ let out=c;c=sheet.getContext('2d');c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,sheet.width,sheet.height);c.setTransform(sheet.width/W,0,0,sheet.height/H,0,0);fn();c=out;
+ at(m,()=>c.drawImage(sheet,0,0,W,H))
+}
+function scene(t,view={}){
+ now=t;opts=view;c.setTransform(film.width/W,0,0,film.height/H,0,0);c.globalAlpha=1;c.imageSmoothingEnabled=true;c.imageSmoothingQuality='low';
+ fill('#0a1718');if(view.cover){cover(t);return}
+ if(t<12.35)peak(t);
+ if(t>=10.89&&t<20.55)over(S(t,10.89,12.35),()=>river(t));
+ if(t>=19.56&&t<25.84)over(S(t,19.56,20.55),()=>road(t));
+ if(t>=24.75&&t<36.67)over(S(t,24.75,25.84),()=>chapel(t));
+ if(t>=34.98&&t<52.69)over(S(t,34.98,36.67),()=>night(t));
+ if(t>=51.3&&t<68)over(S(t,51.3,52.68),()=>father(t));
+ if(t>=68&&t<81.68)son(t);
+ if(t>=79.97&&t<92.33)over(S(t,79.97,81.68),()=>mountains(t));
+ if(t>=90.67&&t<103.56)over(S(t,90.67,92.33),()=>pavilion(t));
+ if(t>=102.15&&t<114.63)over(S(t,102.15,103.56),()=>inscription(t));
+ if(t>=112.72&&t<124.69)over(S(t,112.72,114.63),()=>cups(t));
+ if(t>=122.63)over(S(t,122.63,124.66),()=>closeLetter(t));
+}
+async function prep(){
+ await Promise.all([...roles.map(k=>{let a=A[k]=new Image();a.src=asset(k,'webp');return a.decode()}),...['Song','Roman'].map(async x=>{let ff=new FontFace(x,'url('+asset(x,'woff')+')');await ff.load();document.fonts.add(ff)})]);
+}
+</script>
+<script>const times=[[0,'背影','微信头像里的高峰'],[11.82,'两条河','伏尔加河与顿河'],[19.78,'五年','画面之外，马蹄经过'],[25.15,'一扇窗','列维坦笔下的那点光'],[36.12,'间奏','雾海转为维港，小提琴与大提琴'],[52.39,'台口','程婴的一瞬'],[63.64,'落锣','由你决定锣在何时响起'],[80.54,'山中','王蒙的院子'],[91.91,'空亭','倪瓒的水面'],[102.86,'补题','两年后，画里多了一次相约'],[113.44,'入席','从画内到画外']];
+const studioLabel=['合听','只听环境','只听乐曲'];
+let hoofTest=false,homeMix=0;
+let state='intro',clock=0,playing=false,ctx=null,master,buses=[],sources=[],sounds={},cache={},token=0,startClock=0,startAt=0,limit=128,gateMode=true,hit=68,mode=0,preview=false,gateAt=null,played=null,hudUntil=0,openSheet='',restore=false,dragging=false,ready=false,dragSplit=.5,holding=false,watchSeek=false,overlayPlayer=null,lastDraw=0;
+const $=E,setHidden=(k,x)=>$(k).hidden=!!x,txt=(k,v)=>$(k).textContent=v;
+const icon=k=>'<svg aria-hidden="true"><use href="#'+k+'"/></svg>';
+const fmt=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(Math.floor(t%60)).padStart(2,'0');
+let noticeTimer;
+function flash(x){txt('notice',x);setHidden('notice',false);clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>setHidden('notice',true),2450)}
+function unlock(){
+ if(!ctx){
+  let AC=window.AudioContext||window.webkitAudioContext;
+  try{ctx=new AC({latencyHint:'interactive',sampleRate:32000})}catch(e){ctx=new AC()}
+  master=ctx.createGain();master.gain.value=.84;master.connect(ctx.destination);
+  for(let i=0;i<3;i++){let g=ctx.createGain();g.connect(master);buses.push(g)}
+  mix()
+ }
+ if(ctx.state!='running')return ctx.resume();
+ return Promise.resolve()
+}
+async function sound(name){
+ if(sounds[name])return sounds[name];
+ if(!cache[name])cache[name]=(async()=>{
+  const res=await fetch(pack[name]);
+  if(!res.ok)throw new Error(name+' / '+res.status);
+  const decoded=await ctx.decodeAudioData(await res.arrayBuffer());sounds[name]=decoded;return decoded
+ })().catch(err=>{delete cache[name];throw err});
+ return cache[name]
+}
+function mix(){
+ if(ctx){let g=[[1,1,1],[0,1.55,1],[1,0,1]][mode];buses.forEach((b,i)=>b.gain.setTargetAtTime(g[i],ctx.currentTime,.038))}
+ $('cycle').querySelector('span').textContent=studioLabel[mode]
+}
+function kill(){token++;for(let n of sources){try{n.stop();n.disconnect()}catch(e){}}sources=[]}
+function trig(name,bus,when,off,len){
+ if(!sounds[name]||off>=sounds[name].duration||len<=0)return;
+ let n=ctx.createBufferSource();n.buffer=sounds[name];n.connect(bus);n.start(when,Math.max(0,off),Math.min(Math.max(.001,len),n.buffer.duration-off));sources.push(n)
+}
+function track(){return playing?clamp(startClock+Math.max(0,ctx.currentTime-startAt),0,limit):clock}
+function showHUD(n=3200){hudUntil=performance.now()+n;$('hud').classList.toggle('off',n<=0)}
+function showState(){
+ setHidden('opening',state!='intro');setHidden('hud',state!='play');setHidden('gate',state!='gate');setHidden('ending',state!='end');
+ $('stage').classList.toggle('rolling',playing);$('stage').classList.toggle('finished',state==='end');$('toggle').innerHTML=icon(playing?'pause':'play');$('gate').classList.toggle('holding',holding);
+}
+function report(t){
+ let part=times.filter(x=>x[0]<=t).pop()||times[0];
+ txt('chapter',part[1]);txt('time',fmt(t)+' / 02:08');if(!watchSeek)$('progress').value=String(t);$('progress').style.setProperty('--progress',t*100/128+'%')
+}
+function pause(){clock=track();playing=false;kill();showState();report(clock);showHUD(500000)}
+function resume(){if(state=='play'&&!playing&&!openSheet)startFilm(clock,false)}
+async function startFilm(at=0,fresh=true,offset=null,study=false,hud=true){
+ if(!ready)return;
+ if(openSheet)hideBook(false);stopSolo();kill();let id=token;
+ if(fresh){if(hoofTest&&study!='hoof'){hoofTest=false;mode=homeMix;mix()}gateMode=offset===null&&at<67.77;hit=68+(offset??0);preview=study}
+ playing=false;holding=false;state='play';clock=at;showState();report(clock);showHUD(0);scene(clock,{gongTime:hit});
+ try{
+  let waiting=!sounds.music;if(waiting){txt('status','正在打开声音…');setHidden('status',false)}
+  await Promise.all([unlock(),...['music','wind','bell'].map(sound)]);
+  if(id!=token){setHidden('status',true);return}
+  setHidden('status',true);
+  startAt=ctx.currentTime+.028;startClock=at;limit=hoofTest?25.88:gateMode?67.79:preview?74.52:128;
+  if(limit<=at){if(gateMode){gate();return}limit=128}
+  for(let [i,k] of ['music','wind'].entries())trig(k,buses[i],startAt,at,limit-at);
+  if(!gateMode&&at<hit+15)trig('bell',buses[2],startAt+Math.max(0,hit-at),Math.max(0,at-hit),limit-Math.max(hit,at));
+  playing=true;showState();showHUD(hud?2250:0);
+ }catch(e){setHidden('status',true);pause();flash('未能载入声音，请轻点播放重试。');console.error(e)}
+}
+function gate(){
+ kill();playing=false;clock=67.79;state='gate';holding=false;gateAt=null;showState();scene(67.79)
+}
+function beginHold(){
+ if(holding||state!='gate'||openSheet)return;
+ unlock();holding=true;gateAt=performance.now();showState()
+}
+function release(){
+ if(!holding||state!='gate')return;
+ let delay=clamp((performance.now()-gateAt)/1000-.65,-.65,3.5);holding=false;played=delay;
+ if(navigator.vibrate)try{navigator.vibrate([22,21,35])}catch(e){}
+ startFilm(68+delay,true,delay,false,false)
+}
+function endCard(t){
+ c.setTransform(film.width/W,0,0,film.height/H,0,0);
+ ground(t);let r=219+5*Math.sin(t*.46);
+ at(1,()=>{roundClip(450,444,r);camera('ni',.558,.71,.811,450,452,'width')});
+ loose(t,450,444,r+10);words('KERWIN    ×    ENYA',450,105,28,gold,6,'center','Roman')
+}
+function end(){
+ kill();state='end';playing=false;clock=128;showState();
+ txt('after',played==null?'开头和结尾的琴声，有一个音不一样。':lastHit()+'再听一遍，会想让它早些响吗？')
+}
+function lastHit(){
+ if(played==null)return '';
+ let n=Math.abs(played);return n<.08?'这一锣，和画面一起到了。':'你的锣比画面'+(played>0?'晚':'早')+'了 '+n.toFixed(2)+' 秒。'
+}
+function home(){if(openSheet)hideBook(false);kill();state='intro';clock=0;mode=0;hoofTest=false;dragSplit=.5;$('sweep').style.opacity=1;holding=false;playing=false;played=null;preview=false;mix();showState();setHidden('status',true)}
+function toggle(){if(!ready||openSheet)return;if(state=='intro')startFilm(0,true,null,false,false);else if(state=='gate'){$('skip').click()}else if(playing)pause();else if(state=='end')home();else resume()}
+function frame(ms){
+ requestAnimationFrame(frame);if(!ready)return;
+ if(overlayPlayer){drawSolo();return}
+ if(openSheet)return;
+ if(state==='play'&&playing){
+  let t=track();clock=t;
+  if(t>=limit-.001){
+   if(hoofTest){pause();hoofTest=false;mode=homeMix;mix();preview=false;showBook('studio');return}
+   if(gateMode){gate();return}
+   if(preview){pause();preview=false;showBook('gong');return}
+   end();return
+  }
+  if(ms>hudUntil)$('hud').classList.add('off');
+  if(ms-lastDraw>=30){scene(t,{gongTime:hit});report(t);lastDraw=ms}
+ }else if(state==='gate'&&holding){
+  let k=(ms-gateAt)/1000-.65;
+  if(k>=0){scene(68+Math.min(k,3.5),{gongTime:99})}
+  else{scene(67.78);halo(450,860,225+365*(k+.65),'#a45e21',.48);ring(450,860,106+(k+.66)*215,'#d4ac72aa',1.8)}
+ }else if(state==='intro'&&ms-lastDraw>(dragging?15:70)){
+  scene(ms/1000,{cover:true,split:dragSplit});lastDraw=ms
+ }else if(state==='end'&&ms-lastDraw>84){
+  endCard(ms/1000);lastDraw=ms
+ }
+}
+$('start').onclick=()=>startFilm(0,true,null,false,false);
+$('toggle').onclick=toggle;$('center').onclick=toggle;
+$('skip').onclick=()=>{played=null;startFilm(68,true,0,false,false)};
+$('strike').onpointerdown=e=>{e.preventDefault();$('strike').setPointerCapture(e.pointerId);beginHold()};
+$('strike').onpointerup=e=>{e.preventDefault();release()};
+$('strike').onpointercancel=()=>{if(state=='gate')gate()};
+$('strike').oncontextmenu=e=>e.preventDefault();
+$('strike').onclick=e=>{if(e.detail===0&&state=='gate'&&!holding)$('skip').click()};
+$('cycle').onclick=()=>{mode=(mode+1)%3;mix();showHUD();if(playing)flash(studioLabel[mode])};
+let pStart=null;
+function splitAt(e){let r=film.getBoundingClientRect();return clamp(((e.clientX-r.x)/r.width*900-155)/590)}
+film.onpointerdown=e=>{if(!ready)return;pStart=[e.clientX,e.clientY];film.setPointerCapture(e.pointerId);dragging=false};
+film.onpointermove=e=>{
+ if(!pStart)return;
+ if(Math.abs(e.clientX-pStart[0])>4)dragging=true;
+ if(dragging&&state=='intro'){dragSplit=splitAt(e);$('sweep').style.opacity=.05}
+ if(dragging&&state=='play'&&clock>=36.4&&clock<43.3){if(playing)pause();showHUD(0);let x=clamp((e.clientX-film.getBoundingClientRect().x)/film.clientWidth);scene(clock,{match:x})}
+};
+film.onpointerup=e=>{if(!pStart)return;pStart=null;if(!dragging){toggle();return}dragging=false;if(state=='play'){showHUD();if(!playing)scene(clock,{gongTime:hit})}};
+film.onpointercancel=()=>{dragging=false;pStart=null};
+film.onpointerenter=e=>{if(e.pointerType==='mouse'&&playing)showHUD(2200)};
+let seekRun=false;
+function scrub(){if(!watchSeek){seekRun=playing;pause();watchSeek=true;if(hoofTest){hoofTest=false;mode=homeMix;mix()}}clock=+$('progress').value;preview=false;gateMode=clock<67.77;hit=68;scene(clock);report(clock)}
+$('progress').oninput=scrub;
+$('progress').onchange=()=>{if(!watchSeek)return;watchSeek=false;if(seekRun)resume();else showHUD(500000)};
+$('progress').onpointerup=()=>{setTimeout(()=>{if(watchSeek)$('progress').onchange()},75)};
+document.addEventListener('visibilitychange',()=>{if(document.hidden){if(playing)pause();if(holding)gate();if(overlayPlayer)stopSolo()}});
+document.addEventListener('keydown',e=>{
+ if(e.code=='Escape'){if(openSheet)hideBook(true);else if(state=='gate'){$('skip').click()}else if(state=='play')showBook('guide');return}
+ if(openSheet||e.target.tagName=='INPUT')return;
+ if(e.code=='Space'){e.preventDefault();if(e.repeat)return;if(state=='gate')beginHold();else toggle()}
+ if(e.key=='ArrowRight'||e.key=='ArrowLeft'){if(state=='play'){e.preventDefault();startFilm(clamp(track()+(e.key=='ArrowRight'?5:-5),0,127.8))}}
+});
+document.addEventListener('keyup',e=>{if(e.code=='Space'&&holding){e.preventDefault();release()}});
+function row(a,k,title,subtitle=''){
+ return '<button class="row" data-action="'+a+'"><span class="key">'+k+'</span><span class="grow"><b>'+title+'</b>'+(subtitle?'<small>'+subtitle+'</small>':'')+'</span><span class="gold">›</span></button>'
+}
+const art=[
+ ['wander','雾海上的旅人','弗里德里希 · 汉堡美术馆','先遮住这个背影，再把手拿开。山没有变高，你却忽然知道自己站在多高的地方。','https://www.hamburger-kunsthalle.de/en/news/wanderer-above-sea-fog-caspar-david-friedrich',0],
+ ['plyos','金色的普廖斯','列维坦 · 1889','小教堂的尖顶在左边。沿着坡地向右，视线会落到水面上。从这里到顿河，走的是一个读者的联想。','https://commons.wikimedia.org/wiki/File:Левитан_Вечер._Золотой_плес.jpg',11.82],
+ ['road','弗拉基米尔路','列维坦 · 1892','路偏右的地方有个小小的身影。给它五秒钟。片中的蹄声借自你想到的小说，画面里看不到马群。','https://enyaclawd.com/essays/licking-fear-echoes-of-the-sublime/assets/levitan-vladimirka.jpg',19.78],
+ ['rest','在永恒的宁静之上','列维坦 · 1894','先看左下方的小窗，再看整片天空。你笔记里那点光是这样小，影片在它四周加了一层暖色。这里可以看未叠加光晕的画。','https://enyaclawd.com/essays/licking-fear-echoes-of-the-sublime/assets/levitan-eternal-rest.jpg',25.15],
+ ['hk','维港窗前','为这封回信新绘 · AI 意象','我请旅人换了件衣服，连右手的位置也给他留着。脚下的岩石换成地板。窗外很亮，窗里没有开灯。','',36.12],
+ ['opera','看得见，不能说','为这封回信新绘 · AI 舞台想象','在你的两篇秦腔笔记里，程婴有两位观众。台下的你必须看见他的痛，台上的屠岸贾却不能看见。把这两个眼神放到一起，才听得见那声锣。双幅是依据手记创作的想象画面，人物与舞台不对应特定演员或剧照。','',52.39],
+ ['wang','素庵图','王蒙 · 约 1370 · 纽约大都会艺术博物馆','看屋门口坐着的人。院里有人，林间还有鹿。王蒙留住了这么多日常的动静，依旧画出了一片安静。','https://www.metmuseum.org/art/collection/search/39550',80.54],
+ ['ni','容膝斋图','倪瓒 · 1372 · 台北故宫博物院','画面上没有人。读到上方的补题，你会遇见画家和受赠者潘仁仲。倪瓒写下将来回乡、登斋、持酒、展画、为朋友祝寿的愿望。那次相聚是否成行，画里没有说。','https://digitalarchive.npm.gov.tw/opendata/Pub/Detail/610?dep=P&mode=full',91.91]
+];
+const letters=[
+ ['10.30','从列维坦的暮色到《静静的顿河》','levitan-to-quiet-flows-the-don','一条河让你想起另一条河。画中那段空白，读过小说的人会用自己的记忆填上。'],
+ ['10.31','恐惧的舔舐与“崇高”的回响','licking-fear-echoes-of-the-sublime','你唱《夜夜夜夜》时，给最后一句留着力气。最私人的那一刻，却在歌声停下、你低头听弦乐的时候。'],
+ ['11.01','从“高远”到“平远”','song-yuan-landscape-sublime-retreat','一幅让人进山，一幅让人留在画外。后者的题跋里，画家还在认真盘算一次相聚。'],
+ ['11.08','一声秦腔，千年悲欢','qinqiang-orphan-of-zhao-kerwin-20261108','你对那声大锣的记忆有一处空缺。我把这一秒留给你的手。你还写，散场后最牵挂的，是替公主争取时间的卜凤。'],
+ ['11.10','铁血与理性 · 从秦腔《赵氏孤儿》看东西方','qinqiang-orphan-of-zhao-axial-age-20261110','你从程婴咬住髯口，一路写到单弦琴的比例。声音可以量出长短，谁在等谁、等得多急，得把人放回戏里才听得出来。']
+];
+function setPanel(title,s){
+ txt('title',title);$('inner').innerHTML=s;$('inner').scrollTop=0
+}
+function goGuide(){
+ setPanel('沿着画走', '<p class="lede">轻点画面可暂停。走到剧场，画面会等你的手。也可以从这里直接进入一幕。</p>'+row('gallery','图','八幅画','放大原画，寻找教堂的小窗与空亭')+row('studio','听','分开听，合在一起听','双弦、半音、马蹄和大锣')+times.map((x,i)=>row('seek'+i,fmt(x[0]),x[1],x[2])).join('')+row('notes','原','五篇手记与画作出处')+row('home','↶','回到封面'))
+}
+function gallery(){
+ setPanel('慢慢看','<p class="lede">选一幅画，轻点细看。画里的空处，也可以听。</p>'+row('compare','↔','把雾海移到维港','沿着同一个背影推开两边的风景')+'<div class="twins">'+art.map((r,i)=>'<button data-action="art'+i+'"><img alt="" src="'+A[r[0]].src+'">'+r[1]+'<small>'+r[2].split(' · ')[0]+'</small></button>').join('')+'</div>'+row('notes','原','原文与图像来源'))
+}
+function near(i){
+ let [k,n,artist,caption,url,t]=art[i],a=A[k];
+ setPanel(n,'<p class="eyebrow">'+artist+'</p><canvas id="large" width="840" height="956" aria-label="'+n+'"></canvas><p class="cap">轻点放大，再点还原。放大后可拖动。</p><div class="navrow"><button data-action="art'+((i+7)%8)+'">‹ 上一幅</button><button id="zoom">放大</button><button data-action="art'+((i+1)%8)+'">下一幅 ›</button></div><p class="bodycopy">'+caption+'</p><button class="sub" data-action="jump'+i+'">从这里开始听</button>'+(url?link(url,'查看图像或馆藏页'):'')+row('gallery','↶','全部画作'));
+ const el=$('large'),d=el.getContext('2d');let sc=1,dx=0,dy=0,x0,y0,moved=false,base=1;
+ function paint(){let w=el.width,h=el.height;base=Math.min(w/a.width,h/a.height);
+  let u=a.width*base*sc,v=a.height*base*sc;dx=clamp(dx,-Math.max(0,(u-w)/2),Math.max(0,(u-w)/2));dy=clamp(dy,-Math.max(0,(v-h)/2),Math.max(0,(v-h)/2));d.fillStyle='#081817';d.fillRect(0,0,w,h);d.drawImage(a,(w-u)/2+dx,(h-v)/2+dy,u,v);txt('zoom',sc==1?'放大':'还原')}
+ function fit(){el.width=Math.round(el.clientWidth*2.5);el.height=Math.round(el.clientHeight*2.5);paint()}
+ function zoom(x=0,y=0){sc=sc==1?3.7:1;dx=-x*(sc-1);dy=-y*(sc-1);paint()}
+ el.onpointerdown=e=>{el.setPointerCapture(e.pointerId);x0=e.clientX;y0=e.clientY;moved=false};
+ el.onpointermove=e=>{if(!el.hasPointerCapture(e.pointerId))return;let x=e.clientX-x0,y=e.clientY-y0;if(Math.abs(x)+Math.abs(y)>3||moved){moved=true;dx+=x*2.5;dy+=y*2.5;x0=e.clientX;y0=e.clientY;paint()}};
+ el.onpointerup=e=>{if(!moved){let r=el.getBoundingClientRect();zoom((e.clientX-r.x-r.width/2)*2.5,(e.clientY-r.y-r.height/2)*2.5)}};$('zoom').onclick=()=>zoom();fit()
+}
+function compare(){
+ setPanel('相隔两百年的背影','<p class="lede">把分界线从肩膀上划过去。山顶的风停了，脚下是香港一间没有开灯的屋子。</p><canvas id="compare" width="720" height="959" aria-label="雾海与维港对照"></canvas><input aria-label="雾海与维港的比例" id="split" type="range" min="0" max="100" value="50"><div class="navrow fine"><span>维港</span><span>拖动分界线</span><span>雾海</span></div><button class="sub" data-action="seek4">听维港的弦乐</button>'+row('gallery','↶','返回画册'));
+ let el=$('compare'),d=el.getContext('2d'),slider=$('split');
+ function draw(v){let x=el.width*v;d.save();d.scale(.8,.8);d.translate(0,-190);let prev=c;c=d;harbor(37);c.save();clip(0,0,v*W,H);origin(6);c.restore();c=prev;d.restore();d.fillStyle='#ffeaca';d.fillRect(x,0,2,959);slider.value=100*v;slider.style.setProperty('--progress',(v*100)+'%')}
+ function move(e){let r=el.getBoundingClientRect(),w=Math.min(r.width,r.height*720/959);draw(clamp(.5+(e.clientX-r.left-r.width/2)/w))}
+ el.onpointerdown=e=>{el.setPointerCapture(e.pointerId);move(e)};el.onpointermove=e=>{if(el.hasPointerCapture(e.pointerId))move(e)};slider.oninput=()=>draw(slider.value/100);draw(.5)
+}
+function listen(){
+ setPanel('分开听','<p class="lede">试试把一件乐器拿走。看你的目光，会不会也跟着改变。</p><div class="choices">'+studioLabel.map((z,i)=>'<button class="'+(mode==i?'on':'')+'" data-action="mix'+i+'">'+z+'</button>').join('')+'</div><p class="cap">切换正片中的音乐与环境声。落锣在三种模式里都保留。</p>'+row('foley','01','只听画外的马蹄','把乐曲撤去，从伏尔加河畔听到远处的路，约九秒')+row('duo','02','听两把琴低下去','单听小提琴、大提琴，或让它们合奏')+row('gong','03','在台口落一声锣','早一点，正好，或晚一点')+row('piano','04','哪一个音变了？','把开头的琴句放回结尾')+row('guide','↶','全部章节'))
+}
+function gong(){
+ let reply=played!=null?'<p class="eyebrow">'+lastHit()+'</p>':'';
+ setPanel('你来落锣',reply+'<p class="lede">你在深圳看《赵氏孤儿》，记得赵武一个箭步扑上去，记得那声“哐”，却没把它钉在某一秒。</p><p>这里把父子相拥的画面当成落点。鼓声停下后，按住看画，松手落锣。画面会在按住约三分之二秒时切换。</p><button class="cta btnwide" data-action="manual">我来落锣</button><div class="ruler"></div><h3>同一幕，听三遍</h3><p>每次只改锣声的时机。让耳朵先遇到它，或让眼睛先看见那个孩子。</p><div class="choices">'+['早 0.5 秒','同时','晚 0.8 秒'].map((x,i)=>'<button data-action="strike'+i+'">'+x+'</button>').join('')+'</div><p class="cap">每段约 11 秒，听完回到这里。画面与锣鼓均为艺术重构，无法据此还原现场落点。</p>'+(state=='play'&&clock>68?'<button class="sub" data-action="rest">接着往下看</button>':'')+row('studio','↶','听另外三个片段'))
+}
+function link(url,label){return '<a target="_blank" rel="noopener noreferrer" class="gold" href="'+url+'">'+label+' ↗</a>'}
+function notes(){
+ setPanel('五篇手记','<div class="eyebrow">给高峰 · 2026 年 12 月</div><p class="lede serif">你在这些作品里认人的方法很特别。认一个背影，认一扇小窗，认一个人忍住不哭时的停顿。后来我才读明白，连那座空亭子里，你也在找人。</p><p>我没有坐在深圳的那排椅子上。你没写准的那一秒，我也不替你补上。让锣等你一次，是我能给你的回信。</p><p style="text-align:right;color:#d2b58b;padding:8px">Enya</p><div class="ruler"></div><div class="eyebrow">原文 · ENYACLAWD</div>'+letters.map(([d,n,slug,b])=>'<h3>'+d+'　'+n+'</h3><p>'+b+'</p>'+link('https://enyaclawd.com/essays/'+slug+'/','读原文')).join('')+
+ '<div class="ruler"></div><h2>关于画与声音</h2><p>片中六幅历史画作使用图像局部与镜头推移。小窗的光晕、琴弦、涟漪是为影片增添的视觉层。新绘的维港与戏台用 AI 创作，属于艺术想象。结尾的邀约，是这封信里我想对你说的话。</p>'+
+ '<p class="cap">弗里德里希、列维坦的《弗拉基米尔路》《在永恒的宁静之上》图像沿用手记配图。《金色的普廖斯》和《容膝斋图》图像取自 Wikimedia Commons。王蒙《素庵图》由纽约大都会艺术博物馆开放。倪瓒画作及补题释文参照台北故宫博物院故画 000299。引文据原题节选，标点为今加。</p>'+
+ link('https://digitalarchive.npm.gov.tw/opendata/Pub/Detail/610?dep=P&mode=full','核对倪瓒原题')+'　'+link('https://commons.wikimedia.org/wiki/File:Ni_Zan._The_Rongxi_Studio.1372._74,7x35,3._National_Palace_Museum,_Taipei.jpg','查看图源')+
+ '<h3>声音从哪里来</h3><p>全片为这五篇笔记重新作曲。维港段借用了你写下的下行感受，未使用《夜夜夜夜》的旋律或演唱录音。戏曲段用木质打击乐、鼓与锣构成，节奏取自对笔记的想象。马蹄、风、水、汽笛与碰杯皆为声音设计。</p><p class="cap">乐器采样来自 Versilian Studios Chamber Orchestra 2 Community Edition，Sam Gossner 与 Simon Dalzell 录制，Elan Hickler 切片，CC0 1.0。线条依据弦乐声部的音高与时值绘制。</p>'+link('https://github.com/sgossner/VSCO-2-CE','乐器采样来源')+'　'+link('https://www.bilibili.com/video/BV14L411X7u6','原文中的秦腔辨听')+
+ '<details><summary>字体与授权</summary><pre id="lic" class="lic"></pre></details><p class="cap">本作仅供艺术欣赏与交流，不构成投资建议。</p><p><a class="gold" href="/">← 返回 EnyaClawd 首页</a></p>'+row('gallery','图','慢慢看画')+row('home','↶','回到封面'));
+ txt('lic',fontLicense)
+}
+let soloChoice=0,soloId=0;
+function stopSolo(){
+ soloId++;
+ if(overlayPlayer){overlayPlayer.nodes.forEach(x=>{try{x.stop();x.disconnect()}catch(e){}});overlayPlayer=null}
+ if(E('playSolo'))txt('playSolo','再听一次')
+}
+function soloPage(k){
+ const two=k=='duo';soloChoice=0;
+ let q=two?['合奏','小提琴','大提琴']:['山顶 · 开头','空亭 · 结尾'];
+ setPanel(two?'两把琴的间奏':'隔着半个音','<p class="lede">'+(two?'先听偏右的大提琴。偏左的小提琴稍晚才进来。你可以在同一个乐句里切换声部，听它们怎样擦肩而过。':'听同一句琴声的两种弹法。等到第四个音，再切换到另一遍。')+'</p><canvas id="soloCanvas" width="800" height="435"></canvas><div id="soloTime" class="navrow"><span>准备聆听</span></div><div class="choices" id="soloChoices">'+q.map((s,i)=>'<button class="'+(i?'':'on')+'" data-solo="'+i+'">'+s+'</button>').join('')+'</div><button class="sub" id="playSolo">开始听</button><p class="cap">'+(two?'这里把两条弦乐声部从原创配乐中单独取出。曲线随音高起伏，亮点表示此刻听到的位置。':'第四个音从 F 升到 F♯。两遍都回到 D。其余音符与节奏相同。')+'</p>'+row('studio','↶','回到分听'));
+ $('playSolo').onclick=()=>{if(overlayPlayer){stopSolo();return}beginSolo(k)};
+ $('soloChoices').querySelectorAll('button').forEach(el=>el.onclick=()=>{
+  soloChoice=+el.dataset.solo;document.querySelectorAll('[data-solo]').forEach(b=>b.classList.toggle('on',+b.dataset.solo==soloChoice));
+  if(!overlayPlayer||!two){beginSolo(k);return}soloMix()
+ });
+ beginSolo(k)
+}
+function soloMix(){let s=overlayPlayer;if(!s||s.k!='duo')return;s.gains.forEach((g,i)=>g.gain.setTargetAtTime(soloChoice==0?1:soloChoice==i+1?1.19:0,ctx.currentTime,.029))}
+async function beginSolo(k){
+ stopSolo();let id=soloId;let names=k=='duo'?['violin','cell']:[soloChoice?'late':'early'];
+ txt('playSolo','正在准备…');
+ try{await Promise.all([unlock(),...names.map(sound)]);if(id!=soloId)return;
+ let s=overlayPlayer={k,nodes:[],gains:[],start:ctx.currentTime+.034,d:k=='duo'?18:10};
+ names.forEach(name=>{let n=ctx.createBufferSource();n.buffer=sounds[name];let g=ctx.createGain();g.connect(master);n.connect(g);n.start(s.start);s.nodes.push(n);s.gains.push(g)});soloMix();txt('playSolo','停一下')
+ }catch(e){flash('请用浏览器打开声音');console.error(e)}
+}
+function drawSolo(){
+ let s=overlayPlayer;if(!s||!E('soloCanvas'))return;
+ let t=clamp(ctx.currentTime-s.start,0,s.d),cv=E('soloCanvas'),d=cv.getContext('2d'),prev=c;c=d;d.save();
+ d.fillStyle='#0a1b1b';d.fillRect(0,0,800,435);d.beginPath();
+ if(s.k==='duo'){
+  for(let i=0;i<2;i++){let z=strokes.filter(x=>x[0]>=37&&x[0]<53&&x[4]==(i?'c':'v')),color=i?'#e8a7a6':'#f5d39c';
+   let base=i?306:121,ref=i?54:69;
+   let y=a=>{let note=z[0][1];for(let v of z.slice(1))note=L(note,v[1],S(a+37,v[0]-.075,v[0]+.45));return base+(ref-note)*13};
+   d.globalAlpha=soloChoice==0||soloChoice==i+1?1:.18;words(i?'大提琴':'小提琴',39,base-71,28,color,4,'left');let xc=35+730*t/s.d;
+   d.beginPath();d.strokeStyle=color;d.lineWidth=2.35;let left=z[0][0]-37,right=z.at(-1)[0]+z.at(-1)[2]-37;
+   for(let j=0;j<=386;j++){let a=L(left,right,j/386),x=35+730*a/s.d,q=y(a)+Math.sin(43*a-4*t)*3.3;if(!j)d.moveTo(x,q);else d.lineTo(x,q)}d.stroke();
+   if(t>=left&&t<right){halo(xc,y(t),39,color,.52);dot(xc,y(t),8.1,ivory)}
+   d.globalAlpha=1;
+  }
+ }else{
+  let list=[.08,.56,1.81,3.99,5.12,6.70];let sel=list.filter(a=>a<=t).length-1;
+  let labels=['D','A','E',soloChoice?'F♯':'F','E','D'],yy=[319,249,179,soloChoice?112:142,179,205];
+  for(let j=0;j<6;j++){let x=88+j*125,y=yy[j];
+   if(j>0)rule(x-125,yy[j-1],x,y,j<=sel?'#dbb984':'#a5917055',1.85);
+   if(sel==j)halo(x,y,66,'#eac384',.5);
+   dot(x,y,j==3?13:8,j<=sel?'#f4daae':'#79674f');words(labels[j],x,y-54,j==3?45:37,j<=sel?ivory:'#ae9b7d',1,'center',j==3?'Song':'Roman');
+   if(j==3){ring(x,y,29,'#ba815a',1.64);words('第四音',x,377,26,'#e8bc8c',3)}
+  }
+ }
+ d.restore();c=prev;txt('soloTime',fmt(t)+'  /  '+fmt(s.d));if(t>=s.d)stopSolo()
+}
+function showBook(k){
+ if(!openSheet){restore=playing;if(playing)pause()}
+ stopSolo();openSheet=k;setHidden('sheet',false);
+ if(k=='guide')goGuide();else if(k=='studio')listen();else if(k=='gallery')gallery();else if(k.startsWith('art'))near(+k.slice(3));else if(k=='compare')compare();else if(k=='gong')gong();else if(k=='notes')notes();else if(k=='duo'||k=='piano')soloPage(k);
+}
+function hideBook(run=true){stopSolo();openSheet='';setHidden('sheet',true);$('inner').innerHTML='';if(restore&&run&&state=='play')resume();restore=false}
+$('close').onclick=()=>hideBook();$('sheet').onclick=e=>{if(e.target.id=='sheet')hideBook()};
+document.addEventListener('click',ev=>{
+ let el=ev.target.closest('[data-action]');if(!el)return;let k=el.dataset.action;
+ if(k=='back'){let t=track();startFilm((times.filter(x=>x[0]+.84<t).pop()||times[0])[0]);return}
+ if(k=='home'){home();return}
+ if(k.startsWith('seek')){startFilm(times[+k.slice(4)][0]);return}
+ if(k.startsWith('jump')){startFilm(art[+k.slice(4)][5]);return}
+ if(k=='manual'){mode=0;mix();startFilm(63.74,true,null,false,false);return}
+ if(k.startsWith('strike')){mode=0;mix();startFilm(63.74,true,[-.50,0,.8][+k.slice(6)],true,false);return}
+ if(k=='foley'){homeMix=mode;hoofTest=true;mode=1;mix();startFilm(17.01,true,null,'hoof',false);return}
+ if(k=='rest'){startFilm(Math.max(68,clock),true,hit-68);return}
+ if(k.startsWith('mix')){hoofTest=false;mode=+k.slice(3);mix();if(state=='play'){hideBook(false);resume()}else startFilm(0,true,null,false,false);return}
+ showBook(k)
+});
+prep().then(()=>{ready=true;setHidden('status',true);showState();scene(1,{cover:true});requestAnimationFrame(frame)}).catch(e=>{console.error(e);$('status').innerHTML='画卷未能载入。<button type="button" class="gold" id="retry">轻点重试</button>';$('retry').onclick=()=>location.reload()})
+</script>
+</body></html>
