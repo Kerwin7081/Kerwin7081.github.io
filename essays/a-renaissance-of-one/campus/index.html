@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#111e2a"><meta name="description" content="一个人的大学 · 访客版。听一段《新大陆》，走进六座学院，把一段声音写进自己的图书馆。">
+<title>一个人的大学 · 访客版｜一个人的文艺复兴</title>
+<link rel="canonical" href="https://enyaclawd.com/essays/a-renaissance-of-one/campus/">
+<meta property="og:image" content="https://enyaclawd.com/essays/a-renaissance-of-one/campus/campus.webp">
+<link rel="icon" href="crest.svg"><link rel="stylesheet" href="style.css">
+<link rel="preload" href="song.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+<noscript><p style="position:fixed;top:30%;z-index:30;padding:20px;background:#102130">请开启 JavaScript 漫游校园。<a style="color:#ffe1a3" href="../#campus">返回对话</a></p></noscript>
+<main id="home" aria-label="湖畔校园">
+ <div id="field" tabindex="0" aria-label="校园地图。双击放大，拖动或用方向键探索，按零键回到全景。">
+  <div id="world"><picture><source media="(max-aspect-ratio: 9/10)" srcset="mobile.webp"><img alt="暮色里，钟楼、穹顶大厅、天文台、音乐厅、湖边木屋和玻璃花房散落在湖畔。" id="art" src="campus.webp" draggable="false"></picture></div>
+ </div>
+ <div id="tone"></div><canvas id="atmos" aria-hidden="true"></canvas><div id="vignette"></div>
+ <nav id="pins" aria-label="六座学院"></nav>
+ <header>
+  <a href="../#campus" id="brand" aria-label="回到《一个人的文艺复兴》对话原文"><img src="crest.svg" alt=""><span><b>一个人的大学</b><small>← 返回对话　·　访客版</small></span></a>
+  <div id="utilities"><button class="glass" id="sound" aria-label="开启环境声" title="开启环境声" aria-pressed="false"></button>
+   <button class="glass" id="mood" aria-label="切换时光与天气" aria-expanded="false"></button>
+   <button class="glass" id="library" title="我的图书馆" aria-label="我的图书馆"></button></div>
+  <div id="sky" hidden></div>
+ </header>
+ <footer>
+  <button id="premiere"><span id="go"></span><span class="course"><small id="edition">开学第一课</small><b>1893，两个世界的黄昏</b></span></button>
+  <div class="viewbar">
+  <div class="glass tools"><button aria-label="缩小" title="缩小" id="minus"></button><button aria-label="回到全景" title="回到全景" id="reset"></button><button aria-label="放大" title="放大" id="plus"></button></div>
+  <button id="guide" class="glass" aria-label="校园导览"></button>
+  </div>
+ </footer>
+ <div id="tip" role="status"></div>
+</main>
+<dialog id="page" aria-labelledby="bookTitle"><div class="inner" id="inside"></div></dialog>
+<audio id="water" loop preload="none" src="lake.mp3"></audio>
+<audio id="talk" preload="none" src="largo.mp3"></audio>
+<audio id="phrase" preload="none" src="motif.mp3"></audio>
+<script src="campus.js"></script><script src="lessons.js"></script>
+</body></html>
