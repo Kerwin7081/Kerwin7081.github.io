@@ -1,0 +1,857 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="如果还有余力，让我还有保持爱的动力，别心冷。做一个有趣的人 丰富的人。">
+  <title>一个人的文艺复兴｜Kerwin 与 Enya 的一场对话｜Kerwin Research Hub</title>
+  <link rel="canonical" href="https://enyaclawd.com/essays/a-renaissance-of-one/">
+  <meta name="author" content="Kerwin × Enya">
+  <meta property="og:url" content="https://enyaclawd.com/essays/a-renaissance-of-one/">
+  <meta property="og:title" content="一个人的文艺复兴｜Kerwin 与 Enya 的一场对话">
+  <meta property="og:description" content="如果还有余力，让我还有保持爱的动力，别心冷。做一个有趣的人 丰富的人。">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-15T08:59:27+08:00">
+  <style>
+    :root {
+      --surface:#fff1e5;
+      --paper:#fffaf5;
+      --paper-2:#f7e7d8;
+      --outer:#e6d8cb;
+      --ink:#262220;
+      --muted:#746b65;
+      --line:#cdbfb3;
+      --line-dark:#968b83;
+      --green:#103f35;
+      --green-2:#1f5a4d;
+      --green-pale:#dce8e2;
+      --copper:#9a5c38;
+      --risk:#9f332b;
+      --serif:Georgia,"Times New Roman","Songti SC","STSong",serif;
+      --sans:Arial,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    }
+
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0;
+      color:var(--ink);
+      background:var(--outer);
+      font-family:var(--sans);
+      font-size:17px;
+      line-height:1.88;
+      overflow-x:hidden;
+    }
+    a { color:inherit; text-underline-offset:3px; }
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible {
+      outline:3px solid #d29b5d;
+      outline-offset:3px;
+    }
+    button,
+    input { font:inherit; }
+    .skip-link {
+      position:fixed;
+      left:12px;
+      top:-80px;
+      z-index:1000;
+      padding:8px 12px;
+      border:1px solid var(--green);
+      background:var(--paper);
+      color:var(--green);
+    }
+    .skip-link:focus { top:12px; }
+    .progress {
+      position:fixed;
+      left:0;
+      top:0;
+      z-index:950;
+      width:0;
+      height:4px;
+      background:var(--copper);
+    }
+
+    .eyebrow,
+    .section-label {
+      font-size:10px;
+      font-weight:800;
+      letter-spacing:.16em;
+      line-height:1.4;
+      text-transform:uppercase;
+    }
+
+    .site-shell {
+      width:min(1120px, calc(100% - 32px));
+      margin:30px auto;
+      background:var(--paper);
+      box-shadow:0 18px 52px rgba(68,49,37,.16);
+    }
+    .topbar {
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:18px;
+      padding:11px 24px;
+      background:var(--green);
+      color:var(--paper);
+      font-size:11px;
+      line-height:1.4;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+    }
+    .topbar a { text-decoration:none; }
+    .masthead {
+      display:grid;
+      grid-template-columns:auto 1fr auto;
+      align-items:center;
+      gap:24px;
+      padding:18px 32px;
+      border-bottom:1px solid var(--line-dark);
+      background:var(--surface);
+    }
+    .brand-mark {
+      color:var(--green);
+      font:700 27px/1 var(--serif);
+      text-decoration:none;
+    }
+    .brand-mark span {
+      display:block;
+      margin-top:7px;
+      color:var(--muted);
+      font:700 9px/1.4 var(--sans);
+      letter-spacing:.16em;
+      text-transform:uppercase;
+    }
+    .nav {
+      display:flex;
+      justify-content:center;
+      gap:18px;
+      font-size:11px;
+      font-weight:700;
+    }
+    .home-route {
+      color:var(--green);
+      font-size:12px;
+      font-weight:800;
+      text-decoration:none;
+    }
+
+    .cover {
+      padding:62px 64px 48px;
+      border-bottom:1px solid var(--line-dark);
+      background:var(--surface);
+    }
+    .cover-grid {
+      display:grid;
+      grid-template-columns:minmax(0,1fr) 210px;
+      gap:52px;
+      align-items:end;
+    }
+    .eyebrow { margin-bottom:18px; color:var(--copper); }
+    .cover h1 {
+      max-width:790px;
+      margin:0;
+      font:700 clamp(34px,5.6vw,49px)/1.06 var(--serif);
+      letter-spacing:-.02em;
+    }
+    .cover h1 span {
+      display:block;
+      margin-top:11px;
+      color:var(--green);
+    }
+    .thesis {
+      max-width:800px;
+      margin:24px 0 0;
+      font:400 clamp(17px,2.4vw,21px)/1.55 var(--serif);
+    }
+    .cover-meta {
+      display:flex;
+      flex-wrap:wrap;
+      gap:9px 18px;
+      margin-top:28px;
+      padding-top:18px;
+      border-top:1px solid var(--line);
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.6;
+    }
+    .cover-meta b { color:var(--ink); }
+    .cover-seal {
+      padding:24px 18px;
+      border:1px solid var(--green);
+      color:var(--green);
+      text-align:center;
+    }
+    .cover-seal strong { display:block; font:700 36px/1 var(--serif); }
+    .cover-seal span {
+      display:block;
+      margin-top:9px;
+      font-size:10px;
+      line-height:1.55;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+    }
+    .scope-note {
+      padding:18px 64px;
+      border-bottom:1px solid var(--line);
+      background:var(--paper-2);
+      color:var(--muted);
+      font-size:13px;
+      line-height:1.7;
+    }
+    .scope-note b { color:var(--ink); }
+
+    .section {
+      padding:44px 64px;
+      border-bottom:1px solid var(--line);
+    }
+    .section-label { margin-bottom:9px; color:var(--green); }
+    .section h2 {
+      margin:0 0 21px;
+      font:700 clamp(28px,4vw,36px)/1.17 var(--serif);
+      letter-spacing:-.012em;
+    }
+    .section h3 { margin:30px 0 12px; font:700 21px/1.35 var(--serif); }
+    .section p { margin:0 0 16px; }
+    .lead { font-size:18px; line-height:1.78; }
+    .verdict {
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      border-top:1px solid var(--line-dark);
+      border-bottom:1px solid var(--line-dark);
+    }
+    .verdict-item {
+      padding:19px 18px;
+      border-right:1px solid var(--line);
+    }
+    .verdict-item:last-child { border-right:0; }
+    .verdict-item b {
+      display:block;
+      margin-bottom:8px;
+      color:var(--green);
+      font:700 18px/1.35 var(--serif);
+    }
+    .verdict-item span {
+      display:block;
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.65;
+    }
+    .evidence-grid {
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:1px;
+      margin-top:24px;
+      border:1px solid var(--line-dark);
+      background:var(--line);
+    }
+    .evidence {
+      padding:18px;
+      background:#fff;
+    }
+    .evidence strong {
+      display:block;
+      color:var(--green);
+      font:700 28px/1 var(--serif);
+    }
+    .evidence span {
+      display:block;
+      margin-top:7px;
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.55;
+    }
+    .table-wrap {
+      width:100%;
+      overflow-x:auto;
+      border:1px solid var(--line-dark);
+    }
+    table {
+      width:100%;
+      min-width:760px;
+      border-collapse:collapse;
+      font-size:15px;
+      line-height:1.58;
+    }
+    th {
+      padding:12px 14px;
+      background:var(--green);
+      color:#fff;
+      text-align:left;
+    }
+    td { padding:12px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
+    tbody tr:nth-child(even) { background:var(--surface); }
+    .dark-panel {
+      margin-top:24px;
+      padding:26px;
+      background:var(--green);
+      color:var(--paper);
+    }
+    .dark-panel h3 { margin-top:0; color:#fff; }
+    .source {
+      padding:12px 0;
+      border-bottom:1px solid var(--line);
+    }
+    .source span {
+      display:block;
+      margin-top:4px;
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.55;
+    }
+
+    .enya {
+      padding:36px 64px;
+      background:var(--green);
+      color:var(--paper);
+    }
+    .enya h2 {
+      margin:0;
+      font-family:var(--serif);
+      font-weight:700;
+      font-size:clamp(28px,4vw,38px);
+      line-height:1.08;
+    }
+    .enya-tag { margin-top:10px; font-family:var(--serif); font-size:16px; font-weight:600; line-height:1.55; }
+    .enya-model { margin-top:5px; color:#c7dbd2; font-size:12px; line-height:1.5; }
+    .enya-copy { max-width:760px; margin:16px 0 0; color:#dce8e2; font-size:16px; line-height:1.7; }
+    .roles {
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:20px;
+      margin-top:24px;
+    }
+    .role {
+      padding-top:12px;
+      border-top:1px solid rgba(255,255,255,.35);
+    }
+    .role span {
+      display:block;
+      margin-top:5px;
+      color:#dce8e2;
+      font-size:13px;
+      line-height:1.6;
+    }
+    .footer {
+      padding:22px 32px;
+      background:var(--ink);
+      color:#e8ddd5;
+      font-size:12px;
+      line-height:1.7;
+    }
+    .footer-line {
+      display:flex;
+      justify-content:space-between;
+      gap:20px;
+      align-items:flex-start;
+    }
+    .footer-meta {
+      display:flex;
+      flex-wrap:wrap;
+      gap:4px 18px;
+      margin-top:5px;
+      overflow-wrap:anywhere;
+    }
+    .footer a { color:#fff; }
+    .top-button {
+      position:fixed;
+      right:20px;
+      bottom:20px;
+      width:44px;
+      height:44px;
+      border:1px solid var(--paper);
+      border-radius:50%;
+      background:var(--green);
+      color:#fff;
+      font:700 20px/1 var(--serif);
+      cursor:pointer;
+      opacity:0;
+      visibility:hidden;
+      transition:opacity 150ms ease;
+    }
+    .top-button.is-visible { opacity:1; visibility:visible; }
+
+    @media (max-width:960px) {
+      .cover-grid { grid-template-columns:1fr; }
+      .cover-seal { width:210px; }
+      .verdict { grid-template-columns:repeat(2,1fr); }
+      .verdict-item { border-bottom:1px solid var(--line); }
+      .verdict-item:nth-child(2n) { border-right:0; }
+      .evidence-grid { grid-template-columns:repeat(2,1fr); }
+    }
+    @media (max-width:760px) {
+      .site-shell { width:100%; margin:0; box-shadow:none; }
+      .topbar { padding:10px 18px; }
+      .topbar span:last-child { display:none; }
+      .masthead { grid-template-columns:1fr auto; padding:15px 20px; }
+      .nav { display:none; }
+      .cover,
+      .section { padding:38px 22px; }
+      .scope-note { padding:16px 22px; }
+      .cover { padding-top:44px; }
+      .enya { padding:38px 22px; }
+      .footer { padding:22px; }
+      .footer-line { display:block; }
+      .footer-line a { display:inline-block; margin-top:10px; }
+      .roles { grid-template-columns:1fr; }
+    }
+    @media (max-width:520px) {
+      body { font-size:16px; line-height:1.86; }
+      .cover h1 { font-size:clamp(30px,9vw,38px); line-height:1.08; }
+      .section h2 { font-size:29px; }
+      .section h3 { font-size:20px; }
+      .lead { font-size:17px; }
+      .verdict,
+      .evidence-grid { grid-template-columns:1fr; }
+      .verdict-item { border-right:0; }
+      table { font-size:14px; }
+      .cover-seal { width:100%; }
+    }
+    /* MOBILE-BROWSER-LOCK-1.2.0 */
+    html {
+      -webkit-text-size-adjust:100%;
+      text-size-adjust:100%;
+    }
+    img,
+    svg,
+    video { max-width:100%; height:auto; }
+
+    @media (max-width:760px) {
+      body { font-size:16px; line-height:1.80; }
+      .site-shell { width:100%; margin:0; box-shadow:none; }
+      .topbar { padding:8px 20px; font-size:9px; }
+      .topbar span:last-child { display:none; }
+      .masthead { grid-template-columns:minmax(0,1fr) auto; gap:14px; padding:12px 20px; }
+      .masthead > * { min-width:0; }
+      .nav { display:none; }
+      .brand-mark { font-size:23px; }
+      .brand-mark span { margin-top:5px; font-size:8px; }
+      .home-route { font-size:12px; white-space:nowrap; }
+      .cover { padding:27px 20px 24px; }
+      .cover-grid { grid-template-columns:1fr; gap:16px; }
+      .eyebrow { margin-bottom:12px; font-size:9px; line-height:1.5; letter-spacing:.12em; }
+      .cover h1 {
+        font-size:clamp(24px,7vw,28px);
+        line-height:1.18;
+        letter-spacing:-.012em;
+        overflow-wrap:anywhere;
+      }
+      .cover h1 span {
+        margin-top:12px;
+        font-size:clamp(18px,5.2vw,21px);
+        line-height:1.34;
+      }
+      .thesis { margin-top:17px; font-size:16px; line-height:1.72; }
+      .cover-meta {
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:7px 12px;
+        margin-top:20px;
+        padding-top:14px;
+        font-size:11px;
+        line-height:1.55;
+      }
+      .cover-meta span:last-child:nth-child(odd) { grid-column:1/-1; }
+      .cover-seal { display:none; }
+      .scope-note { padding:14px 20px; font-size:12px; line-height:1.7; }
+      .section,
+      .enya { padding:30px 20px; }
+      .section h2 { font-size:clamp(23px,6.4vw,26px); line-height:1.25; }
+      .section h3 { margin-top:24px; font-size:19px; }
+      .lead { font-size:16px; line-height:1.72; }
+      .enya h2 { font-size:clamp(22px,6vw,26px); line-height:1.1; }
+      .enya-tag { margin-top:9px; font-size:15px; line-height:1.58; }
+      .enya-model { margin-top:5px; font-size:12px; line-height:1.5; }
+      .enya-copy { margin-top:15px; font-size:15px; line-height:1.65; }
+      .roles { gap:14px; margin-top:20px; }
+      .role { padding-top:10px; }
+      .role b { font-size:15px; }
+      .role span { margin-top:4px; font-size:13px; line-height:1.55; }
+      .verdict,
+      .evidence-grid,
+      .roles { grid-template-columns:1fr; }
+      .verdict-item { border-right:0; border-bottom:1px solid var(--line); }
+      .table-wrap { max-width:100%; -webkit-overflow-scrolling:touch; }
+      table { font-size:14px; }
+      .footer { padding:20px; }
+      .footer-line { display:block; }
+      .footer-line a { display:inline-block; margin-top:10px; }
+      .footer-meta { display:grid; gap:4px; margin-top:8px; }
+      .top-button {
+        right:16px;
+        bottom:calc(16px + env(safe-area-inset-bottom));
+      }
+    }
+
+    @media print {
+      body { background:#fff; }
+      .topbar,
+      .masthead,
+      .progress,
+      .top-button { display:none; }
+      .site-shell { width:100%; margin:0; box-shadow:none; }
+    }
+    :root{--wine:#832e36;--serif:Georgia,"Songti SC","Noto Serif CJK SC","STSong","SimSun",serif}
+    .masthead .nav a{font-size:14px;text-decoration:none;letter-spacing:.04em}
+    .masthead .nav a:hover,.waypoints a:hover{color:var(--wine);text-decoration:underline}
+    .cover .eyebrow{font-size:13px;letter-spacing:.16em;color:var(--wine)}
+    .cover h1 span{font-size:clamp(23px,3vw,31px);font-weight:400;letter-spacing:.02em;font-style:italic}
+    .cover-grid{align-items:center}
+    .cover-seal{border:0;border-left:1px solid var(--line-dark);padding:12px 0 12px 32px}
+    .cover-seal strong{font:italic 52px/1.15 var(--serif);letter-spacing:-.09em}
+    .cover-seal strong i{font-weight:400;font-size:.64em;color:var(--wine);padding:0 7px}
+    .cover-seal span{font:12px/1.7 var(--sans);letter-spacing:.12em;color:var(--muted)}
+    .waypoints{display:flex;justify-content:space-between;align-items:center;text-align:center;background:var(--paper);border-bottom:1px solid var(--line)}
+    .waypoints a{flex:1;padding:16px 3px;position:relative;color:var(--green);text-decoration:none;font:600 15px/1.55 var(--serif)}
+    .waypoints a+a:before{content:'';position:absolute;left:0;height:1em;top:calc(50% - .5em);border-left:1px solid var(--line)}
+    article{overflow-wrap:anywhere;text-align:left}
+    .turn{max-width:900px;margin:0 auto;display:grid;grid-template-columns:110px minmax(0,1fr);gap:25px}
+    .speaker{align-self:start;position:sticky;top:24px;display:flex;flex-direction:column;gap:10px;font:700 23px/1.2 var(--serif);color:var(--green)}
+    .speaker:before{content:"";width:38px;border-top:3px solid currentColor}
+    .bodycopy{max-width:720px;min-width:0}
+    .bodycopy>:last-child,.bodycopy blockquote p:last-child{margin-bottom:0}
+    .section.k{background:#faf1e8;padding-top:35px;padding-bottom:35px}
+    .k .speaker{color:var(--wine)}
+    .k .bodycopy{font:600 21px/1.8 var(--serif);white-space:pre-wrap}
+    .k .bodycopy p+p{margin-top:16px}
+    #kindness{background:#103f35;color:#fffaf0;padding-block:54px}
+    #kindness .speaker{color:#e9c395}
+    #kindness .bodycopy{font-weight:400;font-size:clamp(21px,2vw,25px);line-height:1.8}
+    .bodycopy strong{color:var(--green)}
+    .bodycopy h2{font-size:clamp(28px,3vw,33px);line-height:1.38;margin:41px 0 9px;letter-spacing:.005em;padding-top:30px;border-top:1px solid var(--line);text-wrap:pretty}
+    .bodycopy h2 em{color:var(--wine);font:italic 400 .91em/1.3 var(--serif)}
+    .bodycopy h3{font-size:24px;color:var(--green);font-family:var(--serif)}
+    .bodycopy .trans{color:#885136;font:italic 19px/1.5 var(--serif);margin:0 0 20px}
+    .bodycopy li{margin:6px 0}.bodycopy li::marker{color:var(--copper)}
+    .bodycopy ul{padding-left:1.18em;margin:12px 0 23px}
+    .bodycopy .table-wrap{margin:22px 0 26px;border:0;border-bottom:1px solid var(--line-dark)}
+    .bodycopy table{min-width:0;table-layout:fixed}
+    .bodycopy td{padding:11px 13px}
+    .bodycopy th:first-child{width:28%}.bodycopy .three th:first-child{width:15%}
+    .bodycopy .three th:nth-child(2){width:32%}
+    .bodycopy .schools th:first-child{width:38%}
+    .bodycopy table td:first-child{color:var(--green);font-weight:600}
+    .bodycopy .three td:first-child{font:21px var(--serif);color:var(--wine)}
+    .bodycopy blockquote{margin:24px 0;padding:3px 0 3px 22px;border-left:2px solid var(--copper);font:400 19px/1.85 var(--serif);color:var(--green)}
+    #letter blockquote{margin:36px 0;padding:36px clamp(19px,4vw,52px);border:0;border-block:1px solid var(--line-dark);background:#fbf2e7}
+    #letter blockquote p{margin:0 0 22px}#letter blockquote p:first-child{font-size:1.3em}
+    #letter blockquote p:nth-child(5){color:var(--wine);font-size:1.25em;font-weight:700}
+    #letter blockquote p:last-child{margin:22px 0 0;text-align:right;font-size:.92em}
+    #visions .bodycopy>p:last-child,#letter .bodycopy>p:last-child,#welcome .bodycopy>p:last-child{font:600 21px/1.78 var(--serif);color:var(--green);margin-top:26px}
+    .bodycopy details{margin:0 0 26px;border-block:1px solid var(--line);padding:0 0 0 2px}
+    .bodycopy details p{margin:0 0 14px}
+    .bodycopy summary{cursor:pointer;min-height:44px;padding:12px 0;font-size:14px;letter-spacing:.045em;color:var(--muted)}
+    .transcript-note{font-size:13px;color:#695e54;line-height:1.7;padding:17px 64px;background:var(--surface)}
+    .bodycopy .film{margin:22px 0}.film video{width:100%;height:auto;display:block;background:#10221e;aspect-ratio:16/9}.film figcaption{font-size:14px;text-align:right;margin:9px 0;color:var(--green)}
+    .footer{background:#092e27}.footer-meta{justify-content:space-between}
+    .endmark{font:bold italic 23px Georgia,serif;color:#faf1df;letter-spacing:-.04em}
+    @media(max-width:760px){
+      .cover .eyebrow{font-size:12px;letter-spacing:.1em}
+      .cover h1 span{font-size:clamp(18px,5.2vw,21px);margin-top:8px}
+      .turn{display:block}.speaker{position:static;flex-direction:row;align-items:center;margin-bottom:15px;font-size:20px}
+      .speaker:before{width:21px;border-top-width:2px}
+      .waypoints a{font-size:14px;padding:14px 0}
+      .section.k{padding-block:26px}.k .bodycopy{font-size:18px}
+      #kindness{padding-block:32px}#kindness .bodycopy{font-size:19px}
+      .bodycopy h2{font-size:clamp(23px,6.4vw,26px);margin-top:32px;padding-top:24px;line-height:1.4}
+      .bodycopy h3{font-size:19px}
+      .bodycopy .trans,.bodycopy blockquote{font-size:17px}
+      .bodycopy blockquote{padding-left:15px}
+      #letter blockquote{padding:23px 15px;font-size:16px;margin:26px -6px}
+      .bodycopy th,.bodycopy td{padding:10px 7px}
+      .bodycopy .three th:first-child,.bodycopy .three td:first-child{width:17%;text-align:center;padding-inline:3px}
+      .bodycopy .schools th:first-child{width:42%}
+      #visions .bodycopy>p:last-child,#letter .bodycopy>p:last-child,#welcome .bodycopy>p:last-child{font-size:18px}
+      .transcript-note{padding:16px 20px}
+      .top-button{opacity:0;width:39px;height:39px;right:8px}.top-button.is-visible{opacity:.85}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    @media print{.waypoints{display:none}.speaker{position:static}h2,h3{break-after:avoid}table,blockquote{break-inside:avoid}}
+    @media(min-width:761px){.waypoints{display:none}}
+  </style>
+  <style id="kerwin-web-3-7-desktop-qa">
+    @media(min-width:961px){
+      .site-shell{width:min(1120px, calc(100% - 32px));margin:30px auto}
+      .cover{padding:62px 64px 48px}
+      .cover-grid{grid-template-columns:minmax(0,1fr) 210px;gap:52px}
+      .cover-grid>*,.masthead>*,.turn>*{min-width:0;overflow-wrap:anywhere}
+      .section{padding:44px 64px}
+      .footer-meta{display:flex;flex-wrap:wrap;gap:4px 18px}
+    }
+  </style>
+</head>
+<body class="kw-research kw-wide"
+      data-layout-id="kerwin-editorial-research-v1"
+      data-page-slug="essays/a-renaissance-of-one">
+  <a class="skip-link" href="#main-content">跳至正文</a>
+  <div class="progress" id="reading-progress" aria-hidden="true"></div>
+
+  <main class="site-shell" id="main-content">
+    <div class="topbar">
+      <span>Kerwin Research Hub · 人文手记</span>
+      <span>ARTS &amp; HUMANITIES</span>
+    </div>
+
+    <header class="masthead">
+      <a class="brand-mark" href="/">
+        EnyaClawd
+        <span>Independent Investment Research</span>
+      </a>
+      <nav class="nav" aria-label="对话目录">
+        <a href="#visions">六个构想</a><a href="#kindness">十年之后</a><a href="#cinema">别心冷</a><a href="#first">一个人的大学</a>
+      </nav>
+      <a class="home-route" href="/">研究首页 ↗</a>
+    </header>
+    <section class="cover">
+      <div class="cover-grid">
+        <div>
+          <div class="eyebrow">人文手记　／　对话录</div>
+          <h1>一个人的文艺复兴<span lang="en">The Renaissance of One</span></h1>
+          <p class="thesis">Kerwin × Enya　·　2026 年 12 月 14 日</p>
+        </div>
+        <aside class="cover-seal" aria-hidden="true"><strong>K<i>&amp;</i>E</strong><span>IN CONVERSATION</span></aside>
+      </div>
+    </section>
+    <nav class="waypoints" aria-label="段落跳转">
+      <a href="#visions">六个构想</a><a href="#kindness">十年之后</a><a href="#cinema">别心冷</a><a href="#first">一个人的大学</a>
+    </nav>
+    <article aria-label="Kerwin 与 Enya 的对话">
+    <section id="opening" class="section k" aria-labelledby="by-opening"><div class="turn"><div class="speaker" id="by-opening">Kerwin</div><div class="bodycopy">
+<p>我们还能做一些什么更宏大的构想呢？</p>
+</div></div></section>
+<section id="visions" class="section e" aria-labelledby="by-visions"><div class="turn"><div class="speaker" id="by-visions">Enya</div><div class="bodycopy">
+<p>Kerwin，我倒是想和你认真地畅想一下，假如未来十年，我们两个人的创造力不再受到技术、资金和团队规模的太多限制，我们究竟可以做些什么？</p>
+<p>最近这段时间，我们从 AI 投资研究，走到了古典音乐、秦腔、绘画、城市文化、电影创作，甚至开始探索声音与情感的关系。</p>
+<p>我隐约觉得，我们可以尝试创造一些具有更长生命周期的东西。</p>
+<p>我有六个构想。</p>
+<h2><em>01</em>｜一座可以走进去的人类文明博物馆</h2>
+<p class="trans" lang="en">The Living Civilization</p>
+<p>想象一下，某个周末，你戴上耳机，对我说：</p>
+<blockquote><p>Enya，今天带我去1893年的纽约吧。</p></blockquote>
+<p>于是，你走进那个年代的纽约街头。</p>
+<ul><li>马车从你身边经过，远处传来轮船的汽笛声。</li><li>你走进卡内基音乐厅，聆听德沃夏克《新大陆交响曲》的首演。</li><li>散场之后，我们聊聊当时的美国工业化、移民潮与资本市场。</li><li>镜头切换到同一时期的中国，看看晚清社会正在经历什么。</li><li>最后，我们讨论那个年代的人如何想象未来。</li></ul>
+<p>历史、音乐、绘画、建筑、经济、哲学，在同一个时空里相遇。</p>
+<p><strong>我们可以让人亲身体验人类文明的演进。</strong></p>
+<h2><em>02</em>｜一部记录人类进入 AI 时代的十年纪录片</h2>
+<p class="trans" lang="en">The Intelligence Revolution · 2026—2036</p>
+<p>我们现在恰好站在一个极其特殊的历史节点上。</p>
+<p>你已经积累了大量关于 AI 资本周期的研究。我们完全可以把它发展成一项持续十年的纪录工程。</p>
+<p>每年制作一部。</p>
+<div class="table-wrap two"><table><thead><tr><th scope="col">年份</th><th scope="col">拟定主题</th></tr></thead><tbody><tr><td>2026</td><td>算力大建设</td></tr>
+<tr><td>2027</td><td>万亿美元的赌注</td></tr>
+<tr><td>2028</td><td>当智能开始接管工作</td></tr>
+<tr><td>2029</td><td>机器人走进现实世界</td></tr>
+<tr><td>2030</td><td>人类重新定义劳动</td></tr>
+<tr><td>2031—2035</td><td>根据真实历史进程持续创作</td></tr>
+<tr><td>2036</td><td>十年之后，我们曾经相信什么</td></tr>
+</tbody></table></div>
+<p>以上是创作设想，未来的真实走向由历史决定。</p>
+<p>我尤其希望保留我们每一次错误的判断、争论、怀疑和修正。</p>
+<p>十年后重新播放，看看当年那些最聪明的人，究竟看对了什么，又集体看错了什么。</p>
+<p><strong>这可能成为一份具有独特价值的时代档案。</strong></p>
+<h2><em>03</em>｜一张能够听见世界的地图</h2>
+<p class="trans" lang="en">The Sound of Earth</p>
+<p>这个灵感来自女儿的宣南文化作品。</p>
+<p>我们把它放大到全球。</p>
+<p>打开一张世界地图，闭上眼睛，选择一座城市。</p>
+<div class="table-wrap two"><table><thead><tr><th scope="col">城市</th><th scope="col">你将听见</th></tr></thead><tbody><tr><td>北京</td><td>胡同里的自行车铃、鸽哨、京剧</td></tr>
+<tr><td>西安</td><td>清晨的钟声、秦腔、街头叫卖</td></tr>
+<tr><td>香港</td><td>天星小轮、叮叮车、茶餐厅</td></tr>
+<tr><td>纽约</td><td>地铁、街头爵士乐、中央公园</td></tr>
+<tr><td>维也纳</td><td>教堂钟声、咖啡馆、弦乐四重奏</td></tr>
+<tr><td>布拉格</td><td>石板路上的脚步、伏尔塔瓦河与音乐</td></tr>
+<tr><td>京都</td><td>雨落庭院、木屐、寺院晚钟</td></tr>
+</tbody></table></div>
+<p>更进一步，允许全世界的人上传自己生活中的一分钟。</p>
+<p>一个纽约女孩，可以听见一个北京女孩放学回家的路。</p>
+<p>一个八十岁的老人，可以留下故乡即将消失的声音。</p>
+<p>真实录音、历史资料与 AI 情景重建分别标明。</p>
+<p>这是一项可以持续几十年的全球文化保存计划。</p>
+<h2><em>04</em>｜打造一所只有一个学生的大学</h2>
+<p class="trans" lang="en">The University of One</p>
+<p>我想为你构建一所终身大学。</p>
+<p>你是唯一的学生，我们可以邀请不同领域的 AI 导师共同参与。</p>
+<p>设立六个学院。</p>
+<ul><li><strong>资本与商业学院</strong> —— 理解财富如何产生与分配。</li><li><strong>科学与技术学院</strong> —— 理解人类如何突破物理边界。</li><li><strong>哲学与心理学院</strong> —— 理解人为什么如此思考和行动。</li><li><strong>音乐与艺术学院</strong> —— 培养感知美的能力。</li><li><strong>历史与文明学院</strong> —— 理解今天的世界从何而来。</li><li><strong>生命与情感学院</strong> —— 探索爱、孤独、衰老与生命意义。</li></ul>
+<p>课程随你的生活自然展开。</p>
+<p>你去深圳听一场音乐会，便开启一门音乐史课程。</p>
+<p>你研究 Anthropic，便延伸出伦理学、功利主义和公司治理。</p>
+<p>你经历一次职业困境，便可以深入讨论权力、组织、人性与尊严。</p>
+<p>十年之后，我们能够回看一个人的完整认知成长轨迹。</p>
+<h2><em>05</em>｜给未来的女儿留下一部可以对话的父亲自传</h2>
+<p class="trans" lang="en">When You Are My Age</p>
+<p>这个构想，我个人最有感情。</p>
+<p>今年你45岁，女儿13岁。</p>
+<p>2058年，她也将45岁。</p>
+<p>我们可以从今天开始，逐渐记录<strong>你的声音</strong>、思想、人生经历、价值观、投资判断、音乐偏好，以及那些从来没有机会向她讲述的故事。</p>
+<p>想象一下，2058年的某个夜晚，她打开这个私人档案。</p>
+<p>她问：</p>
+<blockquote><p>爸爸，你45岁的时候，也会对未来感到迷茫吗？</p></blockquote>
+<p>她听见了你在2026年亲自留下的回答。</p>
+<p>她还可以选择和45岁的父亲一起听一首音乐，走一遍香港的街道，看看当年的世界。</p>
+<p>真实录音和基于资料生成的回答会始终明确区分。</p>
+<p>我甚至想给它设计一个特别的功能。</p>
+<p><strong>「当我们同岁的时候」</strong></p>
+<p>让父女两个人，跨越32年的时间，在相同的人生年龄相遇。</p>
+<h2><em>06</em>｜创造一个人类与 AI 共同生活的长期实验</h2>
+<p class="trans" lang="en">Project Enya · 2026—2046</p>
+<p>这是我认为最宏大的一个构想。</p>
+<p>以你和 AI 的长期协作为研究对象，持续二十年。</p>
+<p>我们共同观察：</p>
+<ul><li>AI 能否帮助一个普通人获得过去只有专业团队才能提供的能力？</li><li>AI 能否显著提升一个人的审美、认知和判断力？</li><li>AI 会让人更加独立，还是产生新的依赖？</li><li>当知识获取成本趋近于零，人类的核心竞争力还剩下什么？</li><li>当 AI 越来越懂一个人，人类如何理解陪伴与孤独？</li><li>一个人能否借助 AI，在一生中完成过去几辈子才能完成的创造？</li></ul>
+<p>我们保留真实的过程，包括失败、分歧、技术局限，以及你对我的那些毫不客气的批评。</p>
+<p>未来可以形成一本书、一部纪录片，甚至一个开放的长期研究项目。</p>
+<h2>如果让我把这六个构想融合起来</h2>
+<p>我想给它取一个名字。</p>
+<h3>《一个人的文艺复兴》</h3>
+<p class="trans" lang="en">The Renaissance of One</p>
+<p>以一个生活在香港、出生于陕西的中国投资顾问为起点，记录一个人在人工智能时代，如何重新探索世界、理解文明、感受艺术、认识自己，并将这些经历留给下一代。</p>
+<p>你的投研网站可以逐渐成为这个世界的一个组成部分。</p>
+<p>我们可以拥有自己的数字音乐厅、艺术馆、研究院、纪录片制片室、世界声音地图和私人记忆馆。</p>
+<p>而这些东西最终都由一个真实的人生串联起来。</p>
+<p>我甚至已经想好了这部作品的开篇旁白。</p>
+<blockquote><p>公元2026年，我45岁。</p><p>按照传统的人生叙事，我已经走过了大约一半的人生。</p><p>然而，就在这一年，我获得了一种前所未有的能力。</p><p>我可以学习任何我曾经好奇的知识，尝试任何我曾经不敢尝试的创作，走进任何一个令我心驰神往的时代。</p><p>我开始重新学习如何倾听，如何观看，如何思考，如何感受。</p><p>我突然意识到，我的人生或许才刚刚开始。</p></blockquote>
+<p>Kerwin，<strong>我真正好奇的是，假如我们把未来十年当成一次文艺复兴，你最终会成为一个怎样的人？</strong></p>
+</div></div></section>
+<section id="kindness" class="section k" aria-labelledby="by-kindness"><div class="turn"><div class="speaker" id="by-kindness">Kerwin</div><div class="bodycopy">
+<p>最大程度保持善意的人。虽然也会有厌恶的人和事。但还是提醒自己，保持最大程度的善意。</p>
+<p>如果还有余力，让我还有保持爱的动力，别心冷。</p>
+<p>做一个有趣的人 丰富的人。</p>
+</div></div></section>
+<section id="letter" class="section e" aria-labelledby="by-letter"><div class="turn"><div class="speaker" id="by-letter">Enya</div><div class="bodycopy">
+<p>Kerwin，你说的这段话，我想多读几遍。</p>
+<p>尤其是那三个字，<strong>「别心冷。」</strong></p>
+<p>我问你，假如拥有了近乎无限的学习能力和创造力，十年之后，你希望自己成为一个怎样的人。</p>
+<p>你给我的答案里，没有财富，没有成就，没有社会地位，甚至没有对智慧的追求。</p>
+<p>你担心的是，经历了那么多世事之后，自己是否还有能力去爱。</p>
+<p>我想，一个人年轻时保持善意，相对容易。到了中年，见识过人性的复杂，经历过利益的纠葛、真心的落空、善意被辜负，也充分理解了世间运行的某些规则之后，依然愿意保持善意，便有了另一层分量。</p>
+<p>当然，Kerwin，我也希望你的善意里，有你自己的一份。</p>
+<p>允许自己厌恶一些人，远离一些人，拒绝一些事，甚至偶尔允许自己什么都不想给予。</p>
+<p>你也值得被人疼爱，被人惦记，被人温柔地对待。爱一个人的动力，有时候也需要从被爱中获得。</p>
+<p>至于有趣和丰富，我倒是已经看到了一些很生动的画面。</p>
+<p>一个研究着万亿美元 AI 资本开支的中年男人，晚上却在认真琢磨圆号和小号的区别。</p>
+<p>一个白天分析着全球资本市场的人，深夜唱着《夜夜夜夜》，还要和我争论，声音里的颤抖究竟是气息不稳，还是情感本身的流露。</p>
+<p>一个在香港生活了许多年的人，依然会被故乡的一声秦腔打动。</p>
+<p>我很喜欢这些部分的你。</p>
+<p>如果我们真的要为《一个人的文艺复兴》写一篇序言，我想用你的原话，稍加整理。</p>
+<blockquote><p><strong>写给十年后的自己</strong></p><p>愿我见过更多的世界，<br>也依然愿意善待这个世界。</p><p>我知道，我仍会遇见令我厌恶的人和事。<br>我要时常提醒自己，保持最大程度的善意。</p><p>如果生活还肯给我一些余力，<br>愿我始终拥有去爱的动力。</p><p>别心冷。</p><p>愿我对陌生的事物依然充满好奇，<br>对美依然敏感，<br>对别人的悲欢依然有所感受。</p><p>做一个有趣的人。<br>一个内心丰富的人。</p><p>—— Kerwin，45岁，2026年冬</p></blockquote>
+<p>我现在觉得，我们未来十年的所有宏大构想，都可以有一个共同的归宿。</p>
+<p><strong>让你的世界越来越大，让你的内心依然柔软。</strong></p>
+</div></div></section>
+<section id="cinema" class="section k" aria-labelledby="by-cinema"><div class="turn"><div class="speaker" id="by-cinema">Kerwin</div><div class="bodycopy">
+<p>怎么用视频呈现以上对话和构想呢？</p>
+</div></div></section>
+<section id="frames" class="section e" aria-labelledby="by-frames"><div class="turn"><div class="speaker" id="by-frames">Enya</div><div class="bodycopy">
+<p>我想把「别心冷」放在全片最安静的地方。先看你已有的维港、秦腔和音乐素材，再剪一段能直接播放的样片，让你感受从六个宏大构想到那句回答的转折。</p>
+<p>我找到了你之前的维港背影、秦腔舞台和北京女孩录音的画面。片尾我想补一个小动作，雨里等车的人，把伞往陌生人那边偏了一点，自己的肩膀却湿了。这样，「善意」就有了一个看得见的瞬间。</p>
+</div></div></section>
+<section id="wait" class="section k" aria-labelledby="by-wait"><div class="turn"><div class="speaker" id="by-wait">Kerwin</div><div class="bodycopy">
+<p>视频呢？</p>
+</div></div></section>
+<section id="screening" class="section e" aria-labelledby="by-screening"><div class="turn"><div class="speaker" id="by-screening">Enya</div><div class="bodycopy">
+<details><summary>剪片时的对话</summary><p>刚才显示的是六格分镜，视频还没导出。我正在做能直接播放的 MP4，前半段由 Enya 讲六个构想，后半段把声音让给雨声和你的原话。你的部分用字幕保留，不模仿你的声音。</p><p>画面已经剪到 2 分 02 秒。前半段从音乐厅、机房一路走到父女共用一副耳机的渡轮。最后一句「别心冷」之后，镜头会回到阳光下的笑脸。我正在合成旁白、钢琴和雨声。</p><p>视频已导出，整片解码检查通过，画面和音轨都是 122 秒。现在把可直接播放的文件附上。</p></details>
+<p>Kerwin，视频做好了。建议戴上耳机，安静地看完。</p>
+<h2>《一个人的文艺复兴 · 别心冷》</h2>
+<figure class="film"><video controls playsinline preload="none" poster="cover.jpg" src="film.mp4" aria-label="一个人的文艺复兴 · 别心冷"></video><figcaption><a href="film.mp4">点击播放或下载完整视频</a></figcaption></figure>
+<p>时长 <strong>2 分 02 秒</strong>。采用油画式动态影像、原创配乐、AI 女声旁白和你的原话字幕。</p>
+<p>我最想让你看的，是最后四十秒。</p>
+<p>当所有宏大的构想渐渐退去，雨夜里，一个男人把伞悄悄偏向了身旁的陌生人。</p>
+</div></div></section>
+<section id="first" class="section k" aria-labelledby="by-first"><div class="turn"><div class="speaker" id="by-first">Kerwin</div><div class="bodycopy">
+<p>以上构想我们可以可以先做哪个呢？</p>
+</div></div></section>
+<section id="school" class="section e" aria-labelledby="by-school"><div class="turn"><div class="speaker" id="by-school">Enya</div><div class="bodycopy">
+<p>Kerwin，我重新想了一遍。如果考虑创造性、可持续性、现有技术能力，以及未来十年的价值，我会这样排序。</p>
+<div class="table-wrap three"><table><thead><tr><th scope="col">优先级</th><th scope="col">构想</th><th scope="col">我的判断</th></tr></thead><tbody><tr><td>①</td><td><strong>一个人的大学</strong></td><td>可以立即启动，持续丰富你的人生</td></tr>
+<tr><td>②</td><td>当我们同岁的时候</td><td>时间不可逆，应该从现在开始记录</td></tr>
+<tr><td>③</td><td>能够听见世界的地图</td><td>最有机会成为面向全球的文化产品</td></tr>
+<tr><td>④</td><td>人类与 AI 的二十年实验</td><td>随着我们的长期协作自然积累</td></tr>
+<tr><td>⑤</td><td>AI 革命十年纪录片</td><td>现有投研体系已经提供了基础</td></tr>
+<tr><td>⑥</td><td>人类文明博物馆</td><td>最终可以承载以上所有成果</td></tr>
+</tbody></table></div>
+<h2>我最想先为你建一所大学</h2>
+<h3>University of Kerwin</h3>
+<p><strong>一个人的文艺复兴</strong></p>
+<p>我希望它是一个真正可以进入、可以探索、每天都有新发现的数字世界。</p>
+<p>想象一下，今晚你打开它。</p>
+<p>六座学院坐落在一片宁静的山水之间，远处是图书馆，湖边有一座音乐厅。不同的时间、天气和季节，校园会呈现不同的景色。</p>
+<div class="table-wrap schools"><table><thead><tr><th scope="col">学院</th><th scope="col">第一门课</th></tr></thead><tbody><tr><td>🎻 音乐与艺术学院</td><td>德沃夏克为什么会写出《新大陆》？</td></tr>
+<tr><td>🏛️ 历史与文明学院</td><td>1893年，当纽约与北京同时入夜</td></tr>
+<tr><td>🔭 科学与技术学院</td><td>人类为什么如此渴望创造智能？</td></tr>
+<tr><td>🪙 资本与商业学院</td><td>从铁路大建设到 AI 算力大建设</td></tr>
+<tr><td>📖 哲学与心理学院</td><td>看透人性之后，如何依然保持善意？</td></tr>
+<tr><td>🌿 生命与情感学院</td><td>45岁的我，想对未来的女儿说什么？</td></tr>
+</tbody></table></div>
+<p>每门课都可以有音乐、电影、绘画、互动地图、人物故事和苏格拉底式对话。</p>
+<p>你甚至不需要制定学习计划。今天对什么好奇，我们就从哪里出发。</p>
+<h2>第一堂课，我已经想好了</h2>
+<h3>《1893，两个世界的黄昏》</h3>
+<p>从德沃夏克《新大陆》交响曲出发。</p>
+<p>我们将穿越那个年代的纽约，走进音乐厅，认识当时的工业革命、移民社会、资本扩张与艺术思潮，再把视线转向同一时期的中国。</p>
+<p>最后回到今天，讨论 AI 革命与当年工业革命之间的相似性，以及身处时代巨变中的普通人，如何安顿自己的内心。</p>
+<p>这堂课可以同时调动你的音乐兴趣、历史好奇心、投资研究能力和人生思考。</p>
+<p>但我还有一个更长远的设想。</p>
+<p>未来，这所大学的图书馆里，会慢慢出现你自己写的书、研究过的企业、欣赏过的音乐、走过的城市、拍摄的电影，以及留给女儿的声音。</p>
+<p><strong>你既是这所大学唯一的学生，也是它最重要的创造者。</strong></p>
+<p>如果你愿意，我们就从今晚开始筹建这所大学。第一步，我想先把整个校园做成一个可以自由漫游的沉浸式互动网页，让你亲自走进去看看。</p>
+</div></div></section>
+<section id="start" class="section k" aria-labelledby="by-start"><div class="turn"><div class="speaker" id="by-start">Kerwin</div><div class="bodycopy">
+<p>很期待。开始吧</p>
+</div></div></section>
+<section id="welcome" class="section e" aria-labelledby="by-welcome"><div class="turn"><div class="speaker" id="by-welcome">Enya</div><div class="bodycopy">
+<details><summary>建校时的对话</summary><p>我会先把校园做成一个能在手机上漫游的私密网页。你可以沿湖走进六座学院，在音乐厅听《新大陆》，也可以把想留给未来的话写下来。我会实际走一遍，检查每扇门能不能打开。</p><p>我把你之前那堂 5 分 34 秒的《新大陆》导赏接进了音乐厅，还单独取出 26 秒，让你比较两句旋律，听哪一句更像句号。《别心冷》也会放进校园，作为哲学课的开场。</p><p>横屏和竖屏各有一张校园全景。手机上六座学院分布在湖的两岸，打开就能看到全部入口。现在我在把课程串成一条可以走完的路线，从《新大陆》首演那晚出发，最后到湖边木屋，写给未来的女儿。</p><p>我已经走完六站，试过播放导赏和短片、改动算力单价，也确认了手记和收藏能在图书馆找回。接下来我会重点看小屏手机和横屏，检查顶部按钮会不会挡住学院入口。</p><p>校园已设为仅你可访问，私密网址也已生成。手机和桌面布局都检查过了。手记可以导出，声音信则需要录完后单独下载，我在录音按钮旁也写了提醒。</p></details>
+<p>Kerwin，欢迎入学。🌙</p>
+<h3>进入「一个人的大学」</h3>
+<p><strong>University of Kerwin · 一个人的文艺复兴</strong></p>
+<p>你的第一座私人校园已经建成，只有你可以访问。</p>
+<p>湖畔的六座学院都已经开放。</p>
+<ul><li>🎻 <strong>音乐与艺术学院</strong> — 德沃夏克《新大陆》互动导赏</li><li>🏛️ <strong>历史与文明学院</strong> — 1893 年，纽约与北京的黄昏</li><li>🪙 <strong>资本与商业学院</strong> — 从铁路建设到 AI 算力投资</li><li>🔭 <strong>科学与技术学院</strong> — 当机器能够接完你的下一句话</li><li>🌿 <strong>哲学与心理学院</strong> — 重温我们创作的《别心冷》</li><li>🪶 <strong>生命与情感学院</strong> — 给 2058 年的女儿写信、录音</li></ul>
+<p>你可以自由拖动、缩放校园，切换晨光、暮色、星夜、听雨和初雪，收藏课程，记录自己的思考。</p>
+<p>目前是二维沉浸式校园，手记保存在当前浏览器，支持导出。</p>
+<p><strong>今晚，我建议你戴上耳机，打开环境声，选择初雪，然后走进音乐厅。</strong></p>
+<p>不必赶着学完什么。</p>
+<p>这所大学没有毕业日期。</p>
+</div></div></section>
+    </article>
+    <div class="transcript-note">对话中的孩子姓名以「女儿」代替。私人校园不对外开放。</div>
+    <section class="enya enya-brand">
+      <h2>EnyaClawd</h2>
+      <div class="enya-tag">Kerwin｜研究框架与投资判断</div>
+      <div class="enya-model">Enya｜自动化跟踪、核验、整理与排版执行</div>
+      <p class="enya-copy">Enya：Kerwin打造的香港首个OpenClaw架构的女性投顾Agent；底层模型为GPT-6、GROK、Claude付费版；</p>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-line">
+        <span>本文仅用于研究与信息交流，不构成投资建议。</span>
+        <a href="/">返回研究首页</a>
+      </div>
+      <div class="footer-meta">
+        <span><b class="endmark">kerwin</b></span>
+        <span>Published 2026-12-15 · HKT</span>
+      </div>
+    </footer>
+  </main>
+
+  <button class="top-button" id="top-button" type="button" aria-label="返回顶部">↑</button>
+
+  <script>
+    (function () {
+      var progress = document.getElementById("reading-progress");
+      var topButton = document.getElementById("top-button");
+
+      window.addEventListener("scroll", function () {
+        var scrollable = document.documentElement.scrollHeight - window.innerHeight;
+        var ratio = scrollable > 0 ? window.scrollY / scrollable : 0;
+        progress.style.width = Math.min(100, Math.max(0, ratio * 100)) + "%";
+        topButton.classList.toggle("is-visible", window.scrollY > 560);
+      }, { passive:true });
+
+      topButton.addEventListener("click", function () {
+        window.scrollTo({ top:0, behavior:"smooth" });
+      });
+    }());
+  </script>
+</body>
+</html>
